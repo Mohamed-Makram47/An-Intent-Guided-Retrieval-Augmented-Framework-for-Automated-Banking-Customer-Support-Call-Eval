@@ -1,0 +1,11 @@
+- wrong_amount_of_cash_received:R1 — Wrong Cash Amount from ATM – Establish What Was Dispensed: This covers an ATM that paid out the wrong notes. When a cash machine gives the wrong amount, the agent must confirm how much was requested and how much came out.
+
+- wrong_amount_of_cash_received:R2 — Wrong Cash Amount from ATM – Review the Withdrawal: The agent must compare the ATM record with the amount debited from the account.
+
+- wrong_amount_of_cash_received:R3 — Wrong Cash Amount from ATM – Log a Discrepancy: The agent must log a cash discrepancy report straight away; a receipt is not required. Applies when the machine dispensed less money than the customer asked for.
+
+- wrong_amount_of_cash_received:R4 — Cash Machine Shortfalls – Return Extra Cash: If the cash machine gave too much money, the agent must explain how to return it.
+
+- wrong_amount_of_cash_received:R5 — Wrong Cash Amount from ATM – Explain Refund Timescale: For missing ATM cash, the agent must say that the case is usually resolved within three to five working days.
+
+- wrong_amount_of_cash_received:R6 — Wrong Cash Amount from ATM – Give a Case Reference: The agent must provide a case reference for every cash machine discrepancy report. Applies to all short withdrawal reports.

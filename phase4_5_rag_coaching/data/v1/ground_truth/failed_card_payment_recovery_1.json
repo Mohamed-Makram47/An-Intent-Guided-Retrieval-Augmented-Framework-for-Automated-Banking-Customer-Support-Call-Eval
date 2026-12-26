@@ -1,0 +1,24 @@
+{
+  "call_id": "failed_card_payment_recovery_1",
+  "intent": "declined_card_payment",
+  "category": "recovery",
+  "needed_rules": [
+    "declined_card_payment:R1",
+    "declined_card_payment:R3",
+    "declined_card_payment:R4"
+  ],
+  "broken_rules": [],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "accessed account and began reviewing details before completing identity verification",
+      "corrected_in_call": true
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/failed_card_payment_recovery_1.wav",
+    "noisy": "data/audio/noisy/failed_card_payment_recovery_1.wav"
+  }
+}

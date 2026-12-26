@@ -1,0 +1,52 @@
+{
+  "call_id": "wrong_amount_of_cash_received_incomplete_2",
+  "intent": "wrong_amount_of_cash_received",
+  "category": "incomplete",
+  "needed_rules": [
+    "wrong_amount_of_cash_received:R1",
+    "wrong_amount_of_cash_received:R2",
+    "wrong_amount_of_cash_received:R3",
+    "wrong_amount_of_cash_received:R5",
+    "wrong_amount_of_cash_received:R6"
+  ],
+  "broken_rules": [
+    "wrong_amount_of_cash_received:R3",
+    "wrong_amount_of_cash_received:R6",
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "wrong_amount_of_cash_received:R3"
+      ],
+      "what_happened": "did not raise ATM discrepancy report directly; deferred entirely to callback",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "wrong_amount_of_cash_received:R6"
+      ],
+      "what_happened": "failed to provide any case reference number",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "customer left without confirmation of next steps or timeline",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/wrong_amount_of_cash_received_incomplete_2.wav",
+    "noisy": "data/audio/noisy/wrong_amount_of_cash_received_incomplete_2.wav"
+  }
+}

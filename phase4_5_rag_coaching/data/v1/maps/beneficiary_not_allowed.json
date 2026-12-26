@@ -1,0 +1,32 @@
+[
+  {
+    "code": "beneficiary_not_allowed:R1",
+    "rule": "Verify Beneficiary Status: Check if the beneficiary is eligible to receive transfers and confirm if they are an approved payee.",
+    "source": "beneficiary_not_allowed"
+  },
+  {
+    "code": "beneficiary_not_allowed:R2",
+    "rule": "Check Transfer Limits: Verify if the customer has exceeded their daily/ monthly transfer limits to the beneficiary.",
+    "source": "beneficiary_not_allowed"
+  },
+  {
+    "code": "beneficiary_not_allowed:R3",
+    "rule": "Identify Beneficiary Restrictions: Determine if there are any restrictions on the beneficiary account that prevent transfers.",
+    "source": "beneficiary_not_allowed"
+  },
+  {
+    "code": "beneficiary_not_allowed:R4",
+    "rule": "Validate Beneficiary Information: Confirm if the beneficiary information provided by the customer is accurate and matches the records.",
+    "source": "beneficiary_not_allowed"
+  },
+  {
+    "code": "beneficiary_not_allowed:R5",
+    "rule": "Provide Reason for Transfer Failure: Inform the customer of the specific reason for the transfer failure, such as \"Beneficiary not approved\" or \"Transfer limit exceeded\".",
+    "source": "beneficiary_not_allowed"
+  },
+  {
+    "code": "beneficiary_not_allowed:R6",
+    "rule": "Offer Alternative Solutions: Suggest alternative solutions to the customer, such as adding the beneficiary as an approved payee or waiting for the transfer limit to reset.",
+    "source": "beneficiary_not_allowed"
+  }
+]

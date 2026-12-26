@@ -1,0 +1,32 @@
+[
+  {
+    "code": "Refund_not_showing_up:R1",
+    "rule": "Verify Refund Status: Check the customer's account and transaction history to confirm if the refund has been processed and provide the customer with the refund status.",
+    "source": "Refund_not_showing_up"
+  },
+  {
+    "code": "Refund_not_showing_up:R2",
+    "rule": "Track Seller Refund: If the customer was advised to request a refund from the seller, contact the seller to track the refund status and provide an update to the customer.",
+    "source": "Refund_not_showing_up"
+  },
+  {
+    "code": "Refund_not_showing_up:R3",
+    "rule": "Check Statement: Review the customer's account statement to verify if the refund has been credited and provide the customer with the statement details.",
+    "source": "Refund_not_showing_up"
+  },
+  {
+    "code": "Refund_not_showing_up:R4",
+    "rule": "Provide Refund Timeline: Inform the customer of the expected refund timeline, including the number of business days it takes for the refund to be processed and credited to their account.",
+    "source": "Refund_not_showing_up"
+  },
+  {
+    "code": "Refund_not_showing_up:R5",
+    "rule": "Investigate Missing Refund: If the refund is still missing, initiate an investigation to determine the cause of the delay and provide the customer with a resolution or an estimated timeframe for the refund to be processed.",
+    "source": "Refund_not_showing_up"
+  },
+  {
+    "code": "Refund_not_showing_up:R6",
+    "rule": "Offer Refund Reversal Check: If the refund was re-credited to the customer's account, verify if a reversal was processed and provide the customer with the details of the reversal transaction.",
+    "source": "Refund_not_showing_up"
+  }
+]

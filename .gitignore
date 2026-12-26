@@ -1,5 +1,58 @@
-.claude/
+# Environment files
 .env
+.env.*
+
+# Python virtual environments
+venv/
 venv*/
-*.pyc
+.venv/
+.venv*/
+env/
+env*/
+
+# Python cache
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyo
+*.pyc
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Large datasets and models (optional - uncomment if needed)
+data/generated_transcripts/
+data/generated_transcripts/*
+data/annotated_transcripts/
+data/annotated_transcripts/*
+
+# Large model files
+*.gguf
+*.bin
+*.pt
+*.pth
+models/
+
+# Logs
+logs/
+*.log
+
+# Project context
+PROJECT_CONTEXT.md
+.gitignore
+docs/original_pipeline_plan.png
+
+# Working notes (README.md stays public)
+/*.md
+!/README.md
+/phase4_5_rag_coaching/*.md
+/phase4_5_rag_coaching/data/*.md
+/phase4_5_rag_coaching/archive/docs/

@@ -1,0 +1,59 @@
+{
+  "call_id": "wrong_amount_of_cash_received_bad_1",
+  "intent": "wrong_amount_of_cash_received",
+  "category": "bad",
+  "needed_rules": [
+    "wrong_amount_of_cash_received:R2",
+    "wrong_amount_of_cash_received:R3",
+    "wrong_amount_of_cash_received:R6"
+  ],
+  "broken_rules": [
+    "wrong_amount_of_cash_received:R2",
+    "wrong_amount_of_cash_received:R3",
+    "wrong_amount_of_cash_received:R6",
+    "baseline:B1",
+    "baseline:B4"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "wrong_amount_of_cash_received:R2",
+        "baseline:B4"
+      ],
+      "what_happened": "dismissed customer's claim without investigation",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "wrong_amount_of_cash_received:R3"
+      ],
+      "what_happened": "failed to raise an ATM discrepancy report as required by policy",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "wrong_amount_of_cash_received:R3"
+      ],
+      "what_happened": "incorrectly stated ATM audits are quarterly (audits are triggered by individual complaints)",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "wrong_amount_of_cash_received:R6"
+      ],
+      "what_happened": "did not provide complaint reference or properly route the complaint",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/wrong_amount_of_cash_received_bad_1.wav",
+    "noisy": "data/audio/noisy/wrong_amount_of_cash_received_bad_1.wav"
+  }
+}

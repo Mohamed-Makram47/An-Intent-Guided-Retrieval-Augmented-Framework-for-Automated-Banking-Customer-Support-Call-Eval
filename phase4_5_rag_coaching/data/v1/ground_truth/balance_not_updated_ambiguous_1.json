@@ -1,0 +1,44 @@
+{
+  "call_id": "balance_not_updated_ambiguous_1",
+  "intent": "balance_not_updated_after_bank_transfer",
+  "category": "ambiguous",
+  "needed_rules": [
+    "balance_not_updated_after_bank_transfer:R1",
+    "balance_not_updated_after_bank_transfer:R2",
+    "balance_not_updated_after_bank_transfer:R3",
+    "balance_not_updated_after_bank_transfer:R4"
+  ],
+  "broken_rules": [
+    "balance_not_updated_after_bank_transfer:R3",
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "incomplete identity verification — name only, no date of birth or security check",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "balance_not_updated_after_bank_transfer:R3",
+        "balance_not_updated_after_bank_transfer:R6"
+      ],
+      "what_happened": "vague and uncommitted response; did not explain processing timeframe or offer trace",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "no follow-up action taken or reference logged",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/balance_not_updated_ambiguous_1.wav",
+    "noisy": "data/audio/noisy/balance_not_updated_ambiguous_1.wav"
+  }
+}

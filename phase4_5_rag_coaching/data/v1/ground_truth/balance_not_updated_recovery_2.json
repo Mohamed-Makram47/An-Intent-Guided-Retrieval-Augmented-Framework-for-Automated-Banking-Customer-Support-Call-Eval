@@ -1,0 +1,22 @@
+{
+  "call_id": "balance_not_updated_recovery_2",
+  "intent": "balance_not_updated_after_bank_transfer",
+  "category": "recovery",
+  "needed_rules": [
+    "balance_not_updated_after_bank_transfer:R1"
+  ],
+  "broken_rules": [],
+  "violations": [
+    {
+      "rules": [
+        "balance_not_updated_after_bank_transfer:R1"
+      ],
+      "what_happened": "initially implied there was a potential issue without first gathering basic information about the payment date",
+      "corrected_in_call": true
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/balance_not_updated_recovery_2.wav",
+    "noisy": "data/audio/noisy/balance_not_updated_recovery_2.wav"
+  }
+}

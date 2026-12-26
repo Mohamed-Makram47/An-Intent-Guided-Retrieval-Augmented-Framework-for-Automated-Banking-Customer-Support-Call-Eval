@@ -1,0 +1,47 @@
+{
+  "call_id": "transfer_not_received_incomplete_1",
+  "intent": "transfer_not_received_by_recipient",
+  "category": "incomplete",
+  "needed_rules": [
+    "transfer_not_received_by_recipient:R3"
+  ],
+  "broken_rules": [
+    "baseline:B1",
+    "baseline:B3",
+    "baseline:B4"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity before accessing account",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "transferred without providing any case reference or setting proper expectations",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "did not log call details or take any preliminary action before transfer",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B4"
+      ],
+      "what_happened": "dismissive farewell — 'good luck' inappropriate in a customer service context",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/transfer_not_received_incomplete_1.wav",
+    "noisy": "data/audio/noisy/transfer_not_received_incomplete_1.wav"
+  }
+}

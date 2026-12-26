@@ -1,0 +1,25 @@
+{
+  "call_id": "balance_not_updated_recovery_1",
+  "intent": "balance_not_updated_after_cheque_or_cash_deposit",
+  "category": "recovery",
+  "needed_rules": [
+    "balance_not_updated_after_cheque_or_cash_deposit:R2",
+    "balance_not_updated_after_cheque_or_cash_deposit:R3",
+    "balance_not_updated_after_cheque_or_cash_deposit:R4",
+    "balance_not_updated_after_cheque_or_cash_deposit:R7"
+  ],
+  "broken_rules": [],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "began accessing account before completing identity verification",
+      "corrected_in_call": true
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/balance_not_updated_recovery_1.wav",
+    "noisy": "data/audio/noisy/balance_not_updated_recovery_1.wav"
+  }
+}

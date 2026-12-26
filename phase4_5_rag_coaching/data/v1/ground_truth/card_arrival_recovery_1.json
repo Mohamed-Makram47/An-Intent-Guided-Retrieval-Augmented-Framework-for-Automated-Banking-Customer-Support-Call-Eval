@@ -1,0 +1,22 @@
+{
+  "call_id": "card_arrival_recovery_1",
+  "intent": "card_arrival",
+  "category": "recovery",
+  "needed_rules": [
+    "card_arrival:R6"
+  ],
+  "broken_rules": [],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "began pulling up account details before completing identity verification",
+      "corrected_in_call": true
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/card_arrival_recovery_1.wav",
+    "noisy": "data/audio/noisy/card_arrival_recovery_1.wav"
+  }
+}

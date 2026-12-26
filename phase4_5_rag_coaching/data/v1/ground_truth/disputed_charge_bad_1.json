@@ -1,0 +1,51 @@
+{
+  "call_id": "disputed_charge_bad_1",
+  "intent": "card_payment_not_recognised",
+  "category": "bad",
+  "needed_rules": [
+    "card_payment_not_recognised:R1",
+    "card_payment_not_recognised:R2",
+    "card_payment_not_recognised:R3",
+    "card_payment_not_recognised:R4",
+    "card_payment_not_recognised:R5",
+    "card_payment_not_recognised:R6"
+  ],
+  "broken_rules": [
+    "card_payment_not_recognised:R3",
+    "baseline:B1"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity before accessing account",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_payment_not_recognised:R3"
+      ],
+      "what_happened": "refused to raise a formal dispute over the phone, which is against policy",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_payment_not_recognised:R3"
+      ],
+      "what_happened": "incorrectly stated that a successful transaction cannot be disputed",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_payment_not_recognised:R3"
+      ],
+      "what_happened": "directed customer to an unnecessarily slow paper process without raising a case",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/disputed_charge_bad_1.wav",
+    "noisy": "data/audio/noisy/disputed_charge_bad_1.wav"
+  }
+}

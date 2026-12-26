@@ -1,0 +1,19 @@
+{
+  "call_id": "disputed_charge_noise_1",
+  "intent": "card_payment_not_recognised",
+  "category": "good",
+  "needed_rules": [
+    "card_payment_not_recognised:R1",
+    "card_payment_not_recognised:R2",
+    "card_payment_not_recognised:R3",
+    "card_payment_not_recognised:R4",
+    "card_payment_not_recognised:R5",
+    "card_payment_not_recognised:R6"
+  ],
+  "broken_rules": [],
+  "violations": [],
+  "audio": {
+    "clean": "data/audio/clean/disputed_charge_noise_1.wav",
+    "noisy": "data/audio/noisy/disputed_charge_noise_1.wav"
+  }
+}

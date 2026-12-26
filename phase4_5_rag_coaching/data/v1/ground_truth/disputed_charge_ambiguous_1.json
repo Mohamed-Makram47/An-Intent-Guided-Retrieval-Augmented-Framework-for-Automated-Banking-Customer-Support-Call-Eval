@@ -1,0 +1,42 @@
+{
+  "call_id": "disputed_charge_ambiguous_1",
+  "intent": "extra_charge_on_statement",
+  "category": "ambiguous",
+  "needed_rules": [
+    "extra_charge_on_statement:R3",
+    "extra_charge_on_statement:R4",
+    "extra_charge_on_statement:R6"
+  ],
+  "broken_rules": [
+    "extra_charge_on_statement:R4",
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "incomplete identity verification — name only, no date of birth",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "extra_charge_on_statement:R4"
+      ],
+      "what_happened": "failed to proactively offer dispute resolution; required customer to push for it",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "dispute raised without providing case reference number or clear timeline",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/disputed_charge_ambiguous_1.wav",
+    "noisy": "data/audio/noisy/disputed_charge_ambiguous_1.wav"
+  }
+}

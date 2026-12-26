@@ -1,0 +1,32 @@
+[
+  {
+    "code": "card_payment_not_recognised:R1",
+    "rule": "Transaction Particulars: The agent must validate value, date and payee of the contested entry.",
+    "source": "card_payment_not_recognised"
+  },
+  {
+    "code": "card_payment_not_recognised:R2",
+    "rule": "Check for Recent Transactions: The agent must review the customer's recent transactions with them to confirm if the disputed transaction is indeed unfamiliar.",
+    "source": "card_payment_not_recognised"
+  },
+  {
+    "code": "card_payment_not_recognised:R3",
+    "rule": "Unknown Transactions – Open a Dispute: The agent must raise a formal dispute on the call, without first asking for proof, a paper form or a branch visit.",
+    "source": "card_payment_not_recognised"
+  },
+  {
+    "code": "card_payment_not_recognised:R4",
+    "rule": "Case Timeline: State the investigation period, the expected credit date and the case reference.",
+    "source": "card_payment_not_recognised"
+  },
+  {
+    "code": "card_payment_not_recognised:R5",
+    "rule": "Charges the Customer Did Not Authorise – Secure the Card: The agent must block or hold the card and offer a replacement and alerts to prevent further unauthorised payments.",
+    "source": "card_payment_not_recognised"
+  },
+  {
+    "code": "card_payment_not_recognised:R6",
+    "rule": "Charges the Customer Did Not Authorise – Record the Merchant: The agent must note the name of the company that took the payment on the customer's record.",
+    "source": "card_payment_not_recognised"
+  }
+]

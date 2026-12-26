@@ -1,0 +1,41 @@
+{
+  "call_id": "transfer_not_received_ambiguous_1",
+  "intent": "transfer_not_received_by_recipient",
+  "category": "ambiguous",
+  "needed_rules": [
+    "transfer_not_received_by_recipient:R3",
+    "transfer_not_received_by_recipient:R4"
+  ],
+  "broken_rules": [
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "incomplete identity verification — name only",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "transfer_not_received_by_recipient:R5",
+        "baseline:B3"
+      ],
+      "what_happened": "did not definitively raise a trace or provide any reference number",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "transfer_not_received_by_recipient:R3"
+      ],
+      "what_happened": "left customer with vague 'few days' timeline and no actionable next step",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/transfer_not_received_ambiguous_1.wav",
+    "noisy": "data/audio/noisy/transfer_not_received_ambiguous_1.wav"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "code": "declined_card_payment:R1",
+    "rule": "Declined Card Payment – Check Card Status: The agent must confirm the card is active, has not expired and is not marked as lost or stolen.",
+    "source": "declined_card_payment"
+  },
+  {
+    "code": "declined_card_payment:R2",
+    "rule": "Card Payments Declined – Check Limits and Blocks: The agent must check the account and tell the customer what triggered the refusal.",
+    "source": "declined_card_payment"
+  },
+  {
+    "code": "declined_card_payment:R3",
+    "rule": "Declined Card Payment – Identify the Card Safely: For a declined payment, the agent must identify the card by its last four digits only. Applies to all declined transaction enquiries.",
+    "source": "declined_card_payment"
+  },
+  {
+    "code": "declined_card_payment:R4",
+    "rule": "Refused Card Transactions – Check Available Balance: The agent must check the available funds, including any pending holds that reduce what can be spent. Applies to unexpected card declines.",
+    "source": "declined_card_payment"
+  },
+  {
+    "code": "declined_card_payment:R5",
+    "rule": "Refused Card Transactions – Run a Test Payment: Applies when a card keeps getting declined in several shops. Where the system shows no cause, the agent must test whether the problem lies with the card chip or the retailer's machine.",
+    "source": "declined_card_payment"
+  },
+  {
+    "code": "declined_card_payment:R6",
+    "rule": "Card Payments Declined – Offer an Alternative: If the payment keeps failing, the agent must offer another way to pay or reactivate the card.",
+    "source": "declined_card_payment"
+  }
+]

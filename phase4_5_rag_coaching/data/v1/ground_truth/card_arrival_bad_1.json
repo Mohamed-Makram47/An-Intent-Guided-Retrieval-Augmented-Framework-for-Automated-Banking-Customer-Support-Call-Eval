@@ -1,0 +1,53 @@
+{
+  "call_id": "card_arrival_bad_1",
+  "intent": "card_arrival",
+  "category": "bad",
+  "needed_rules": [
+    "card_arrival:R1",
+    "card_arrival:R2",
+    "card_arrival:R3",
+    "card_arrival:R4",
+    "card_arrival:R6",
+    "card_arrival:R7"
+  ],
+  "broken_rules": [
+    "card_arrival:R1",
+    "card_arrival:R7",
+    "baseline:B1",
+    "baseline:B2"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity before accessing account",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_arrival:R1"
+      ],
+      "what_happened": "provided incorrect delivery timeframe (stated 2-3 weeks instead of 5-7 working days)",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_arrival:R7"
+      ],
+      "what_happened": "refused to check dispatch address or take any remedial action",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B2"
+      ],
+      "what_happened": "denied escalation request without offering supervisor",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/card_arrival_bad_1.wav",
+    "noisy": "data/audio/noisy/card_arrival_bad_1.wav"
+  }
+}

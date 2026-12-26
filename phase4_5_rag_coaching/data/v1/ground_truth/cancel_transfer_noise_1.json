@@ -1,0 +1,14 @@
+{
+  "call_id": "cancel_transfer_noise_1",
+  "intent": "cancel_transfer",
+  "category": "good",
+  "needed_rules": [
+    "cancel_transfer:R1"
+  ],
+  "broken_rules": [],
+  "violations": [],
+  "audio": {
+    "clean": "data/audio/clean/cancel_transfer_noise_1.wav",
+    "noisy": "data/audio/noisy/cancel_transfer_noise_1.wav"
+  }
+}

@@ -6,28 +6,26 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# Groq API
-GROQ_API_KEY: str = os.getenv("GROQ_API_KEY", "")
-GROQ_MODEL: str = "meta-llama/llama-4-scout-17b-16e-instruct"
-GROQ_EXPERIMENT_MODEL: str = "meta-llama/llama-4-scout-17b-16e-instruct"
-
-# OpenRouter API
-OPENROUTER_API_KEY: str = os.getenv("OPENROUTER_API_KEY", "")
-OPENROUTER_BASE_URL: str = "https://openrouter.ai/api/v1"
-
-# Cerebras API
-CEREBRAS_API_KEY: str = os.getenv("CEREBRAS_API_KEY", "")
-CEREBRAS_BASE_URL: str = "https://api.cerebras.ai/v1"
+# LLM used by the judges and coaching: Llama 4 Scout on Cloudflare Workers AI
+CLOUDFLARE_ACCOUNT_ID: str = os.getenv("CLOUDFLARE_ACCOUNT_ID", "").strip()
+CLOUDFLARE_API_TOKEN: str = os.getenv("CLOUDFLARE_API_TOKEN", "").strip()
+LLM_BASE_URL: str = f"https://api.cloudflare.com/client/v4/accounts/{CLOUDFLARE_ACCOUNT_ID}/ai/v1"
+LLM_MODEL: str = "@cf/meta/llama-4-scout-17b-16e-instruct"
 
 # FAISS / Retrieval
-SIMILARITY_THRESHOLD: float = float(os.getenv("SIMILARITY_THRESHOLD", "0.45"))
-TOP_K: int = int(os.getenv("TOP_K", "5"))
+SIMILARITY_THRESHOLD: float = 0.35
+TOP_K: int = 5
 
 # Embedding model (local, no API needed)
 EMBEDDING_MODEL: str = "all-MiniLM-L6-v2"
 
-# Paths
-MANUALS_DIR: str = "manuals/"
-INDEXES_DIR: str = "data/indexes/"
-MAPS_DIR: str = "data/maps/"
-CLASSIFIER_MODEL_DIR: str = "model/"
+# Paths (calls_64 / original manuals)
+MANUALS_DIR: str = "data/v1/manuals/"
+INDEXES_DIR: str = "data/v1/indexes/"
+MAPS_DIR: str = "data/v1/maps/"
+GLOBAL_INDEX_PATH: str = "data/v1/indexes/global/global.faiss"
+GLOBAL_MAP_PATH: str = "data/v1/indexes/global/global.json"
+
+# Pipeline input and output (main.py)
+CALLS_FILE: str = "data/v1/speech_to_text_calls_128/transcribed_calls_128_with_predicted_intents.json"
+RESULTS_DIR: str = "data/v1/results/"

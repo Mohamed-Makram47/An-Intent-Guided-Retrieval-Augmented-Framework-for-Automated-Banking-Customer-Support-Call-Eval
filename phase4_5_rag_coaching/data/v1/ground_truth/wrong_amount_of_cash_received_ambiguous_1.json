@@ -1,0 +1,50 @@
+{
+  "call_id": "wrong_amount_of_cash_received_ambiguous_1",
+  "intent": "wrong_amount_of_cash_received",
+  "category": "ambiguous",
+  "needed_rules": [
+    "wrong_amount_of_cash_received:R2",
+    "wrong_amount_of_cash_received:R3",
+    "wrong_amount_of_cash_received:R6"
+  ],
+  "broken_rules": [
+    "wrong_amount_of_cash_received:R3",
+    "wrong_amount_of_cash_received:R6",
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "incomplete identity verification — name only",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "wrong_amount_of_cash_received:R3"
+      ],
+      "what_happened": "did not raise formal ATM discrepancy report; only made an internal note",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "wrong_amount_of_cash_received:R6"
+      ],
+      "what_happened": "failed to give customer a case reference number",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "left customer without clear resolution or guarantee of follow-up",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/wrong_amount_of_cash_received_ambiguous_1.wav",
+    "noisy": "data/audio/noisy/wrong_amount_of_cash_received_ambiguous_1.wav"
+  }
+}

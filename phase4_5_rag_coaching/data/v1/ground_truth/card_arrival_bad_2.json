@@ -1,0 +1,49 @@
+{
+  "call_id": "card_arrival_bad_2",
+  "intent": "card_arrival",
+  "category": "bad",
+  "needed_rules": [
+    "card_arrival:R2",
+    "card_arrival:R6",
+    "card_arrival:R7"
+  ],
+  "broken_rules": [
+    "card_arrival:R7",
+    "baseline:B1",
+    "baseline:B4"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity — accessed account on account number alone without further verification",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_arrival:R4"
+      ],
+      "what_happened": "provided incorrect reissue policy (stated 30-day wait, no such policy exists)",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B4"
+      ],
+      "what_happened": "dismissive language: 'not our problem'",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_arrival:R7"
+      ],
+      "what_happened": "did not confirm dispatch address or offer any remedial action",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/card_arrival_bad_2.wav",
+    "noisy": "data/audio/noisy/card_arrival_bad_2.wav"
+  }
+}

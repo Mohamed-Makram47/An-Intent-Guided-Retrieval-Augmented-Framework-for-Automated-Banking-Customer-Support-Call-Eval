@@ -1,0 +1,60 @@
+{
+  "call_id": "card_blocked_bad_1",
+  "intent": "card_not_working",
+  "category": "bad",
+  "needed_rules": [
+    "card_not_working:R1",
+    "card_not_working:R2",
+    "card_not_working:R3",
+    "card_not_working:R4",
+    "card_not_working:R5",
+    "card_not_working:R6"
+  ],
+  "broken_rules": [
+    "card_not_working:R4",
+    "card_not_working:R5",
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_not_working:R5"
+      ],
+      "what_happened": "failed to check card block reason on account system",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_not_working:R5"
+      ],
+      "what_happened": "directed customer to branch unnecessarily — card unblocking can be done over the phone",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_not_working:R4"
+      ],
+      "what_happened": "provided incorrect card delivery timeframe (stated two weeks)",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "left card blocked with no action taken or reference provided",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/card_blocked_bad_1.wav",
+    "noisy": "data/audio/noisy/card_blocked_bad_1.wav"
+  }
+}

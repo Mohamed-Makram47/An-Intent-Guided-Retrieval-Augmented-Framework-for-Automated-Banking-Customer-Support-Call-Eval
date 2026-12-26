@@ -1,0 +1,37 @@
+[
+  {
+    "code": "get_disposable_virtual_card:R1",
+    "rule": "Verify Eligibility: The agent must verify if the customer is eligible for a disposable virtual card by checking their account status and card issuance history.",
+    "source": "get_disposable_virtual_card"
+  },
+  {
+    "code": "get_disposable_virtual_card:R2",
+    "rule": "Explain Disposable Virtual Card: The agent must provide a clear explanation of what a disposable virtual card is, its uses, and its limitations.",
+    "source": "get_disposable_virtual_card"
+  },
+  {
+    "code": "get_disposable_virtual_card:R3",
+    "rule": "Provide Card Details: The agent must provide the customer with details on how to obtain a disposable virtual card, including any required mobile app or online banking actions.",
+    "source": "get_disposable_virtual_card"
+  },
+  {
+    "code": "get_disposable_virtual_card:R4",
+    "rule": "Inform Deposit Options: The agent must inform the customer of the available options for depositing funds into their disposable virtual card, such as linked bank accounts or mobile deposit.",
+    "source": "get_disposable_virtual_card"
+  },
+  {
+    "code": "get_disposable_virtual_card:R5",
+    "rule": "Guide Mobile App Usage: If the customer inquires about using the mobile app with a disposable virtual card, the agent must provide step-by-step instructions on how to add and use the card within the app.",
+    "source": "get_disposable_virtual_card"
+  },
+  {
+    "code": "get_disposable_virtual_card:R6",
+    "rule": "Check Card Availability: The agent must check the availability of disposable virtual cards for the customer's specific account type and inform them of any restrictions or requirements.",
+    "source": "get_disposable_virtual_card"
+  },
+  {
+    "code": "get_disposable_virtual_card:R7",
+    "rule": "Provide Card Limitations: The agent must inform the customer of any limitations or expiration dates associated with the disposable virtual card.",
+    "source": "get_disposable_virtual_card"
+  }
+]

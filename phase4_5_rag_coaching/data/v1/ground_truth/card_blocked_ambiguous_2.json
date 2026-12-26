@@ -1,0 +1,42 @@
+{
+  "call_id": "card_blocked_ambiguous_2",
+  "intent": "card_not_working",
+  "category": "ambiguous",
+  "needed_rules": [
+    "card_not_working:R1",
+    "card_not_working:R5",
+    "card_not_working:R7"
+  ],
+  "broken_rules": [
+    "card_not_working:R5",
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "incomplete identity verification — name and card last four digits only; no date of birth",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_not_working:R5"
+      ],
+      "what_happened": "unable to confirm reason for block; provided vague explanation",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "submitted removal request without confirming outcome or providing reference number",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/card_blocked_ambiguous_2.wav",
+    "noisy": "data/audio/noisy/card_blocked_ambiguous_2.wav"
+  }
+}

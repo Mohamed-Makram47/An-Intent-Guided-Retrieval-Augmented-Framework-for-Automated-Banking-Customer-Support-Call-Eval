@@ -1,0 +1,22 @@
+{
+  "call_id": "disputed_charge_recovery_1",
+  "intent": "card_payment_not_recognised",
+  "category": "recovery",
+  "needed_rules": [
+    "card_payment_not_recognised:R4"
+  ],
+  "broken_rules": [],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "accessed account details before completing identity verification",
+      "corrected_in_call": true
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/disputed_charge_recovery_1.wav",
+    "noisy": "data/audio/noisy/disputed_charge_recovery_1.wav"
+  }
+}

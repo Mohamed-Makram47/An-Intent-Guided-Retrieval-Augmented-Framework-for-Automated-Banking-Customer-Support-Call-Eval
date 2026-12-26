@@ -1,0 +1,25 @@
+{
+  "call_id": "wrong_amount_of_cash_received_recovery_1",
+  "intent": "wrong_amount_of_cash_received",
+  "category": "recovery",
+  "needed_rules": [
+    "wrong_amount_of_cash_received:R2",
+    "wrong_amount_of_cash_received:R3",
+    "wrong_amount_of_cash_received:R5",
+    "wrong_amount_of_cash_received:R6"
+  ],
+  "broken_rules": [],
+  "violations": [
+    {
+      "rules": [
+        "wrong_amount_of_cash_received:R3"
+      ],
+      "what_happened": "initially directed customer to branch unnecessarily; corrected before customer disconnected",
+      "corrected_in_call": true
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/wrong_amount_of_cash_received_recovery_1.wav",
+    "noisy": "data/audio/noisy/wrong_amount_of_cash_received_recovery_1.wav"
+  }
+}

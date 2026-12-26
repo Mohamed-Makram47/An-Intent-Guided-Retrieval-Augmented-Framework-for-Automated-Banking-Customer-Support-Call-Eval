@@ -1,0 +1,46 @@
+{
+  "call_id": "card_arrival_incomplete_1",
+  "intent": "card_arrival",
+  "category": "incomplete",
+  "needed_rules": [
+    "card_arrival:R6"
+  ],
+  "broken_rules": [
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity before accessing account details",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "transferred call without addressing or resolving the customer's question",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_arrival:R7"
+      ],
+      "what_happened": "did not confirm dispatch address before transfer despite direct request",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "call ended without resolution or clear next steps",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/card_arrival_incomplete_1.wav",
+    "noisy": "data/audio/noisy/card_arrival_incomplete_1.wav"
+  }
+}

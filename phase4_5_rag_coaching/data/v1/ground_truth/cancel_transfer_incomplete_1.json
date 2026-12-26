@@ -1,0 +1,47 @@
+{
+  "call_id": "cancel_transfer_incomplete_1",
+  "intent": "cancel_transfer",
+  "category": "incomplete",
+  "needed_rules": [
+    "cancel_transfer:R2",
+    "cancel_transfer:R6"
+  ],
+  "broken_rules": [
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "cancel_transfer:R1"
+      ],
+      "what_happened": "did not immediately raise payment recall; deferred to online form unnecessarily",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "committed to callback without certainty; left customer waiting with no active case reference",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "customer left with urgent unresolved issue and no reference number",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/cancel_transfer_incomplete_1.wav",
+    "noisy": "data/audio/noisy/cancel_transfer_incomplete_1.wav"
+  }
+}

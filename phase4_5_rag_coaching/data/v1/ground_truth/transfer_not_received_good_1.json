@@ -1,0 +1,14 @@
+{
+  "call_id": "transfer_not_received_good_1",
+  "intent": "transfer_not_received_by_recipient",
+  "category": "good",
+  "needed_rules": [
+    "transfer_not_received_by_recipient:R6"
+  ],
+  "broken_rules": [],
+  "violations": [],
+  "audio": {
+    "clean": "data/audio/clean/transfer_not_received_good_1.wav",
+    "noisy": "data/audio/noisy/transfer_not_received_good_1.wav"
+  }
+}

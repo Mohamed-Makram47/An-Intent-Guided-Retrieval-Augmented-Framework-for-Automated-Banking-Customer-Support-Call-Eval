@@ -1,0 +1,84 @@
+[
+  {
+    "call_id": "balance_not_updated_ambiguous_1_clean",
+    "fine_label_predicted": "balance_not_updated_after_bank_transfer, pending_transfer, balance_not_updated_after_cheque_or_cash_deposit",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"Hi, First National, how can I help?\"",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "balance_not_updated_after_bank_transfer:R3",
+        "evidence": "Agent: \"It should update soon. These things take time.\"",
+        "reason": "The agent did not provide a clear timeline for when the transfer would clear and show in the balance."
+      },
+      {
+        "turn": 10,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"I'd expect so, yes. Just keep an eye on it.\"",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "pending_transfer:R1",
+        "evidence": "Agent: \"Okay, looking at your account, I can see a transfer pending.\"",
+        "reason": "Although the agent checked the transfer status, they did not explicitly verify the current status of the pending transfer by checking the transfer details in the customer's account records and share it with the customer."
+      }
+    ],
+    "overall_summary": "",
+    "original_call_id": "balance_not_updated_ambiguous_1",
+    "condition": "clean",
+    "record_id": "asr_2d231fca97a3381f",
+    "fine_label_expected": "balance_not_updated_after_bank_transfer",
+    "retrieved_rules": [
+      {
+        "code": "balance_not_updated_after_bank_transfer:R6",
+        "score": 0.5545,
+        "fallback": false
+      },
+      {
+        "code": "pending_transfer:R4",
+        "score": 0.5352,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R4",
+        "score": 0.5343,
+        "fallback": false
+      },
+      {
+        "code": "pending_transfer:R1",
+        "score": 0.5112,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R3",
+        "score": 0.5097,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "c32f593f7ad5a375",
+    "corrected": [],
+    "score": {
+      "call_id": "balance_not_updated_ambiguous_1_clean",
+      "policy_compliance": 33.3,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action or provide a clear solution, only offered vague reassurance that the issue would resolve soon.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's tone was somewhat dismissive and lacking in empathy, using phrases like 'These things take time' and 'It doesn't look wrong'."
+      },
+      "final_score": 42.7,
+      "grade": "D"
+    }
+  }
+]

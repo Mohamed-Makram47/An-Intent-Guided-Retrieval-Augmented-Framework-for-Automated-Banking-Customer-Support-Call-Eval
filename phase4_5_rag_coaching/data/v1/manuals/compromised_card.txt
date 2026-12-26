@@ -1,0 +1,11 @@
+- compromised_card:R1 — Verify the customer's identity with security questions before acting.
+
+- compromised_card:R2 — Flag the account as possibly compromised and note the reported problem.
+
+- compromised_card:R3 — Offer to cancel the compromised card and issue a new one.
+
+- compromised_card:R4 — Open a dispute for any unauthorized transactions and give a reference number.
+
+- compromised_card:R5 — Advise the customer to monitor the account and report suspicious activity.
+
+- compromised_card:R6 — Start an investigation for card theft or a data breach and say when to expect a follow-up.

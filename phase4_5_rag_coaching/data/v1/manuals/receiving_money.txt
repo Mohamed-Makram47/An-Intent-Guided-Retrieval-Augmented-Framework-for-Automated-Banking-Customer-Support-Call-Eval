@@ -1,0 +1,13 @@
+- receiving_money:R1 — Tell the customer the available ways to receive money.
+
+- receiving_money:R2 — Explain that other currencies can be held, and that conversion fees may apply.
+
+- receiving_money:R3 — Give the account details someone needs to send money to the customer.
+
+- receiving_money:R4 — Check that the account can receive international payments in the needed currency.
+
+- receiving_money:R5 — Say what details an employer needs to pay a salary into the account.
+
+- receiving_money:R6 — Explain how receiving a salary differs from receiving money from a friend.
+
+- receiving_money:R7 — Offer to trace expected money that has not arrived.

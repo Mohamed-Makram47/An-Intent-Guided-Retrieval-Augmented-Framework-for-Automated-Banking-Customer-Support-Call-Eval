@@ -1,0 +1,16 @@
+{
+  "call_id": "balance_not_updated_good_1",
+  "intent": "balance_not_updated_after_bank_transfer",
+  "category": "good",
+  "needed_rules": [
+    "balance_not_updated_after_bank_transfer:R1",
+    "balance_not_updated_after_bank_transfer:R4",
+    "balance_not_updated_after_bank_transfer:R6"
+  ],
+  "broken_rules": [],
+  "violations": [],
+  "audio": {
+    "clean": "data/audio/clean/balance_not_updated_good_1.wav",
+    "noisy": "data/audio/noisy/balance_not_updated_good_1.wav"
+  }
+}

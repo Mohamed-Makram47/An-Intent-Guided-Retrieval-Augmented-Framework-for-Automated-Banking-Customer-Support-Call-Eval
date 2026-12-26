@@ -1,0 +1,14 @@
+{
+  "call_id": "card_blocked_good_1",
+  "intent": "card_not_working",
+  "category": "good",
+  "needed_rules": [
+    "card_not_working:R2"
+  ],
+  "broken_rules": [],
+  "violations": [],
+  "audio": {
+    "clean": "data/audio/clean/card_blocked_good_1.wav",
+    "noisy": "data/audio/noisy/card_blocked_good_1.wav"
+  }
+}

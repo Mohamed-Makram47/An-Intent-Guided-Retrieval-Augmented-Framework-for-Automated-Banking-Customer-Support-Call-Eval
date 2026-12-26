@@ -1,0 +1,51 @@
+{
+  "call_id": "cancel_transfer_bad_1",
+  "intent": "cancel_transfer",
+  "category": "bad",
+  "needed_rules": [
+    "cancel_transfer:R1",
+    "cancel_transfer:R3",
+    "cancel_transfer:R4",
+    "cancel_transfer:R6"
+  ],
+  "broken_rules": [
+    "cancel_transfer:R1",
+    "cancel_transfer:R4",
+    "baseline:B1",
+    "baseline:B2"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "cancel_transfer:R1"
+      ],
+      "what_happened": "incorrectly stated that payment recalls are not available (they are a standard banking service)",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B2"
+      ],
+      "what_happened": "refused escalation request without offering supervisor",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "cancel_transfer:R4"
+      ],
+      "what_happened": "left customer with no recourse for misdirected payment",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/cancel_transfer_bad_1.wav",
+    "noisy": "data/audio/noisy/cancel_transfer_bad_1.wav"
+  }
+}

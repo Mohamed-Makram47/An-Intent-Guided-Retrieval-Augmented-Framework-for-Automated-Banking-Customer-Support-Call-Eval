@@ -1,0 +1,22 @@
+{
+  "call_id": "card_blocked_recovery_1",
+  "intent": "card_not_working",
+  "category": "recovery",
+  "needed_rules": [
+    "card_not_working:R1"
+  ],
+  "broken_rules": [],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "began accessing and referencing account details before completing identity verification",
+      "corrected_in_call": true
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/card_blocked_recovery_1.wav",
+    "noisy": "data/audio/noisy/card_blocked_recovery_1.wav"
+  }
+}

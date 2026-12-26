@@ -1,0 +1,47 @@
+{
+  "call_id": "disputed_charge_incomplete_1",
+  "intent": "card_payment_not_recognised",
+  "category": "incomplete",
+  "needed_rules": [
+    "card_payment_not_recognised:R5"
+  ],
+  "broken_rules": [
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity — used account number only, no date of birth",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "card_payment_not_recognised:R3",
+        "baseline:B3"
+      ],
+      "what_happened": "transferred without raising any preliminary case or providing customer a reference number",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "did not advise customer of hold time before transfer",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "issue left entirely unresolved; no provisional action taken",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/disputed_charge_incomplete_1.wav",
+    "noisy": "data/audio/noisy/disputed_charge_incomplete_1.wav"
+  }
+}

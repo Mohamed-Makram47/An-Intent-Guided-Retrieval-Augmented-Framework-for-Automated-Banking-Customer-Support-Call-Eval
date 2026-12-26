@@ -1,0 +1,14 @@
+{
+  "call_id": "balance_not_updated_noise_1",
+  "intent": "balance_not_updated_after_bank_transfer",
+  "category": "good",
+  "needed_rules": [
+    "balance_not_updated_after_bank_transfer:R1"
+  ],
+  "broken_rules": [],
+  "violations": [],
+  "audio": {
+    "clean": "data/audio/clean/balance_not_updated_noise_1.wav",
+    "noisy": "data/audio/noisy/balance_not_updated_noise_1.wav"
+  }
+}

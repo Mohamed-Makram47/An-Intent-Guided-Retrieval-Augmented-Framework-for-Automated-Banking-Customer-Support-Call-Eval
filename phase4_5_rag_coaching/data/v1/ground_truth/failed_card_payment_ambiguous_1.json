@@ -1,0 +1,43 @@
+{
+  "call_id": "failed_card_payment_ambiguous_1",
+  "intent": "declined_card_payment",
+  "category": "ambiguous",
+  "needed_rules": [
+    "declined_card_payment:R2",
+    "declined_card_payment:R4",
+    "declined_card_payment:R5",
+    "declined_card_payment:R6"
+  ],
+  "broken_rules": [
+    "declined_card_payment:R5",
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "incomplete identity verification — name only",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "declined_card_payment:R5"
+      ],
+      "what_happened": "unable to diagnose decline reason; applied vague 'system refresh' without explanation",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "no reference or follow-up mechanism provided if issue persists",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/failed_card_payment_ambiguous_1.wav",
+    "noisy": "data/audio/noisy/failed_card_payment_ambiguous_1.wav"
+  }
+}

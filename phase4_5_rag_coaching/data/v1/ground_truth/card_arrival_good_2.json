@@ -1,0 +1,15 @@
+{
+  "call_id": "card_arrival_good_2",
+  "intent": "card_arrival",
+  "category": "good",
+  "needed_rules": [
+    "card_arrival:R1",
+    "card_arrival:R6"
+  ],
+  "broken_rules": [],
+  "violations": [],
+  "audio": {
+    "clean": "data/audio/clean/card_arrival_good_2.wav",
+    "noisy": "data/audio/noisy/card_arrival_good_2.wav"
+  }
+}

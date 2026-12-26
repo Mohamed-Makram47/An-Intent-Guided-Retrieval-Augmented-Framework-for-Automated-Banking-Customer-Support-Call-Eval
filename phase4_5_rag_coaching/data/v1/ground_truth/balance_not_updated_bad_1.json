@@ -1,0 +1,43 @@
+{
+  "call_id": "balance_not_updated_bad_1",
+  "intent": "balance_not_updated_after_bank_transfer",
+  "category": "bad",
+  "needed_rules": [
+    "balance_not_updated_after_bank_transfer:R2",
+    "balance_not_updated_after_bank_transfer:R3",
+    "balance_not_updated_after_bank_transfer:R4"
+  ],
+  "broken_rules": [
+    "balance_not_updated_after_bank_transfer:R2",
+    "baseline:B1",
+    "baseline:B4"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity before discussing account",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "balance_not_updated_after_bank_transfer:R6"
+      ],
+      "what_happened": "provided incorrect trace policy (stated 3 working days; correct policy allows same-day trace for delayed Faster Payments)",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "balance_not_updated_after_bank_transfer:R2",
+        "baseline:B4"
+      ],
+      "what_happened": "dismissive and unhelpful; offered no investigation or follow-up",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/balance_not_updated_bad_1.wav",
+    "noisy": "data/audio/noisy/balance_not_updated_bad_1.wav"
+  }
+}

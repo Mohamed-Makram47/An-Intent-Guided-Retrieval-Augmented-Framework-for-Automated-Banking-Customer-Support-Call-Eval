@@ -1,0 +1,33 @@
+{
+  "call_id": "card_arrival_ambiguous_1",
+  "intent": "card_arrival",
+  "category": "ambiguous",
+  "needed_rules": [
+    "card_arrival:R3",
+    "card_arrival:R6"
+  ],
+  "broken_rules": [
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "incomplete identity verification — name and postcode only, date of birth not collected",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "no proactive offer to reissue or set a concrete follow-up deadline",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/card_arrival_ambiguous_1.wav",
+    "noisy": "data/audio/noisy/card_arrival_ambiguous_1.wav"
+  }
+}

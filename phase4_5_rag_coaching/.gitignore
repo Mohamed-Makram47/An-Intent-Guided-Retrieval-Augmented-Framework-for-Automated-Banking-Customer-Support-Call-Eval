@@ -20,8 +20,6 @@ env/
 data/policy_index.faiss
 data/policy_map.json
 data/results.json
-data/indexes/
-data/maps/
 
 # Calibration artifacts (generated on-demand)
 calibrate_results.txt
@@ -49,3 +47,19 @@ issue_type_classification_model3/model/best_roberta.pt
 issue_type_classification_model/inference/upload_to_hf.py
 issue_type_classification_model/inference/test_model.py
 issue_type_classification_model3/sbert_centroids.npy
+
+# Old versions, kept locally only
+archive/
+
+# Keep the v1 search files in git (they were already tracked)
+!data/v1/indexes/**/*.faiss
+
+# Real call recording (52 MB), kept locally only
+data/real_call/*.wav
+
+# v2 data and the classifier model, kept locally only
+/data/v2/
+/model/
+
+# The 128 call recordings (about 400 MB), kept locally only
+/data/v1/audio/

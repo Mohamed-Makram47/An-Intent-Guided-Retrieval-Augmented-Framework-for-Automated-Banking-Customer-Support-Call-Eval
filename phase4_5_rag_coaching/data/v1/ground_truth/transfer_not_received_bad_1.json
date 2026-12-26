@@ -1,0 +1,47 @@
+{
+  "call_id": "transfer_not_received_bad_1",
+  "intent": "transfer_not_received_by_recipient",
+  "category": "bad",
+  "needed_rules": [
+    "transfer_not_received_by_recipient:R1",
+    "transfer_not_received_by_recipient:R4"
+  ],
+  "broken_rules": [
+    "baseline:B1",
+    "baseline:B4"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "transfer_not_received_by_recipient:R5"
+      ],
+      "what_happened": "provided incorrect trace policy (stated 2 weeks; trace can be initiated immediately)",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "transfer_not_received_by_recipient:R5"
+      ],
+      "what_happened": "failed to raise a payment trace or take any remedial action",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B4"
+      ],
+      "what_happened": "dismissive and unhelpful throughout",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/transfer_not_received_bad_1.wav",
+    "noisy": "data/audio/noisy/transfer_not_received_bad_1.wav"
+  }
+}

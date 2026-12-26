@@ -1,0 +1,39 @@
+{
+  "call_id": "card_blocked_incomplete_1",
+  "intent": "card_not_working",
+  "category": "incomplete",
+  "needed_rules": [
+    "card_not_working:R6"
+  ],
+  "broken_rules": [
+    "baseline:B1",
+    "baseline:B3"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity before accessing account",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "transferred customer in urgent situation without attempting any preliminary action",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B3"
+      ],
+      "what_happened": "call ended without resolution; customer left in distress at checkout",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/card_blocked_incomplete_1.wav",
+    "noisy": "data/audio/noisy/card_blocked_incomplete_1.wav"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "call_id": "transfer_not_received_bad_2",
+  "intent": "receiving_money",
+  "category": "bad",
+  "needed_rules": [
+    "receiving_money:R5",
+    "receiving_money:R7"
+  ],
+  "broken_rules": [
+    "receiving_money:R7",
+    "baseline:B1",
+    "baseline:B4"
+  ],
+  "violations": [
+    {
+      "rules": [
+        "baseline:B1"
+      ],
+      "what_happened": "failed to verify customer identity properly",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "receiving_money:R7"
+      ],
+      "what_happened": "refused to raise a payment trace despite payment being confirmed sent from other bank",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "receiving_money:R7"
+      ],
+      "what_happened": "incorrectly stated that the receiving bank cannot trace incoming payments",
+      "corrected_in_call": false
+    },
+    {
+      "rules": [
+        "baseline:B4"
+      ],
+      "what_happened": "dismissive throughout; offered no actionable assistance",
+      "corrected_in_call": false
+    }
+  ],
+  "audio": {
+    "clean": "data/audio/clean/transfer_not_received_bad_2.wav",
+    "noisy": "data/audio/noisy/transfer_not_received_bad_2.wav"
+  }
+}

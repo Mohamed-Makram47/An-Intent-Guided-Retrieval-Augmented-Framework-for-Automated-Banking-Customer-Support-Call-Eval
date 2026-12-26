@@ -1,0 +1,17 @@
+{
+  "call_id": "wrong_amount_of_cash_received_good_2",
+  "intent": "wrong_amount_of_cash_received",
+  "category": "good",
+  "needed_rules": [
+    "wrong_amount_of_cash_received:R1",
+    "wrong_amount_of_cash_received:R2",
+    "wrong_amount_of_cash_received:R3",
+    "wrong_amount_of_cash_received:R5"
+  ],
+  "broken_rules": [],
+  "violations": [],
+  "audio": {
+    "clean": "data/audio/clean/wrong_amount_of_cash_received_good_2.wav",
+    "noisy": "data/audio/noisy/wrong_amount_of_cash_received_good_2.wav"
+  }
+}

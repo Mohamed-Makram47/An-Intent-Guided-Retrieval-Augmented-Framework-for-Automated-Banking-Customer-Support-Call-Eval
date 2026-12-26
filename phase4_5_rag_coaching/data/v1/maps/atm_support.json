@@ -1,0 +1,32 @@
+[
+  {
+    "code": "atm_support:R1",
+    "rule": "Provide ATM Network Information: Inform the customer of the specific ATM networks that are compatible with their card, such as Allpoint, Plus, or Cirrus.",
+    "source": "atm_support"
+  },
+  {
+    "code": "atm_support:R2",
+    "rule": "Offer ATM Locator Tool: Direct the customer to use the bank's online ATM locator tool or mobile app to find nearby ATMs that accept their card.",
+    "source": "atm_support"
+  },
+  {
+    "code": "atm_support:R3",
+    "rule": "Identify Compatible ATMs: If the customer has a specific ATM in mind, verify whether that ATM is compatible with their card by checking the ATM's logo against the networks their card is part of.",
+    "source": "atm_support"
+  },
+  {
+    "code": "atm_support:R4",
+    "rule": "Disclose Potential Fees: Inform the customer that using an out-of-network ATM may incur fees from both the ATM operator and the bank.",
+    "source": "atm_support"
+  },
+  {
+    "code": "atm_support:R5",
+    "rule": "Provide Alternative Solutions: If the customer is having trouble finding an ATM, suggest alternative solutions such as withdrawing cash at a bank branch or using a debit card at a retail store.",
+    "source": "atm_support"
+  },
+  {
+    "code": "atm_support:R6",
+    "rule": "Confirm International Compatibility: If the customer plans to travel abroad, confirm whether their card is compatible with international ATM networks and provide information on any foreign transaction fees.",
+    "source": "atm_support"
+  }
+]
