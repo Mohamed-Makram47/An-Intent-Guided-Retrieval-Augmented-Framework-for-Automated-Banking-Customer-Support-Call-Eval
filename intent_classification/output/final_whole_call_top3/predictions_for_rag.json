@@ -1,0 +1,578 @@
+[
+  {
+    "call_id": "balance_not_updated_ambiguous_1",
+    "predicted_intent": "balance_not_updated_after_bank_transfer",
+    "predicted_intents": [
+      "balance_not_updated_after_bank_transfer",
+      "transfer_not_received_by_recipient",
+      "balance_not_updated_after_cheque_or_cash_deposit"
+    ]
+  },
+  {
+    "call_id": "balance_not_updated_bad_1",
+    "predicted_intent": "balance_not_updated_after_bank_transfer",
+    "predicted_intents": [
+      "balance_not_updated_after_bank_transfer",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "transfer_not_received_by_recipient"
+    ]
+  },
+  {
+    "call_id": "balance_not_updated_good_1",
+    "predicted_intent": "balance_not_updated_after_bank_transfer",
+    "predicted_intents": [
+      "balance_not_updated_after_bank_transfer",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "transfer_not_received_by_recipient"
+    ]
+  },
+  {
+    "call_id": "balance_not_updated_good_2",
+    "predicted_intent": "balance_not_updated_after_cheque_or_cash_deposit",
+    "predicted_intents": [
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "transfer_not_received_by_recipient",
+      "balance_not_updated_after_bank_transfer"
+    ]
+  },
+  {
+    "call_id": "balance_not_updated_incomplete_1",
+    "predicted_intent": "balance_not_updated_after_bank_transfer",
+    "predicted_intents": [
+      "balance_not_updated_after_bank_transfer",
+      "pending_transfer",
+      "transfer_not_received_by_recipient"
+    ]
+  },
+  {
+    "call_id": "balance_not_updated_noise_1",
+    "predicted_intent": "balance_not_updated_after_bank_transfer",
+    "predicted_intents": [
+      "balance_not_updated_after_bank_transfer",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "cash_withdrawal_not_recognised"
+    ]
+  },
+  {
+    "call_id": "balance_not_updated_recovery_1",
+    "predicted_intent": "balance_not_updated_after_cheque_or_cash_deposit",
+    "predicted_intents": [
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "balance_not_updated_after_bank_transfer",
+      "transfer_not_received_by_recipient"
+    ]
+  },
+  {
+    "call_id": "balance_not_updated_recovery_2",
+    "predicted_intent": "balance_not_updated_after_cheque_or_cash_deposit",
+    "predicted_intents": [
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "receiving_money",
+      "balance_not_updated_after_bank_transfer"
+    ]
+  },
+  {
+    "call_id": "cancel_transfer_ambiguous_1",
+    "predicted_intent": "reverted_card_payment",
+    "predicted_intents": [
+      "reverted_card_payment",
+      "cancel_transfer",
+      "card_payment_not_recognised"
+    ]
+  },
+  {
+    "call_id": "cancel_transfer_bad_1",
+    "predicted_intent": "cancel_transfer",
+    "predicted_intents": [
+      "cancel_transfer",
+      "cash_withdrawal_not_recognised",
+      "direct_debit_payment_not_recognised"
+    ]
+  },
+  {
+    "call_id": "cancel_transfer_good_1",
+    "predicted_intent": "cancel_transfer",
+    "predicted_intents": [
+      "cancel_transfer",
+      "balance_not_updated_after_bank_transfer",
+      "transfer_not_received_by_recipient"
+    ]
+  },
+  {
+    "call_id": "cancel_transfer_good_2",
+    "predicted_intent": "cancel_transfer",
+    "predicted_intents": [
+      "cancel_transfer",
+      "cash_withdrawal_not_recognised",
+      "wrong_amount_of_cash_received"
+    ]
+  },
+  {
+    "call_id": "cancel_transfer_incomplete_1",
+    "predicted_intent": "cancel_transfer",
+    "predicted_intents": [
+      "cancel_transfer",
+      "direct_debit_payment_not_recognised",
+      "failed_transfer"
+    ]
+  },
+  {
+    "call_id": "cancel_transfer_noise_1",
+    "predicted_intent": "cancel_transfer",
+    "predicted_intents": [
+      "cancel_transfer",
+      "wrong_amount_of_cash_received",
+      "cash_withdrawal_not_recognised"
+    ]
+  },
+  {
+    "call_id": "cancel_transfer_recovery_1",
+    "predicted_intent": "cancel_transfer",
+    "predicted_intents": [
+      "cancel_transfer",
+      "wrong_amount_of_cash_received",
+      "cash_withdrawal_not_recognised"
+    ]
+  },
+  {
+    "call_id": "cancel_transfer_recovery_2",
+    "predicted_intent": "cancel_transfer",
+    "predicted_intents": [
+      "cancel_transfer",
+      "reverted_card_payment",
+      "card_payment_not_recognised"
+    ]
+  },
+  {
+    "call_id": "card_arrival_ambiguous_1",
+    "predicted_intent": "card_arrival",
+    "predicted_intents": [
+      "card_arrival",
+      "card_delivery_estimate",
+      "direct_debit_payment_not_recognised"
+    ]
+  },
+  {
+    "call_id": "card_arrival_bad_1",
+    "predicted_intent": "card_arrival",
+    "predicted_intents": [
+      "card_arrival",
+      "card_delivery_estimate",
+      "transfer_not_received_by_recipient"
+    ]
+  },
+  {
+    "call_id": "card_arrival_bad_2",
+    "predicted_intent": "card_arrival",
+    "predicted_intents": [
+      "card_arrival",
+      "card_delivery_estimate",
+      "order_physical_card"
+    ]
+  },
+  {
+    "call_id": "card_arrival_good_1",
+    "predicted_intent": "card_arrival",
+    "predicted_intents": [
+      "card_arrival",
+      "card_delivery_estimate",
+      "card_about_to_expire"
+    ]
+  },
+  {
+    "call_id": "card_arrival_good_2",
+    "predicted_intent": "card_arrival",
+    "predicted_intents": [
+      "card_arrival",
+      "pending_card_payment",
+      "card_about_to_expire"
+    ]
+  },
+  {
+    "call_id": "card_arrival_incomplete_1",
+    "predicted_intent": "card_arrival",
+    "predicted_intents": [
+      "card_arrival",
+      "card_delivery_estimate",
+      "order_physical_card"
+    ]
+  },
+  {
+    "call_id": "card_arrival_noise_1",
+    "predicted_intent": "card_arrival",
+    "predicted_intents": [
+      "card_arrival",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_delivery_estimate"
+    ]
+  },
+  {
+    "call_id": "card_arrival_recovery_1",
+    "predicted_intent": "card_arrival",
+    "predicted_intents": [
+      "card_arrival",
+      "lost_or_stolen_card",
+      "card_about_to_expire"
+    ]
+  },
+  {
+    "call_id": "card_blocked_ambiguous_1",
+    "predicted_intent": "card_not_working",
+    "predicted_intents": [
+      "card_not_working",
+      "declined_card_payment",
+      "declined_cash_withdrawal"
+    ]
+  },
+  {
+    "call_id": "card_blocked_ambiguous_2",
+    "predicted_intent": "card_not_working",
+    "predicted_intents": [
+      "card_not_working",
+      "declined_cash_withdrawal",
+      "declined_card_payment"
+    ]
+  },
+  {
+    "call_id": "card_blocked_bad_1",
+    "predicted_intent": "declined_card_payment",
+    "predicted_intents": [
+      "declined_card_payment",
+      "declined_cash_withdrawal",
+      "card_not_working"
+    ]
+  },
+  {
+    "call_id": "card_blocked_good_1",
+    "predicted_intent": "transaction_charged_twice",
+    "predicted_intents": [
+      "transaction_charged_twice",
+      "declined_card_payment",
+      "declined_cash_withdrawal"
+    ]
+  },
+  {
+    "call_id": "card_blocked_good_2",
+    "predicted_intent": "declined_card_payment",
+    "predicted_intents": [
+      "declined_card_payment",
+      "reverted_card_payment",
+      "card_not_working"
+    ]
+  },
+  {
+    "call_id": "card_blocked_incomplete_1",
+    "predicted_intent": "card_not_working",
+    "predicted_intents": [
+      "card_not_working",
+      "lost_or_stolen_card",
+      "card_swallowed"
+    ]
+  },
+  {
+    "call_id": "card_blocked_noise_1",
+    "predicted_intent": "transaction_charged_twice",
+    "predicted_intents": [
+      "transaction_charged_twice",
+      "declined_card_payment",
+      "declined_cash_withdrawal"
+    ]
+  },
+  {
+    "call_id": "card_blocked_recovery_1",
+    "predicted_intent": "direct_debit_payment_not_recognised",
+    "predicted_intents": [
+      "direct_debit_payment_not_recognised",
+      "declined_card_payment",
+      "reverted_card_payment"
+    ]
+  },
+  {
+    "call_id": "disputed_charge_ambiguous_1",
+    "predicted_intent": "extra_charge_on_statement",
+    "predicted_intents": [
+      "extra_charge_on_statement",
+      "card_payment_fee_charged",
+      "reverted_card_payment"
+    ]
+  },
+  {
+    "call_id": "disputed_charge_bad_1",
+    "predicted_intent": "direct_debit_payment_not_recognised",
+    "predicted_intents": [
+      "direct_debit_payment_not_recognised",
+      "card_payment_not_recognised",
+      "reverted_card_payment"
+    ]
+  },
+  {
+    "call_id": "disputed_charge_bad_2",
+    "predicted_intent": "extra_charge_on_statement",
+    "predicted_intents": [
+      "extra_charge_on_statement",
+      "direct_debit_payment_not_recognised",
+      "card_payment_not_recognised"
+    ]
+  },
+  {
+    "call_id": "disputed_charge_good_1",
+    "predicted_intent": "extra_charge_on_statement",
+    "predicted_intents": [
+      "extra_charge_on_statement",
+      "direct_debit_payment_not_recognised",
+      "card_payment_not_recognised"
+    ]
+  },
+  {
+    "call_id": "disputed_charge_good_2",
+    "predicted_intent": "card_payment_not_recognised",
+    "predicted_intents": [
+      "card_payment_not_recognised",
+      "extra_charge_on_statement",
+      "card_payment_fee_charged"
+    ]
+  },
+  {
+    "call_id": "disputed_charge_incomplete_1",
+    "predicted_intent": "extra_charge_on_statement",
+    "predicted_intents": [
+      "extra_charge_on_statement",
+      "transaction_charged_twice",
+      "direct_debit_payment_not_recognised"
+    ]
+  },
+  {
+    "call_id": "disputed_charge_noise_1",
+    "predicted_intent": "card_payment_not_recognised",
+    "predicted_intents": [
+      "card_payment_not_recognised",
+      "extra_charge_on_statement",
+      "direct_debit_payment_not_recognised"
+    ]
+  },
+  {
+    "call_id": "disputed_charge_recovery_1",
+    "predicted_intent": "extra_charge_on_statement",
+    "predicted_intents": [
+      "extra_charge_on_statement",
+      "card_payment_not_recognised",
+      "direct_debit_payment_not_recognised"
+    ]
+  },
+  {
+    "call_id": "failed_card_payment_ambiguous_1",
+    "predicted_intent": "declined_card_payment",
+    "predicted_intents": [
+      "declined_card_payment",
+      "card_not_working",
+      "declined_cash_withdrawal"
+    ]
+  },
+  {
+    "call_id": "failed_card_payment_bad_1",
+    "predicted_intent": "declined_card_payment",
+    "predicted_intents": [
+      "declined_card_payment",
+      "declined_cash_withdrawal",
+      "declined_transfer"
+    ]
+  },
+  {
+    "call_id": "failed_card_payment_bad_2",
+    "predicted_intent": "declined_card_payment",
+    "predicted_intents": [
+      "declined_card_payment",
+      "card_not_working",
+      "declined_cash_withdrawal"
+    ]
+  },
+  {
+    "call_id": "failed_card_payment_good_1",
+    "predicted_intent": "declined_card_payment",
+    "predicted_intents": [
+      "declined_card_payment",
+      "declined_cash_withdrawal",
+      "reverted_card_payment"
+    ]
+  },
+  {
+    "call_id": "failed_card_payment_good_2",
+    "predicted_intent": "declined_card_payment",
+    "predicted_intents": [
+      "declined_card_payment",
+      "declined_transfer",
+      "card_not_working"
+    ]
+  },
+  {
+    "call_id": "failed_card_payment_incomplete_1",
+    "predicted_intent": "declined_card_payment",
+    "predicted_intents": [
+      "declined_card_payment",
+      "card_not_working",
+      "lost_or_stolen_card"
+    ]
+  },
+  {
+    "call_id": "failed_card_payment_noise_1",
+    "predicted_intent": "declined_card_payment",
+    "predicted_intents": [
+      "declined_card_payment",
+      "declined_cash_withdrawal",
+      "transaction_charged_twice"
+    ]
+  },
+  {
+    "call_id": "failed_card_payment_recovery_1",
+    "predicted_intent": "declined_card_payment",
+    "predicted_intents": [
+      "declined_card_payment",
+      "transaction_charged_twice",
+      "declined_transfer"
+    ]
+  },
+  {
+    "call_id": "transfer_not_received_ambiguous_1",
+    "predicted_intent": "transfer_not_received_by_recipient",
+    "predicted_intents": [
+      "transfer_not_received_by_recipient",
+      "balance_not_updated_after_bank_transfer",
+      "balance_not_updated_after_cheque_or_cash_deposit"
+    ]
+  },
+  {
+    "call_id": "transfer_not_received_bad_1",
+    "predicted_intent": "transfer_not_received_by_recipient",
+    "predicted_intents": [
+      "transfer_not_received_by_recipient",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "receiving_money"
+    ]
+  },
+  {
+    "call_id": "transfer_not_received_bad_2",
+    "predicted_intent": "transfer_not_received_by_recipient",
+    "predicted_intents": [
+      "transfer_not_received_by_recipient",
+      "reverted_card_payment",
+      "balance_not_updated_after_cheque_or_cash_deposit"
+    ]
+  },
+  {
+    "call_id": "transfer_not_received_good_1",
+    "predicted_intent": "transfer_not_received_by_recipient",
+    "predicted_intents": [
+      "transfer_not_received_by_recipient",
+      "balance_not_updated_after_bank_transfer",
+      "balance_not_updated_after_cheque_or_cash_deposit"
+    ]
+  },
+  {
+    "call_id": "transfer_not_received_good_2",
+    "predicted_intent": "transfer_not_received_by_recipient",
+    "predicted_intents": [
+      "transfer_not_received_by_recipient",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "balance_not_updated_after_bank_transfer"
+    ]
+  },
+  {
+    "call_id": "transfer_not_received_incomplete_1",
+    "predicted_intent": "transfer_not_received_by_recipient",
+    "predicted_intents": [
+      "transfer_not_received_by_recipient",
+      "balance_not_updated_after_bank_transfer",
+      "pending_transfer"
+    ]
+  },
+  {
+    "call_id": "transfer_not_received_noise_1",
+    "predicted_intent": "transfer_not_received_by_recipient",
+    "predicted_intents": [
+      "transfer_not_received_by_recipient",
+      "balance_not_updated_after_bank_transfer",
+      "failed_transfer"
+    ]
+  },
+  {
+    "call_id": "transfer_not_received_recovery_1",
+    "predicted_intent": "transfer_not_received_by_recipient",
+    "predicted_intents": [
+      "transfer_not_received_by_recipient",
+      "balance_not_updated_after_bank_transfer",
+      "pending_transfer"
+    ]
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_ambiguous_1",
+    "predicted_intent": "wrong_amount_of_cash_received",
+    "predicted_intents": [
+      "wrong_amount_of_cash_received",
+      "declined_cash_withdrawal",
+      "wrong_exchange_rate_for_cash_withdrawal"
+    ]
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_bad_1",
+    "predicted_intent": "wrong_amount_of_cash_received",
+    "predicted_intents": [
+      "wrong_amount_of_cash_received",
+      "declined_cash_withdrawal",
+      "cash_withdrawal_not_recognised"
+    ]
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_good_1",
+    "predicted_intent": "wrong_amount_of_cash_received",
+    "predicted_intents": [
+      "wrong_amount_of_cash_received",
+      "declined_cash_withdrawal",
+      "pending_cash_withdrawal"
+    ]
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_good_2",
+    "predicted_intent": "wrong_amount_of_cash_received",
+    "predicted_intents": [
+      "wrong_amount_of_cash_received",
+      "cash_withdrawal_not_recognised",
+      "refund_not_showing_up"
+    ]
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_incomplete_1",
+    "predicted_intent": "wrong_amount_of_cash_received",
+    "predicted_intents": [
+      "wrong_amount_of_cash_received",
+      "declined_cash_withdrawal",
+      "pending_cash_withdrawal"
+    ]
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_incomplete_2",
+    "predicted_intent": "wrong_amount_of_cash_received",
+    "predicted_intents": [
+      "wrong_amount_of_cash_received",
+      "declined_cash_withdrawal",
+      "atm_support"
+    ]
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_noise_1",
+    "predicted_intent": "wrong_amount_of_cash_received",
+    "predicted_intents": [
+      "wrong_amount_of_cash_received",
+      "declined_cash_withdrawal",
+      "cash_withdrawal_not_recognised"
+    ]
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_recovery_1",
+    "predicted_intent": "wrong_amount_of_cash_received",
+    "predicted_intents": [
+      "wrong_amount_of_cash_received",
+      "declined_cash_withdrawal",
+      "balance_not_updated_after_cheque_or_cash_deposit"
+    ]
+  }
+]

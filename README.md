@@ -1,19 +1,18 @@
-
 # An Intent-Guided Retrieval-Augmented Framework for Automated Banking Customer-Support Call Evaluation
 
-This repository accompanies a research study on automated quality assessment of banking customer-support calls. The framework combines audio transcription, speaker diarization, banking intent classification, intent-scoped policy retrieval, and LLM-assisted evaluation. It generates policy-compliance findings, an overall call-quality score, and structured coaching feedback.
+This repository accompanies a research study on automated quality assessment of banking customer-support calls. The proposed framework combines audio transcription, speaker diarization, banking intent classification, intent-scoped policy retrieval, and LLM-assisted evaluation to identify policy violations, generate call-quality scores, and provide structured coaching feedback.
 
-The study uses a controlled evaluation corpus of 64 scripted banking conversations, each with a clean and a noise-injected audio recording (128 audio recordings in total). The policy manuals were developed for research purposes and are not official policies of a financial institution. The framework is intended as a quality-assurance decision-support prototype.
+The study uses a controlled evaluation corpus of 64 scripted banking conversations, each with a clean and a noise-injected recording (128 audio recordings in total). The policy manuals were developed for research purposes and are not official policies of a financial institution.
 
 ## Repository Structure
 
 ```text
 .
-├── Data/                          # Audio recordings and reference transcripts
-├── audio_to_text/                 # Audio processing and speaker diarization
-├── intent_classification/         # Model training and intent inference
-├── rag_and_coaching/                           # Policy retrieval, evaluation, and coaching
-├── full_pipeline_evaluation/      # System–human agreement analysis
+├── Data/                       # Audio recordings and reference transcripts
+├── audio_to_text/              # Audio processing and speaker diarization
+├── intent_classification/      # Model training and intent inference
+├── rag_and_coaching/           # Policy retrieval, evaluation, and coaching
+├── full_pipeline_evaluation/   # System–human agreement analysis
 └── README.md
 ```
 
@@ -25,24 +24,24 @@ Audio → Speaker-attributed transcript → Ranked banking intents
       → Final score and coaching report
 ```
 
-Timing-based conversational metrics are reported separately. The controlled component-level experiments use reference inputs where appropriate, while the integrated evaluation uses transcripts produced by the audio-processing component and model-predicted intent candidates.
+The individual components are evaluated separately using reference inputs where appropriate. In the full pipeline, the output of each processing stage is passed to the next. The final system scores are compared with human ratings in the agreement analysis.
 
 ## 1. Data
 
-The large audio files and reference transcript archive are hosted on [Google Drive](https://drive.google.com/drive/folders/1i510qKYusTKAcB1tm9kpz7BO_C1jjVQD). See [Data/README.md](Data/README.md) for the download link.
+The audio recordings and reference transcripts are available on [Google Drive](https://drive.google.com/drive/folders/1i510qKYusTKAcB1tm9kpz7BO_C1jjVQD).
 
-| File | Description |
+| File / Directory | Description |
 | --- | --- |
-| `audio/clean` | 64 clean audio recordings |
-| `audio/noise` | 64 noise-injected versions of the same calls |
-| `transcripts` | 64 reference transcripts with scenario metadata |
-| `real_call.wav` | Staged conversation recorded for the topic-segmentation pilot |
+| `audio/clean/` | 64 clean audio recordings |
+| `audio/noise/` | 64 noise-injected versions of the same calls |
+| `transcripts/` | 64 reference transcripts with scenario metadata |
+| `real_call.wav` | Staged conversation used in the topic-segmentation pilot |
 
 For instructions on using the dataset, refer to the corresponding component sections below.
 
 ## 2. Audio-to-Text
 
-The `audio_to_text/` directory contains the component that converts call recordings into speaker-attributed transcripts and extracts conversational timing metrics.
+The `audio_to_text/` directory contains the audio-processing component, which produces speaker-attributed transcripts and extracts conversational timing metrics. The generated transcripts serve as inputs to the intent-classification stage of the full pipeline.
 
 <!-- Audio-to-text setup and execution instructions: to be supplied by the component maintainer. -->
 
@@ -55,125 +54,115 @@ The `intent_classification/` directory contains the training and evaluation note
 3. Confidence-based SBERT routing.
 4. Weighted semantic fusion.
 
-It also includes whole-call inference using the final intent-ranking procedure.
+The notebook also implements whole-call intent inference using the final intent-ranking procedure.
 
 ### Files
 
-| File | Description |
+| File / Directory | Description |
 | --- | --- |
-| `intent_classification.ipynb` | Training, evaluation, confidence intervals, and call-level inference |
-| `train.csv` | 10,957 development examples, split into training and validation within the notebook |
+| `intent_classification.ipynb` | Model training, evaluation, confidence intervals, and call-level inference |
+| `train.csv` | 10,957 development examples, split into training and validation sets within the notebook |
 | `test.csv` | 3,115 utterance-level test examples |
 | `banking77_calls_expected_intents.json` | 64 reference call transcripts with expected intent labels |
-| `transcripts_only_128.json` | 128 ASR-generated transcripts, paired by call ID and acoustic condition |
+| `transcripts_only_128.json` | 128 speaker-attributed ASR transcripts, covering both acoustic conditions |
+| `output/` | Experimental results and visualizations |
 
 ### Run on Kaggle
 
 1. Create a Kaggle notebook and import `intent_classification.ipynb`.
 
-2. Create or attach a Kaggle dataset containing the following files:
+2. Create or attach Kaggle datasets containing the following files:
 
    ```text
    train.csv
    test.csv
    banking77_calls_expected_intents.json
+   transcripts_only_128.json
    ```
 
-   Keep their filenames unchanged.
+   Keep the filenames unchanged.
 
-3. Enable GPU acceleration and Internet access in the notebook settings. The original run used a Tesla T4 GPU.
+3. Enable GPU acceleration and Internet access in the notebook settings.
 
-4. In your Kaggle working copy, set `DATA_DIR` in the configuration cell to the directory containing the attached dataset. Use the actual mounted path shown by Kaggle under `/kaggle/input/`.
+4. In the Kaggle working copy, set `DATA_DIR` to the directory containing the training data, test data, and reference transcripts, and `ASR_DATA_DIR` to the directory containing `transcripts_only_128.json`. Use the actual mounted dataset paths shown under `/kaggle/input/`.
 
-5. Run the notebook cells in order. The installation cell prepares the notebook dependencies.
+5. Run the notebook cells in order. The installation cell prepares the required dependencies.
 
 ### Evaluation and Outputs
 
-The notebook trains the classification models, evaluates the four stages on the utterance-level test set, and calculates confidence intervals and paired improvements.
+The notebook covers three evaluation settings:
 
-It then evaluates Top-1 and Top-3 call-level accuracy on the 64 reference transcripts. Reference intent labels are used only for scoring the reference-call predictions, not as classifier inputs.
+- **Utterance-level classification:** Training and evaluation of the four classification stages on the Banking77 data, including confidence intervals and paired performance comparisons.
+- **Reference call-level classification:** Evaluation of whole-call intent predictions on the 64 reference transcripts.
+- **ASR-based call-level classification:** Evaluation of whole-call intent predictions on the 128 ASR-generated transcripts (64 clean and 64 noisy). The ranked intent candidates and speaker-attributed transcripts are exported for the RAG and coaching stage of the full pipeline.
 
-Outputs are saved under:
+The repository includes the following output directories:
 
-```text
-/kaggle/working/bert_sbert_ensemble/
-```
-
-These outputs include test metrics, confidence intervals, predictions, and plots.
-
-The `final_whole_call_top3/` subdirectory contains the ranked predictions and evaluation results for the 64 reference calls.
-
-The separate `transcripts_only_128.json` file provides the ASR-generated transcripts used in the integrated evaluation; it is not an input to the current reference-call evaluation notebook.
-
-> **Note:** Exact numerical reruns may depend on the runtime, model dependencies, and hardware.
+| Directory | Description |
+| --- | --- |
+| `output/asr_128_evaluation/` | Evaluation results for the 128 ASR-generated transcripts and predictions for the next pipeline stage |
+| `output/final_whole_call_top3/` | Call-level intent predictions and evaluation results for the 64 reference transcripts |
+| `output/plots/` | Plots and visualizations of the intent-classification results |
 
 ## 4. RAG and Coaching
 
-The `rag_and_coaching/` directory contains intent-scoped policy retrieval, compliance assessment, scoring, topic segmentation, and coaching components.
+The `rag_and_coaching/` directory contains the intent-scoped policy retrieval, compliance assessment, scoring, topic segmentation, and coaching components.
 
-The integrated pipeline restricts policy retrieval to the three highest-ranked intent candidates, retrieves relevant policy rules, and evaluates the call against the retrieved context.
+In the full pipeline, the retrieval component receives the speaker-attributed transcripts and the three highest-ranked intent candidates from the preceding stage. Relevant policy rules are retrieved to support LLM-assisted compliance evaluation, call-quality scoring, and structured coaching feedback.
 
-<!-- RAG setup and execution instructions: to be supplied by the component maintainer. -->
+<!-- RAG and coaching setup and execution instructions: to be supplied by the component maintainer. -->
 
 ## 5. Full-Pipeline Evaluation
 
-The `full_pipeline_evaluation/` directory contains the saved call-quality scores and the statistical comparison between the automated system and two independent human evaluators.
+The `full_pipeline_evaluation/` directory contains the saved system-generated scores and human ratings used to assess agreement between the automated framework and two human evaluators across the 128 recordings.
 
-It reproduces the agreement analysis from the paper using the provided scores; it does not rerun audio processing, intent classification, or LLM evaluation.
+This directory is dedicated to the statistical agreement analysis. The stages of the full pipeline itself are implemented in their respective component directories.
 
 ### Files
 
 | File | Description |
 | --- | --- |
-| `calls detailed score.csv` | Detailed system scores for the 128 audio instances |
+| `calls detailed score.csv` | Detailed system-generated scores for the 128 recordings |
 | `system and annotators.csv` | Paired overall system and human ratings on the five-point scale |
-| `agreement_analysis.ipynb` | Pairwise agreement statistics and confidence intervals |
+| `agreement_analysis.ipynb` | Pairwise agreement analysis and confidence intervals |
 
 ### Run Locally
 
-From the repository root, install the required Python packages:
+1. Install the required Python packages:
 
-```bash
-python -m pip install jupyter numpy pandas matplotlib
-```
+   ```bash
+   python -m pip install jupyter numpy pandas matplotlib
+   ```
 
-Navigate to the evaluation directory:
+2. From the repository root, navigate to the evaluation directory:
 
-```bash
-cd full_pipeline_evaluation
-```
+   ```bash
+   cd full_pipeline_evaluation
+   ```
 
-Open the evaluation notebook:
+3. Open the evaluation notebook:
 
-```bash
-jupyter notebook agreement_analysis.ipynb
-```
+   ```bash
+   jupyter notebook agreement_analysis.ipynb
+   ```
 
-Run all notebook cells. No GPU or LLM API key is required.
+4. Run all notebook cells. No GPU or LLM API key is required.
 
 ### Evaluation Metrics
 
-The notebook reads `system and annotators.csv` and computes the following metrics for each of the three pairwise comparisons:
+The notebook reads `system and annotators.csv` and computes four metrics for each of the three pairwise comparisons (System vs. Human 1, System vs. Human 2, and Human 1 vs. Human 2):
 
 - Mean Absolute Error (MAE).
 - Unweighted Cohen's kappa.
 - Linear-weighted Cohen's kappa.
 - Pearson correlation.
 
-It also computes 95% confidence intervals using 5,000 cluster-bootstrap samples over the 64 unique call IDs, preserving the paired clean and noisy observations.
-
-The notebook displays the agreement results and plots.
+It also computes 95% confidence intervals using 5,000 cluster-bootstrap samples over the 64 unique conversations, preserving the paired clean and noisy observations.
 
 ## Reproducing the Results
 
-The intent-classification and agreement-analysis notebooks can be run independently using the supplied inputs.
+The component-level experiments can be run independently using their corresponding inputs.
 
-For the complete workflow, use the audio-processing outputs and the ranked intent candidates as inputs to the downstream policy-evaluation component.
+To execute the complete pipeline, follow the processing stages in order: audio-to-text, intent classification, and RAG and coaching.
 
-Use the saved score files to reproduce the statistical agreement results without repeating LLM inference.
-
-## Scope and Limitations
-
-The evaluation includes 64 unique scripted conversations and their 128 paired acoustic realizations.
-
-Results should be interpreted within the scope of the controlled research study, rather than as validation on operational banking calls.
+To reproduce the system–human agreement results, run the evaluation notebook using the supplied score file without repeating the preceding stages.

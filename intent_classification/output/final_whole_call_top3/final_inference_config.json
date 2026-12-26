@@ -1,0 +1,24 @@
+{
+  "method": "early_weighted_RRF_then_BERT_SBERT_agreement",
+  "alpha": 0.74,
+  "additional_coarse_gate_strength": 0.0,
+  "neutral_fused_score_threshold": 0.4,
+  "rrf_constant": 5,
+  "turn_weight": "1 / retained turn index (one-based)",
+  "rerank_relative_margin": 0.1,
+  "rerank_mix": 0.5,
+  "rerank_candidate_count": 3,
+  "agreement_component_weights": [
+    0.5,
+    0.5
+  ],
+  "MRR": 0.8466641865079365,
+  "n_calls": 64,
+  "evaluation_top_k": [
+    1,
+    3
+  ],
+  "rag_candidate_count": 3,
+  "scope": "exploratory same-benchmark method selection; nominal descriptive Wilson CIs",
+  "calls_sha256": "193f82c7c6b7acb993e923efc508fc3a5baecb9e0787aefe14e025c082eafe6c"
+}

@@ -1,0 +1,9 @@
+comparison,metric,n_scenarios,difference,ci95_low,ci95_high
+noisy_minus_clean,Top-1,64,0.0,0.0,0.0
+clean_minus_reference,Top-1,64,-0.03125,-0.078125,0.0
+noisy_minus_reference,Top-1,64,-0.03125,-0.078125,0.0
+overall_minus_reference,Top-1,64,-0.03125,-0.078125,0.0
+noisy_minus_clean,Top-3,64,-0.03125,-0.078125,0.0
+clean_minus_reference,Top-3,64,0.0,-0.0625,0.0625
+noisy_minus_reference,Top-3,64,-0.03125,-0.09375,0.03125
+overall_minus_reference,Top-3,64,-0.015625,-0.078125,0.0390625
