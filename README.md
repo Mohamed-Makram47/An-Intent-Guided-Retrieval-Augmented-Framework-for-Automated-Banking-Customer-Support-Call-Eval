@@ -107,7 +107,7 @@ The separate `transcripts_only_128.json` file provides the ASR-generated transcr
 
 > **Note:** Exact numerical reruns may depend on the runtime, model dependencies, and hardware.
 
-## 4. RAG
+## 4. RAG and Coaching
 
 The `rag/` directory contains intent-scoped policy retrieval, compliance assessment, scoring, topic segmentation, and coaching components.
 
