@@ -36,7 +36,7 @@ The large audio files and reference transcript archive are hosted on [Google Dri
 | `audio/clean` | 64 clean audio recordings |
 | `audio/noise` | 64 noise-injected versions of the same calls |
 | `transcripts` | 64 reference transcripts with scenario metadata |
-| `real_call.wav` | Staged conversation recorded for the topic-segmentation pilot, if available for release |
+| `real_call.wav` | Staged conversation recorded for the topic-segmentation pilot |
 
 For instructions on using the dataset, refer to the corresponding component sections below.
 
