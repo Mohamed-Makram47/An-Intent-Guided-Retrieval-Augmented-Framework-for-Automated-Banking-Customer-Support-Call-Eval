@@ -1,318 +1,179 @@
-# Automated Customer Support Call Evaluation System
 
-An automated, intent-aware system for evaluating customer support calls. It converts recorded calls into structured evaluations, checks whether agents followed the relevant policies, calculates a quality score, and generates personalized coaching feedback.
+# An Intent-Guided Retrieval-Augmented Framework for Automated Banking Customer-Support Call Evaluation
 
-The system is designed to support quality assurance teams by making call evaluation faster, more consistent, explainable, and scalable.
+This repository accompanies a research study on automated quality assessment of banking customer-support calls. The framework combines audio transcription, speaker diarization, banking intent classification, intent-scoped policy retrieval, and LLM-assisted evaluation. It generates policy-compliance findings, an overall call-quality score, and structured coaching feedback.
 
----
+The study uses a controlled evaluation corpus of 64 scripted banking conversations, each with a clean and a noise-injected audio recording (128 audio recordings in total). The policy manuals were developed for research purposes and are not official policies of a financial institution. The framework is intended as a quality-assurance decision-support prototype.
 
-## Overview
-
-Traditional call-center quality assurance depends on supervisors manually reviewing a small sample of recorded calls. This process is time-consuming, subjective, and unable to cover the full call volume.
-
-This project automates the main stages of call evaluation:
-
-* Transcribing recorded calls
-* Identifying the agent and customer
-* Measuring conversational behavior
-* Detecting the customer’s banking issue
-* Retrieving the policies relevant to that issue
-* Evaluating agent compliance
-* Calculating a final quality score
-* Generating structured coaching feedback
-
----
-
-## System Pipeline
+## Repository Structure
 
 ```text
-Call Recording
-      │
-      ▼
-Phase 1 — Audio Processing
-Speech-to-Text + Speaker Diarization
-      │
-      ├──────────────────────────────┐
-      ▼                              ▼
-Phase 2                        Phase 3
-Behavioral Metrics             Banking Intent Classification
-      │                              │
-      └──────────────┬───────────────┘
-                     ▼
-Phase 4 — Final Call Evaluation
-Topic Segmentation
-        ↓
-Policy Retrieval
-        ↓
-LLM Compliance Evaluation
-        ↓
-Quality Scoring
-        ↓
-Coaching Report
+.
+├── Data/                          # Audio recordings and reference transcripts
+├── audio_to_text/                 # Audio processing and speaker diarization
+├── intent_classification/         # Model training and intent inference
+├── rag_and_coaching/                           # Policy retrieval, evaluation, and coaching
+├── full_pipeline_evaluation/      # System–human agreement analysis
+└── README.md
 ```
 
-Phase 2 and Phase 3 operate as parallel branches after the transcript is produced by Phase 1.
-
----
-
-## Phase 1 — Audio-to-Text and Speaker Diarization
-
-The first phase converts a recorded customer support call into a structured, timestamped transcript.
-
-The pipeline:
-
-1. Converts the input audio into a standard 16 kHz mono format
-2. Applies noise reduction
-3. Transcribes the call using Whisper
-4. Identifies speaker intervals using `pyannote.audio`
-5. Merges transcription segments with speaker timestamps
-6. Maps speakers to the functional roles of Agent and Customer
-7. Detects long silence periods
-
-The output contains:
-
-* Transcript text
-* Speaker labels
-* Start and end timestamps
-* Call duration
-* Detected silence intervals
-* Speaker and segment statistics
-
----
-
-## Phase 2 — Timestamp-Based Behavioral Metrics
-
-The second phase measures conversational behavior directly from the speaker timestamps produced by Phase 1.
-
-It is completely rule-based and does not use a deep-learning model.
-
-The extracted metrics include:
-
-* **Talking ratio:** Percentage of the call occupied by each speaker
-* **Interruption ratio:** Cases where the agent starts speaking before the customer finishes
-* **Silence ratio:** Percentage of the call containing long silence periods
-* **Number of turns:** Number of speaker changes during the conversation
-* **Speaking duration:** Total speaking time for the agent and customer
-
-These measurements provide transparent and reproducible indicators of communication quality.
-
----
-
-## Phase 3 — Banking Intent Classification
-
-The third phase identifies the main reason for the customer’s call.
-
-Only customer turns are processed. Each turn is classified independently, and the informative predictions are combined to determine the primary call intent.
-
-The classifier supports:
-
-* 77 banking intents from the BANKING77 dataset
-* 1 neutral category for greetings, acknowledgements, names, thanks, and other non-informative turns
-* 10 broader banking categories used to support hierarchical classification
-
-The classification architecture combines:
-
-* Hierarchical BERT classification
-* Coarse-category prediction
-* Fine-grained intent prediction
-* Sentence-BERT semantic embeddings
-* Intent-centroid similarity
-* Weighted BERT–SBERT fusion
-* Call-level prediction aggregation
-
-Neutral turns are excluded before the final call intent is selected, preventing greetings and conversational fillers from affecting the result.
-
----
-
-## Phase 4 — Policy Compliance, Scoring, and Coaching
-
-Phase 4 is the complete final evaluation stage.
-
-It combines:
-
-* The speaker-attributed transcript
-* The conversational metrics
-* The predicted banking intent
-* The relevant policy rules
-
-### Topic Segmentation
-
-A call may contain more than one banking issue.
-
-The system analyzes consecutive customer utterances using sentence embeddings and detects possible topic changes based on semantic similarity.
-
-When a topic shift is detected, the call is divided into segments. Each segment can then be classified and evaluated independently.
-
-### Policy Retrieval
-
-The system uses Retrieval-Augmented Generation to retrieve the policy rules relevant to the detected intent.
-
-Each banking intent has its own class-scoped FAISS index. Searching only the index associated with the detected intent reduces unrelated policy results and keeps the evaluation focused.
-
-The retrieval component uses:
-
-* FAISS vector search
-* `all-MiniLM-L6-v2` sentence embeddings
-* Cosine-similarity retrieval
-* Similarity thresholding
-* Top-k policy-rule selection
-
-### Compliance Evaluation
-
-The retrieved policy rules and the complete conversation are passed to a large language model.
-
-The LLM evaluates whether each applicable rule was:
-
-* Satisfied
-* Partially satisfied
-* Violated
-
-For each detected problem, the system returns:
-
-* The relevant policy rule
-* The compliance decision
-* Supporting transcript evidence
-* An explanation of the decision
-
-Using the complete call context allows the system to recognize recovery cases in which an agent makes an early mistake but later corrects it.
-
----
-
-## Quality Scoring
-
-The final score ranges from 0 to 100 and combines three components:
+The main processing flow is:
 
 ```text
-Final Score =
-    50% Policy Compliance
-  + 30% Issue Resolution
-  + 20% Communication Quality
+Audio → Speaker-attributed transcript → Ranked banking intents
+      → Intent-scoped policy retrieval → Compliance and quality evaluation
+      → Final score and coaching report
 ```
 
-### Policy Compliance
+Timing-based conversational metrics are reported separately. The controlled component-level experiments use reference inputs where appropriate, while the integrated evaluation uses transcripts produced by the audio-processing component and model-predicted intent candidates.
 
-Measures how successfully the agent followed the retrieved policy rules.
+## 1. Data
 
-* Satisfied rule: Full credit
-* Partially satisfied rule: Half credit
-* Violated rule: No credit
+The large audio files and reference transcript archive are hosted on [Google Drive](https://drive.google.com/drive/folders/1i510qKYusTKAcB1tm9kpz7BO_C1jjVQD). See [Data/README.md](Data/README.md) for the download link.
 
-### Issue Resolution
+| File | Description |
+| --- | --- |
+| `audio/clean` | 64 clean audio recordings |
+| `audio/noise` | 64 noise-injected versions of the same calls |
+| `transcripts` | 64 reference transcripts with scenario metadata |
+| `real_call.wav` | Staged conversation recorded for the topic-segmentation pilot, if available for release |
 
-Measures whether the customer’s issue was resolved or given an appropriate next step.
+For instructions on using the dataset, refer to the corresponding component sections below.
 
-Possible outcomes include:
+## 2. Audio-to-Text
 
-* Clearly resolved
-* Resolved but dependent on an external action or waiting period
-* Appropriately escalated
-* Unresolved without a valid next step
+The `audio_to_text/` directory contains the component that converts call recordings into speaker-attributed transcripts and extracts conversational timing metrics.
 
-### Communication Quality
+<!-- Audio-to-text setup and execution instructions: to be supplied by the component maintainer. -->
 
-Uses the Phase 2 measurements as its initial evidence.
+## 3. Intent Classification
 
-It considers:
+The `intent_classification/` directory contains the training and evaluation notebook for the four intent-classification stages:
 
-* Agent talking ratio
-* Silence ratio
-* Interruptions
-* Turn-taking behavior
-* Conversation context
+1. Flat BERT.
+2. Hierarchical BERT.
+3. Confidence-based SBERT routing.
+4. Weighted semantic fusion.
 
-The LLM may apply a limited contextual adjustment when unusual metrics have a reasonable explanation.
+It also includes whole-call inference using the final intent-ranking procedure.
 
-### Grades
+### Files
 
-| Grade |    Score |
-| ----- | -------: |
-| A     |   90–100 |
-| B     |    80–89 |
-| C     |    70–79 |
-| D     | Below 70 |
+| File | Description |
+| --- | --- |
+| `intent_classification.ipynb` | Training, evaluation, confidence intervals, and call-level inference |
+| `train.csv` | 10,957 development examples, split into training and validation within the notebook |
+| `test.csv` | 3,115 utterance-level test examples |
+| `banking77_calls_expected_intents.json` | 64 reference call transcripts with expected intent labels |
+| `transcripts_only_128.json` | 128 ASR-generated transcripts, paired by call ID and acoustic condition |
 
-The scoring weights, thresholds, and grade ranges can be adapted to the approved quality-assurance scorecard of a specific organization.
+### Run on Kaggle
 
----
+1. Create a Kaggle notebook and import `intent_classification.ipynb`.
 
-## Coaching Report
+2. Create or attach a Kaggle dataset containing the following files:
 
-The system generates a structured coaching report for every evaluated call.
+   ```text
+   train.csv
+   test.csv
+   banking77_calls_expected_intents.json
+   ```
 
-The report includes:
+   Keep their filenames unchanged.
 
-* Final numerical score
-* Letter grade
-* Policy compliance results
-* Issue-resolution assessment
-* Communication-quality assessment
-* Agent strengths
-* Confirmed violations
-* Supporting transcript evidence
-* Areas for improvement
-* Suggested alternative phrasing
+3. Enable GPU acceleration and Internet access in the notebook settings. The original run used a Tesla T4 GPU.
 
-The goal is not only to identify mistakes, but also to provide actionable guidance that agents can use in future calls.
+4. In your Kaggle working copy, set `DATA_DIR` in the configuration cell to the directory containing the attached dataset. Use the actual mounted path shown by Kaggle under `/kaggle/input/`.
 
----
+5. Run the notebook cells in order. The installation cell prepares the notebook dependencies.
 
-## Example Output
+### Evaluation and Outputs
 
-```json
-{
-  "call_id": "example_call",
-  "primary_intent": "card_blocked",
-  "behavioral_metrics": {
-    "agent_talking_ratio": 0.54,
-    "customer_talking_ratio": 0.36,
-    "silence_ratio": 0.10,
-    "interruptions": 2,
-    "total_turns": 24
-  },
-  "policy_compliance_score": 85,
-  "issue_resolution_score": 100,
-  "communication_score": 90,
-  "final_score": 90.5,
-  "grade": "A",
-  "strengths": [],
-  "violations": [],
-  "areas_for_improvement": [],
-  "suggested_phrasing": []
-}
+The notebook trains the classification models, evaluates the four stages on the utterance-level test set, and calculates confidence intervals and paired improvements.
+
+It then evaluates Top-1 and Top-3 call-level accuracy on the 64 reference transcripts. Reference intent labels are used only for scoring the reference-call predictions, not as classifier inputs.
+
+Outputs are saved under:
+
+```text
+/kaggle/working/bert_sbert_ensemble/
 ```
 
----
+These outputs include test metrics, confidence intervals, predictions, and plots.
 
-## Core Technologies
+The `final_whole_call_top3/` subdirectory contains the ranked predictions and evaluation results for the 64 reference calls.
 
-| Component                      | Technology                          |
-| ------------------------------ | ----------------------------------- |
-| Audio preprocessing            | Python audio-processing tools       |
-| Speech-to-text                 | Whisper / faster-whisper            |
-| Speaker diarization            | pyannote.audio                      |
-| Intent classification          | BERT                                |
-| Semantic intent representation | Sentence-BERT / all-mpnet-base-v2   |
-| Topic segmentation             | all-MiniLM-L6-v2                    |
-| Policy retrieval               | FAISS                               |
-| Compliance evaluation          | Groq-hosted LLM                     |
-| Scoring and coaching           | Python + LLM                        |
-| Model development              | PyTorch + Hugging Face Transformers |
+The separate `transcripts_only_128.json` file provides the ASR-generated transcripts used in the integrated evaluation; it is not an input to the current reference-call evaluation notebook.
 
----
+> **Note:** Exact numerical reruns may depend on the runtime, model dependencies, and hardware.
 
-## Intended Use
+## 4. RAG
 
-The system is designed as an intent-aware decision-support tool for customer support quality assurance.
+The `rag/` directory contains intent-scoped policy retrieval, compliance assessment, scoring, topic segmentation, and coaching components.
 
-It can help organizations:
+The integrated pipeline restricts policy retrieval to the three highest-ranked intent candidates, retrieves relevant policy rules, and evaluates the call against the retrieved context.
 
-* Review a larger percentage of their calls
-* Apply more consistent evaluation criteria
-* Detect intent-specific policy violations
-* Identify unresolved customer issues
-* Provide evidence-based coaching
-* Focus human reviewers on calls requiring further attention
+<!-- RAG setup and execution instructions: to be supplied by the component maintainer. -->
 
-The policy manuals used by the research prototype are project-specific research artifacts.
+## 5. Full-Pipeline Evaluation
 
-Deployment within a real organization requires replacing them with approved company policies and validating the complete system with qualified quality-assurance and compliance specialists.
+The `full_pipeline_evaluation/` directory contains the saved call-quality scores and the statistical comparison between the automated system and two independent human evaluators.
+
+It reproduces the agreement analysis from the paper using the provided scores; it does not rerun audio processing, intent classification, or LLM evaluation.
+
+### Files
+
+| File | Description |
+| --- | --- |
+| `scores_128_calls_top3_intents_with_test_id.csv` | Detailed system scores for the 128 audio instances |
+| `system and annotators.csv` | Paired overall system and human ratings on the five-point scale |
+| `agreement_analysis.ipynb` | Pairwise agreement statistics and confidence intervals |
+
+### Run Locally
+
+From the repository root, install the required Python packages:
+
+```bash
+python -m pip install jupyter numpy pandas matplotlib
+```
+
+Navigate to the evaluation directory:
+
+```bash
+cd full_pipeline_evaluation
+```
+
+Open the evaluation notebook:
+
+```bash
+jupyter notebook agreement_analysis.ipynb
+```
+
+Run all notebook cells. No GPU or LLM API key is required.
+
+### Evaluation Metrics
+
+The notebook reads `system and annotators.csv` and computes the following metrics for each of the three pairwise comparisons:
+
+- Mean Absolute Error (MAE).
+- Unweighted Cohen's kappa.
+- Linear-weighted Cohen's kappa.
+- Pearson correlation.
+
+It also computes 95% confidence intervals using 5,000 cluster-bootstrap samples over the 64 unique call IDs, preserving the paired clean and noisy observations.
+
+The notebook displays the agreement results and plots.
+
+## Reproducing the Results
+
+The intent-classification and agreement-analysis notebooks can be run independently using the supplied inputs.
+
+For the complete workflow, use the audio-processing outputs and the ranked intent candidates as inputs to the downstream policy-evaluation component.
+
+Use the saved score files to reproduce the statistical agreement results without repeating LLM inference.
+
+## Scope and Limitations
+
+The evaluation includes 64 unique scripted conversations and their 128 paired acoustic realizations.
+
+Results should be interpreted within the scope of the controlled research study, rather than as validation on operational banking calls.
