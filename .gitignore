@@ -58,4 +58,5 @@ docs/original_pipeline_plan.png
 /phase4_5_rag_coaching/archive/docs/
 issue_type_classification_final/MODEL_bert_sbert_banking77.zip
 /Human annotation testing/
-/Data/
+/Data/*
+!/Data/README.md
