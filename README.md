@@ -125,7 +125,7 @@ It reproduces the agreement analysis from the paper using the provided scores; i
 
 | File | Description |
 | --- | --- |
-| `scores_128_calls_top3_intents_with_test_id.csv` | Detailed system scores for the 128 audio instances |
+| `calls detailed score.csv` | Detailed system scores for the 128 audio instances |
 | `system and annotators.csv` | Paired overall system and human ratings on the five-point scale |
 | `agreement_analysis.ipynb` | Pairwise agreement statistics and confidence intervals |
 
