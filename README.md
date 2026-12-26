@@ -109,7 +109,7 @@ The separate `transcripts_only_128.json` file provides the ASR-generated transcr
 
 ## 4. RAG and Coaching
 
-The `rag/` directory contains intent-scoped policy retrieval, compliance assessment, scoring, topic segmentation, and coaching components.
+The `rag_and_coaching/` directory contains intent-scoped policy retrieval, compliance assessment, scoring, topic segmentation, and coaching components.
 
 The integrated pipeline restricts policy retrieval to the three highest-ranked intent candidates, retrieves relevant policy rules, and evaluates the call against the retrieved context.
 
