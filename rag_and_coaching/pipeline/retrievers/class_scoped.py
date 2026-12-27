@@ -9,7 +9,6 @@ import json
 from pathlib import Path
 
 import faiss
-import numpy as np
 
 from config import INDEXES_DIR, MANUALS_DIR, MAPS_DIR, TOP_K
 from pipeline.retrievers import single_faiss
@@ -49,19 +48,6 @@ def search_several(queries, fine_labels: list[str], embedder) -> list[dict]:
     return [r for r in ranked if not r["fallback"]][:TOP_K] or ranked[:1]
 
 
-def score_intents(query: str, fine_labels: list[str], embedder) -> dict[str, float]:
-    """
-    How close the call is to each manual: the average similarity over all its rules.
-    Only for the "best match" experiment.
-    """
-    vec    = np.array(embedder.encode([query], normalize_embeddings=True), dtype=np.float32)
-    scores = {}
-    for label in fine_labels:
-        index, _      = load_index(label)
-        scores[label] = float(index.search(vec, index.ntotal)[0].mean())
-    return scores
-
-
 def build_policies_text(rules: list[dict], fine_label: str) -> str:
     """
     The rules as the judge reads them. The baseline rules are always added, because they apply
@@ -76,29 +62,3 @@ def build_policies_text(rules: list[dict], fine_label: str) -> str:
         f"[BASELINE POLICIES - Apply to every call]\n{baseline}\n\n"
         f"[INTENT-SPECIFIC POLICIES: {fine_label}]\n{found}"
     )
-
-
-def load(fine_label: str) -> str:
-    """The whole manual and the baseline rules, without any search. Used by the old class-scoped
-    experiments and kept to document them. main.py uses search_several() instead.
-    """
-    manual_path = Path(MANUALS_DIR) / f"{fine_label.replace('?', '')}.txt"
-    if not manual_path.exists():
-        raise FileNotFoundError(f"No manual for class: {fine_label}")
-
-    intent_text = manual_path.read_text(encoding="utf-8")
-
-    baseline_text = ""
-    if BASELINE_DIR.exists():
-        for baseline_file in sorted(BASELINE_DIR.glob("*.txt")):
-            baseline_text += baseline_file.read_text(encoding="utf-8") + "\n"
-
-    if baseline_text:
-        return (
-            f"[BASELINE POLICIES - Apply to every call]\n"
-            f"{baseline_text}\n"
-            f"[INTENT-SPECIFIC POLICIES: {fine_label}]\n"
-            f"{intent_text}"
-        )
-
-    return intent_text

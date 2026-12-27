@@ -3,7 +3,7 @@ pipeline/retrievers/single_faiss.py — the search itself: compare a call with t
 
 It keeps the TOP_K closest rules with a similarity of at least 0.35. If no rule is that close,
 it keeps the single best one, so the judge never works without any rule (paper, Section 3.3.2).
-class_scoped.py uses it on one intent's index; the experiments also use it on the global one.
+class_scoped.py uses it on one intent's index; evaluate_retrieval.py also uses it on the global one.
 """
 import numpy as np
 from config import SIMILARITY_THRESHOLD, TOP_K
@@ -34,13 +34,3 @@ def search(queries, embedder, index, policy_map: list,
         kept = ranked[:1]
     return [{**policy_map[idx], "score": round(score, 4), "fallback": fallback}
             for idx, score in kept]
-
-
-def retrieve(query: str, embedder, index, policy_map: list) -> str:
-    """The rules found, as text for the judge. Used by the old experiments with one global index
-    and kept to document them. main.py does not use it.
-    """
-    results = search(query, embedder, index, policy_map)
-    return "\n".join(
-        f"- {r['code']} — {r['source']}" if "code" in r else f"- {r['source']}"
-        for r in results)

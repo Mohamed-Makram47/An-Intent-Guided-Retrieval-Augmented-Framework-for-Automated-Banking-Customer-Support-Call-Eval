@@ -8,7 +8,6 @@ The code does the rest, so the same answers always give the same score.
 """
 import json
 import time
-from pathlib import Path
 
 from pipeline.send_prompt import ask
 
@@ -105,56 +104,3 @@ def compute_score(call_result: dict, agent_turns: list[str]) -> dict:
         "final_score": round(final_score, 1),
         "grade": grade,
     }
-
-
-def score_all_calls(results_path: str, transcripts: list[dict]) -> None:
-    """Score every call in a saved results file. Used by an old experiment and kept to document it.
-    main.py scores each call with compute_score() instead.
-    """
-    path = Path(results_path)
-    results = json.loads(path.read_text(encoding="utf-8"))
-
-    transcript_map = {t["call_id"]: t for t in transcripts}
-
-    scored = []
-    print(f"\n{'Call ID':<45} {'Compliance':>10} {'Resolution':>11} {'Comm':>6} {'Final':>7} {'Grade':>6}")
-    print("-" * 88)
-
-    for call_result in results:
-        call_id = call_result["call_id"]
-        transcript = transcript_map.get(call_id)
-        if transcript is None:
-            print(f"  WARNING: no transcript found for {call_id}, skipping.")
-            scored.append(call_result)
-            continue
-        if call_result.get("verdict") not in ("ok", "violation"):
-            # A failed judge reply has no violations, so it would score 100% compliance
-            print(f"{call_id:<45}  NOT SCORED (judge verdict: {call_result.get('verdict')})")
-            scored.append(call_result)
-            continue
-
-        agent_turns = [
-            u["text"] for u in transcript["utterances"] if u["speaker"] == "agent"
-        ]
-
-        try:
-            scoring = compute_score(call_result, agent_turns)
-        except Exception as e:
-            # One failed call must not lose the scores of the others
-            print(f"{call_id}  NOT SCORED ({e})")
-            scored.append(call_result)
-            continue
-        call_result["score"] = scoring
-
-        print(
-            f"{call_id:<45}"
-            f"{scoring['policy_compliance']:>10.1f}"
-            f"{scoring['issue_resolution']['score']:>11}"
-            f"{scoring['communication']['score']:>6}"
-            f"{scoring['final_score']:>7.1f}"
-            f"  {scoring['grade']}"
-        )
-        scored.append(call_result)
-
-    path.write_text(json.dumps(scored, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"\nResults with scores saved to: {path.resolve()}")

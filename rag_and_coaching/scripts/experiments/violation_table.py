@@ -5,6 +5,8 @@ It compares the saved judge results with the planted mistakes and prints precisi
 A mistake that the agent corrected during the call is not counted. No API calls.
 
     python scripts/experiments/violation_table.py --results ../Data/results/<file>.json
+
+It reads the saved judge results, and the results.json that main.py writes for the 128 calls.
 """
 import argparse
 import csv
@@ -23,6 +25,25 @@ CATEGORIES = ["good", "bad", "incomplete", "ambiguous", "recovery"]
 HEADER     = ["Category", "Calls (N)", "Expected (%)", "Detected (%)", "Mean detected", "Mean compliance (%)"]
 SCORE_HEADER = ["Category", "Calls (N)", "Compliance (50%)", "Resolution (30%)", "Communication (20%)",
                 "Final /100", "Overall /5", "A/B/C/D"]
+
+
+def link_to_originals(results: list[dict]) -> list[dict]:
+    """
+    main.py knows each recording only by its record_id. Add the original call, the audio
+    condition and the true intent, so the result can be compared with the answer key.
+    """
+    if not any(r["call_id"].startswith("asr_") and "original_call_id" not in r for r in results):
+        return results
+    from scripts.helpers.transcripts import load_transcribed_calls
+    calls = {c["record_id"]: c for c in load_transcribed_calls()}
+    linked = []
+    for r in results:
+        c = calls.get(r["call_id"])
+        if c:
+            r = r | {"call_id": c["call_id"], "original_call_id": c["original_call_id"],
+                     "condition": c["condition"], "fine_label_expected": c["fine_label"]}
+        linked.append(r)
+    return linked
 
 
 def load_rows(results: list[dict], condition: str | None = None) -> tuple[list[dict], list[str]]:
@@ -154,7 +175,7 @@ def main():
     parser.add_argument("--results", type=Path, default=Path("../Data/results/judge_calls_64_true.json"))
     args = parser.parse_args()
 
-    results = json.loads(args.results.read_text(encoding="utf-8"))
+    results = link_to_originals(json.loads(args.results.read_text(encoding="utf-8")))
     groups, missing = {}, []
     for condition in sorted({r.get("condition") for r in results}, key=str):
         groups[condition or "original"], left_out = load_rows(results, condition)

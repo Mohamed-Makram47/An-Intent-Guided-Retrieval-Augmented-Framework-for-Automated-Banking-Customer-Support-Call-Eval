@@ -149,6 +149,14 @@ python main.py --top3             # all calls
 
 Results are saved in `Data/results/pipeline/`. Run `python main.py --help` for other options, such as `--input` for your own calls file.
 
+### Check the Judge
+
+After running all 128 calls, compare the violations found with the mistakes written into the scripts (precision, recall, and F1; no API calls):
+
+```bash
+python scripts/experiments/violation_table.py --results ../Data/results/pipeline/transcribed_calls_128_with_predicted_intents/top3_intents/results.json
+```
+
 ## 5. Full-Pipeline Evaluation
 
 The `full_pipeline_evaluation/` directory contains the saved system-generated scores and human ratings used to assess agreement between the automated framework and two human evaluators across the 128 recordings.
