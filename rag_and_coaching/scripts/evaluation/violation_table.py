@@ -4,7 +4,7 @@ Did the judge find the mistakes that were planted in the calls?
 It compares the saved judge results with the planted mistakes and prints precision, recall and F1.
 A mistake that the agent corrected during the call is not counted. No API calls.
 
-    python scripts/experiments/violation_table.py --results ../Data/results/<file>.json
+    python scripts/evaluation/violation_table.py --results ../Data/results/<file>.json
 
 It reads the saved judge results, and the results.json that main.py writes for the 128 calls.
 """

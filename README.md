@@ -154,7 +154,7 @@ Results are saved in `Data/results/pipeline/`. Run `python main.py --help` for o
 After running all 128 calls, compare the violations found with the mistakes written into the scripts (precision, recall, and F1; no API calls):
 
 ```bash
-python scripts/experiments/violation_table.py --results ../Data/results/pipeline/transcribed_calls_128_with_predicted_intents/top3_intents/results.json
+python scripts/evaluation/violation_table.py --results ../Data/results/pipeline/transcribed_calls_128_with_predicted_intents/top3_intents/results.json
 ```
 
 ## 5. Full-Pipeline Evaluation
