@@ -133,86 +133,21 @@ In the full pipeline, the retrieval component receives the speaker-attributed tr
 
 ### Run the Main Pipeline
 
-`main.py` runs four steps for each call:
+For each call, `main.py` retrieves policy rules for the predicted intents, has Llama 4 Scout judge the call, scores it (0.5 compliance + 0.3 resolution + 0.2 communication), and writes coaching feedback.
 
-1. **Search:** the whole call is used as one query against the policy index of its predicted intent.
-2. **Judge:** the LLM checks the call against the baseline rules and the retrieved rules.
-3. **Score:** 0.5 × compliance + 0.3 × resolution + 0.2 × communication.
-4. **Coaching:** the LLM writes strengths, improvements, and better phrasing.
-
-#### Setup
-
-1. Download the project data from [Google Drive](https://drive.google.com/drive/folders/1i510qKYusTKAcB1tm9kpz7BO_C1jjVQD) into `Data/`. The pipeline reads `Data/manuals/`, `Data/indexes/`, `Data/maps/`, and `Data/speech_to_text_calls_128/`.
-
-2. Install the required packages (tested with Python 3.11):
-
-   ```bash
-   python -m pip install sentence-transformers faiss-cpu numpy httpx python-dotenv
-   ```
-
-3. Create a `.env` file in the repository root with your [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) credentials. The judge and the coach use Llama 4 Scout.
-
-   ```text
-   CLOUDFLARE_ACCOUNT_ID=your_account_id
-   CLOUDFLARE_API_TOKEN=your_api_token
-   ```
-
-4. Download the embedding model once. `main.py` runs the Hugging Face libraries offline by default.
-
-   ```bash
-   python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('all-MiniLM-L6-v2')"
-   ```
-
-#### Run
-
-Run the commands from the `rag_and_coaching/` directory:
+1. Download the [project data](https://drive.google.com/drive/folders/1i510qKYusTKAcB1tm9kpz7BO_C1jjVQD) into `Data/`.
+2. Create a `.env` file in the repository root with `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` ([Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/)).
+3. Install and run (Python 3.11):
 
 ```bash
+python -m pip install sentence-transformers faiss-cpu numpy httpx python-dotenv
+python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('all-MiniLM-L6-v2')"
 cd rag_and_coaching
-python main.py --dry-run --limit 1   # search only: shows the prompt, no API calls
-python main.py --top3 --limit 1      # evaluate one call
-python main.py --top3                # evaluate all calls
+python main.py --top3 --limit 1   # try one call
+python main.py --top3             # all calls
 ```
 
-Each evaluated call takes three API requests.
-
-| Option | Description |
-| --- | --- |
-| `--top3` | Search the manuals of the three predicted intents instead of only the first |
-| `--input FILE` | Use another calls file |
-| `--limit N` | Evaluate only the first N calls |
-| `--parallel N` | Number of calls evaluated at the same time (default: 5) |
-| `--dry-run` | Search only; nothing is sent to the API or saved |
-| `--fresh` | Evaluate again, even if a result is already saved |
-
-If a run stops, run the same command again; finished calls are not evaluated twice.
-
-#### Input
-
-The default input is `Data/speech_to_text_calls_128/transcribed_calls_128_with_predicted_intents.json`. A custom calls file is a JSON list in this format:
-
-```json
-[
-  {
-    "record_id": "call_001",
-    "predicted_intents": ["card_arrival", "card_delivery_estimate", "order_physical_card"],
-    "transcript": [
-      {"speaker": "Agent", "text": "Thank you for calling. How can I help?"},
-      {"speaker": "Customer", "text": "My new card has not arrived yet."}
-    ]
-  }
-]
-```
-
-#### Output
-
-Results are saved in `Data/results/pipeline/<input file name>/top3_intents/` (or `first_intent/` without `--top3`):
-
-| File | Contents |
-| --- | --- |
-| `results.json` | Retrieved rules, violations, scores, and coaching for each call |
-| `scores.csv` | Scores for each call |
-| `judge_reasons.xlsx` | The judge's reasons |
+Results are saved in `Data/results/pipeline/`. Run `python main.py --help` for other options, such as `--input` for your own calls file.
 
 ## 5. Full-Pipeline Evaluation
 
