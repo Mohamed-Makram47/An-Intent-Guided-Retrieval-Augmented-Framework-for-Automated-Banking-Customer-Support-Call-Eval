@@ -1,0 +1,37 @@
+[
+  {
+    "code": "terminate_account:R1",
+    "rule": "Verify Customer Intent: The agent must ask the customer to confirm their intent to terminate the account, using the phrase \"Just to confirm, you would like to permanently close and terminate your account with us, correct?\"",
+    "source": "terminate_account"
+  },
+  {
+    "code": "terminate_account:R2",
+    "rule": "Provide Account Closure Information: The agent must inform the customer that terminating the account will result in all associated accounts, services, and automatic payments being cancelled, and provide the customer with a clear explanation of any potential fees or consequences.",
+    "source": "terminate_account"
+  },
+  {
+    "code": "terminate_account:R3",
+    "rule": "Process Account Termination: The agent must process the account termination request in the banking system, marking the account for closure and ensuring that all associated services and automatic payments are cancelled.",
+    "source": "terminate_account"
+  },
+  {
+    "code": "terminate_account:R4",
+    "rule": "Confirm Data Removal: The agent must inform the customer that their personal and account information will be deleted or purged in accordance with company policies and regulatory requirements.",
+    "source": "terminate_account"
+  },
+  {
+    "code": "terminate_account:R5",
+    "rule": "Provide Final Confirmation: The agent must provide the customer with a final confirmation of the account termination, including a reference number or a confirmation code, and confirm that the account will be closed.",
+    "source": "terminate_account"
+  },
+  {
+    "code": "terminate_account:R6",
+    "rule": "Offer Alternative Services: The agent must offer the customer information on alternative banking services or products that may meet their needs, if applicable.",
+    "source": "terminate_account"
+  },
+  {
+    "code": "terminate_account:R7",
+    "rule": "Update Customer Records: The agent must update the customer's records to reflect the account termination, and ensure that all relevant systems are notified of the change.",
+    "source": "terminate_account"
+  }
+]

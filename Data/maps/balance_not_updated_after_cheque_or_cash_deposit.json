@@ -1,0 +1,37 @@
+[
+  {
+    "code": "balance_not_updated_after_cheque_or_cash_deposit:R1",
+    "rule": "Confirm whether the deposit was cash or cheque, with its date and amount.",
+    "source": "balance_not_updated_after_cheque_or_cash_deposit"
+  },
+  {
+    "code": "balance_not_updated_after_cheque_or_cash_deposit:R2",
+    "rule": "Check for a hold on the deposit and say when the money will be available.",
+    "source": "balance_not_updated_after_cheque_or_cash_deposit"
+  },
+  {
+    "code": "balance_not_updated_after_cheque_or_cash_deposit:R3",
+    "rule": "Check the transaction records and tell the customer the status of the deposit.",
+    "source": "balance_not_updated_after_cheque_or_cash_deposit"
+  },
+  {
+    "code": "balance_not_updated_after_cheque_or_cash_deposit:R4",
+    "rule": "Give a clear timeline for when the deposit will show in the account.",
+    "source": "balance_not_updated_after_cheque_or_cash_deposit"
+  },
+  {
+    "code": "balance_not_updated_after_cheque_or_cash_deposit:R5",
+    "rule": "Ask for the deposit receipt or other proof, if the customer has it.",
+    "source": "balance_not_updated_after_cheque_or_cash_deposit"
+  },
+  {
+    "code": "balance_not_updated_after_cheque_or_cash_deposit:R6",
+    "rule": "Explain likely causes of the delay, such as weekends, holidays or technical issues.",
+    "source": "balance_not_updated_after_cheque_or_cash_deposit"
+  },
+  {
+    "code": "balance_not_updated_after_cheque_or_cash_deposit:R7",
+    "rule": "Explain the next steps if the problem is not solved during the call.",
+    "source": "balance_not_updated_after_cheque_or_cash_deposit"
+  }
+]

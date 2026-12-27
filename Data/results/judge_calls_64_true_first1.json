@@ -1,0 +1,87 @@
+[
+  {
+    "call_id": "balance_not_updated_ambiguous_1",
+    "fine_label_predicted": "balance_not_updated_after_bank_transfer",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"Hi, First National, how can I help?\"",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "balance_not_updated_after_bank_transfer:R1",
+        "evidence": "Agent: \"Okay, looking at your account... I can see a transfer pending.\"",
+        "reason": "The agent did not establish the sum, the time of the transfer, and the sending bank before looking for the money."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "balance_not_updated_after_bank_transfer:R3",
+        "evidence": "Agent: \"It should update soon. These things take time.\"",
+        "reason": "The agent did not provide a clear timeline for when the transfer will clear and show in the balance."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "balance_not_updated_after_bank_transfer:R6",
+        "evidence": "Agent: \"It doesn't look wrong. Probably just the weekend affecting things.\"",
+        "reason": "The agent did not offer a same-day trace on the overdue incoming payment."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"I'd expect so, yes. Just keep an eye on it.\"",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, and provide a case reference number."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "balance_not_updated_after_bank_transfer",
+    "retrieved_rules": [
+      {
+        "code": "balance_not_updated_after_bank_transfer:R6",
+        "score": 0.5599,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R4",
+        "score": 0.5499,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R1",
+        "score": 0.5092,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R3",
+        "score": 0.495,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R2",
+        "score": 0.4289,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "7d81dc28d3f9d16a",
+    "corrected": [],
+    "score": {
+      "call_id": "balance_not_updated_ambiguous_1",
+      "policy_compliance": 16.7,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action, provide a solution, or give clear next steps to resolve the issue of the balance not updating after a bank transfer.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's responses were somewhat dismissive and lacked empathy, as they downplayed the issue and attributed the delay to the weekend without offering a concrete resolution or follow-up plan."
+      },
+      "final_score": 34.3,
+      "grade": "D"
+    }
+  }
+]

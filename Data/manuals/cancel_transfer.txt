@@ -1,0 +1,11 @@
+- cancel_transfer:R1 — Cancelling a Transfer Sent by Mistake – Start a Recall: The agent must submit a recall request straight away when money has gone to the wrong account. This covers requests to cancel a payment made to the wrong person.
+
+- cancel_transfer:R2 — Cancelling a Transfer Sent by Mistake – Check Before Cancelling: The agent must check the current status of the payment before saying whether it can be cancelled.
+
+- cancel_transfer:R3 — Cancelling a Transfer Sent by Mistake – Explain What Can Be Stopped: The agent must explain that pending payments may be cancelled but processed Faster Payments can only be recalled.
+
+- cancel_transfer:R4 — Cancelling a Transfer Sent by Mistake – Offer Another Solution: If a transfer cannot be cancelled, the agent must offer another way to recover the money or resend it to the correct account.
+
+- cancel_transfer:R5 — Cancelling a Transfer Sent by Mistake – Explain the Recipient's Consent: If the money has already reached the wrong recipient, the agent must explain that the transfer may not be reversible without their agreement.
+
+- cancel_transfer:R6 — Cancelling a Transfer Sent by Mistake – Collect Transfer Details: To cancel a mistaken transfer, the agent must take the amount, time and receiving account.

@@ -1,0 +1,32 @@
+[
+  {
+    "code": "getting_spare_card:R1",
+    "rule": "Verify Eligibility: Check if the customer for a spare card based on their account type and existing card holdings.",
+    "source": "getting_spare_card"
+  },
+  {
+    "code": "getting_spare_card:R2",
+    "rule": "Inform Card Limit: Advise the customer of the maximum number of cards allowed on their account.",
+    "source": "getting_spare_card"
+  },
+  {
+    "code": "getting_spare_card:R3",
+    "rule": "Disclose Fees: Clearly inform the customer if there are any fees associated with issuing additional cards.",
+    "source": "getting_spare_card"
+  },
+  {
+    "code": "getting_spare_card:R4",
+    "rule": "Process Spare Card Request: If the customer is eligible and has requested a spare card, initiate the process for issuing a new card.",
+    "source": "getting_spare_card"
+  },
+  {
+    "code": "getting_spare_card:R5",
+    "rule": "Provide Timeline: Inform the customer of the estimated timeframe for receiving the spare card.",
+    "source": "getting_spare_card"
+  },
+  {
+    "code": "getting_spare_card:R6",
+    "rule": "Record Card Request: Update the customer's account records to reflect the request and issuance of the spare card.",
+    "source": "getting_spare_card"
+  }
+]

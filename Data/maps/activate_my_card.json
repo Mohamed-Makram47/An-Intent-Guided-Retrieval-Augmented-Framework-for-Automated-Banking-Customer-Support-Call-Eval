@@ -1,0 +1,32 @@
+[
+  {
+    "code": "activate_my_card:R1",
+    "rule": "Verify Customer Identity: Verify the customer's identity by asking for their name, date of birth, and card details (last 4 digits) before proceeding with card activation.",
+    "source": "activate_my_card"
+  },
+  {
+    "code": "activate_my_card:R2",
+    "rule": "Provide Activation Options: Inform the customer of the available card activation options, such as automated phone system, online banking, or assisted activation through the call center.",
+    "source": "activate_my_card"
+  },
+  {
+    "code": "activate_my_card:R3",
+    "rule": "Activate Card: If the customer requests assisted activation, activate the card immediately using the banking system's card activation tool and confirm the activation with the customer.",
+    "source": "activate_my_card"
+  },
+  {
+    "code": "activate_my_card:R4",
+    "rule": "Provide Activation Confirmation and Instructions: Provide the customer with clear instructions on how to use their activated card and confirm that the card is ready for use.",
+    "source": "activate_my_card"
+  },
+  {
+    "code": "activate_my_card:R5",
+    "rule": "Inform on Additional Requirements: If required, inform the customer if any additional information or documentation, such as photo ID, is needed to complete the card activation process.",
+    "source": "activate_my_card"
+  },
+  {
+    "code": "activate_my_card:R6",
+    "rule": "Offer Troubleshooting: If the card activation is unsuccessful, troubleshoot the issue with the customer to identify the cause and provide a solution or alternatives.",
+    "source": "activate_my_card"
+  }
+]

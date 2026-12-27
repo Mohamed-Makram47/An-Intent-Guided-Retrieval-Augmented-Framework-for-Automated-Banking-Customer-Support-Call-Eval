@@ -1,0 +1,4375 @@
+[
+  {
+    "call_id": "balance_not_updated_ambiguous_1",
+    "fine_label_predicted": "balance_not_updated_after_bank_transfer",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"Hi, First National, how can I help?\"",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "balance_not_updated_after_bank_transfer:R1",
+        "evidence": "Agent: \"Okay, looking at your account... I can see a transfer pending.\"",
+        "reason": "The agent did not establish the sum, the time of the transfer, and the sending bank before looking for the money."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "balance_not_updated_after_bank_transfer:R3",
+        "evidence": "Agent: \"It should update soon. These things take time.\"",
+        "reason": "The agent did not provide a clear timeline for when the transfer will clear and show in the balance."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "balance_not_updated_after_bank_transfer:R6",
+        "evidence": "Agent: \"It doesn't look wrong. Probably just the weekend affecting things.\"",
+        "reason": "The agent did not offer a same-day trace on the overdue incoming payment."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"I'd expect so, yes. Just keep an eye on it.\"",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, and provide a case reference number."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "balance_not_updated_after_bank_transfer",
+    "retrieved_rules": [
+      {
+        "code": "balance_not_updated_after_bank_transfer:R6",
+        "score": 0.5599,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R4",
+        "score": 0.5499,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R1",
+        "score": 0.5092,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R3",
+        "score": 0.495,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R2",
+        "score": 0.4289,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "7d81dc28d3f9d16a",
+    "corrected": [],
+    "score": {
+      "call_id": "balance_not_updated_ambiguous_1",
+      "policy_compliance": 16.7,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action, provide a solution, or give clear next steps to resolve the issue of the balance not updating after a bank transfer.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's responses were somewhat dismissive and lacked empathy, as they downplayed the issue and implied that the customer should simply wait without offering further assistance."
+      },
+      "final_score": 34.3,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "balance_not_updated_bad_1",
+    "fine_label_predicted": "balance_not_updated_after_bank_transfer",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "No verification or security checks mentioned",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 3,
+        "violated_policy": "balance_not_updated_after_bank_transfer:R1",
+        "evidence": "No establishment of sum, time of transfer, and sending bank",
+        "reason": "The agent did not establish the sum, time of transfer, and sending bank before looking for the money."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "balance_not_updated_after_bank_transfer:R3",
+        "evidence": "Told customer it could take 24 hours without giving a clear timeline",
+        "reason": "The agent did not provide a clear timeline for when the transfer would clear and show in the balance."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "balance_not_updated_after_bank_transfer:R6",
+        "evidence": "Refused to log a trace or check on the transfer",
+        "reason": "The agent did not offer a same-day trace on the overdue incoming payment."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "No confirmation of outcome, no clear expectations, and no reference number provided",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number."
+      },
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B4",
+        "evidence": "Dismissed the customer's concern",
+        "reason": "The agent was dismissive of the customer's concern about the balance not updating."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "balance_not_updated_after_bank_transfer",
+    "retrieved_rules": [
+      {
+        "code": "balance_not_updated_after_bank_transfer:R6",
+        "score": 0.5599,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R3",
+        "score": 0.5391,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R1",
+        "score": 0.5308,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R4",
+        "score": 0.5032,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R5",
+        "score": 0.4218,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "4a0d875ed3b1bd0b",
+    "corrected": [],
+    "score": {
+      "call_id": "balance_not_updated_bad_1",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action or provide a clear solution, instead advising the customer to wait without offering any further assistance.",
+        "score": 40
+      },
+      "communication": {
+        "score": 40,
+        "note": "The agent's responses came across as dismissive and unhelpful, with a tone that seemed to imply the customer's issue was not a priority."
+      },
+      "final_score": 20.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "balance_not_updated_good_1",
+    "fine_label_predicted": "balance_not_updated_after_bank_transfer",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "balance_not_updated_after_bank_transfer",
+    "retrieved_rules": [
+      {
+        "code": "balance_not_updated_after_bank_transfer:R4",
+        "score": 0.4964,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R3",
+        "score": 0.4859,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R1",
+        "score": 0.4608,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R6",
+        "score": 0.443,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R5",
+        "score": 0.4259,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "8d1d97e89a2f98a6",
+    "corrected": [],
+    "score": {
+      "call_id": "balance_not_updated_good_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not provide a definitive solution or complete the tracing of the payment as promised.",
+        "score": 40
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent was professional, empathetic, and clear in their communication with the customer."
+      },
+      "final_score": 82.0,
+      "grade": "B"
+    }
+  },
+  {
+    "call_id": "balance_not_updated_good_2",
+    "fine_label_predicted": "balance_not_updated_after_bank_transfer",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "balance_not_updated_after_bank_transfer",
+    "retrieved_rules": [
+      {
+        "code": "balance_not_updated_after_bank_transfer:R5",
+        "score": 0.5027,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R3",
+        "score": 0.4994,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R4",
+        "score": 0.4848,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R1",
+        "score": 0.4763,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R6",
+        "score": 0.4674,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "2b3750b90429f6cb",
+    "corrected": [],
+    "score": {
+      "call_id": "balance_not_updated_good_2",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent provided a clear explanation of the transfer process, checked the account, and gave specific next steps for the customer to follow if the issue persists.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent was professional, empathetic, and clear in their communication, providing a reassuring tone and helpful responses."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "balance_not_updated_incomplete_1",
+    "fine_label_predicted": "balance_not_updated_after_bank_transfer",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"First National Bank, good afternoon.\"",
+        "reason": "The agent did not verify the customer's identity before discussing the account details."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "balance_not_updated_after_bank_transfer:R1",
+        "evidence": "Agent: \"I've just been advised I need to transfer you to our transfers team as they handle payment traces.\"",
+        "reason": "The agent did not establish the sum, the time of the transfer, and the sending bank before looking for the money."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "balance_not_updated_after_bank_transfer:R3",
+        "evidence": "Agent: \"I've just been advised I need to transfer you to our transfers team as they handle payment traces.\"",
+        "reason": "The agent did not tell the customer when a pending incoming transfer will clear and show in the balance."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"The transfers team will sort this out right away.\"",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, and provide a case reference number."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "balance_not_updated_after_bank_transfer",
+    "retrieved_rules": [
+      {
+        "code": "balance_not_updated_after_bank_transfer:R3",
+        "score": 0.543,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R5",
+        "score": 0.5189,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R4",
+        "score": 0.5028,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R1",
+        "score": 0.4664,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R6",
+        "score": 0.4578,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "97278d5af7c18708",
+    "corrected": [],
+    "score": {
+      "call_id": "balance_not_updated_incomplete_1",
+      "policy_compliance": 33.3,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not resolve the issue, but instead transferred the customer to another team without providing a clear solution or next steps.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's communication was mostly professional and empathetic, but could be improved by providing more clarity on the next steps or offering additional support."
+      },
+      "final_score": 42.7,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "balance_not_updated_noise_1",
+    "fine_label_predicted": "balance_not_updated_after_bank_transfer",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "balance_not_updated_after_bank_transfer",
+    "retrieved_rules": [
+      {
+        "code": "balance_not_updated_after_bank_transfer:R3",
+        "score": 0.4915,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R1",
+        "score": 0.4627,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R4",
+        "score": 0.441,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R5",
+        "score": 0.4392,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R6",
+        "score": 0.4375,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "c52a7154a9312d21",
+    "corrected": [],
+    "score": {
+      "call_id": "balance_not_updated_noise_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not confirm if the customer's balance had updated after the bank transfer and only provided a vague timeline for when the transfer should clear.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's communication was generally professional and clear, but lacked empathy and did not fully address the customer's concern."
+      },
+      "final_score": 76.0,
+      "grade": "B"
+    }
+  },
+  {
+    "call_id": "balance_not_updated_recovery_2",
+    "fine_label_predicted": "balance_not_updated_after_bank_transfer",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "The agent verified the customer's identity before discussing account details.",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "balance_not_updated_after_bank_transfer",
+    "retrieved_rules": [
+      {
+        "code": "balance_not_updated_after_bank_transfer:R6",
+        "score": 0.4811,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R1",
+        "score": 0.4768,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R4",
+        "score": 0.4386,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R2",
+        "score": 0.3886,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_bank_transfer:R3",
+        "score": 0.3776,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "5d03e8a385fe7718",
+    "corrected": [],
+    "score": {
+      "call_id": "balance_not_updated_recovery_2",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent provided a clear explanation and resolution to the customer's issue with the BACS payment.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent was professional, empathetic, and clear in their communication, showing understanding and apologizing for the initial mistake."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "balance_not_updated_recovery_1",
+    "fine_label_predicted": "balance_not_updated_after_cheque_or_cash_deposit",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "The agent initially failed to verify the customer's identity but quickly corrected it and proceeded with the rest of the call properly.",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "balance_not_updated_after_cheque_or_cash_deposit",
+    "retrieved_rules": [
+      {
+        "code": "balance_not_updated_after_cheque_or_cash_deposit:R4",
+        "score": 0.5019,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_cheque_or_cash_deposit:R2",
+        "score": 0.5004,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_cheque_or_cash_deposit:R1",
+        "score": 0.488,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_cheque_or_cash_deposit:R5",
+        "score": 0.3969,
+        "fallback": false
+      },
+      {
+        "code": "balance_not_updated_after_cheque_or_cash_deposit:R3",
+        "score": 0.3833,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "1b91cb5c597b6d50",
+    "corrected": [
+      {
+        "turn": 2,
+        "violated_policy": "baseline:B1",
+        "evidence": "Customer: \"Hi Owen, I made a cash deposit at the branch counter this morning — five hundred pounds — and it's still not on my balance three hours later.\"",
+        "reason": "The agent did not verify the customer's identity before discussing the account details, but quickly corrected this in the next turns."
+      },
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"I can look at your recent transactions. Can I get your name please?\"",
+        "reason": "The agent started to look at the customer's account before verifying their identity."
+      }
+    ],
+    "score": {
+      "call_id": "balance_not_updated_recovery_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent provided a clear explanation for the delay in updating the balance, a timeline for when it should be resolved, and offered to escalate the issue if not resolved by 4 PM.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear, showing a willingness to help and a polite tone throughout the conversation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "cancel_transfer_ambiguous_1",
+    "fine_label_predicted": "cancel_transfer",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B1",
+        "evidence": "What's your name?",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "cancel_transfer:R1",
+        "evidence": "I'm not a hundred percent sure it was the right form — I'll double-check with my supervisor.",
+        "reason": "The agent did not submit a recall request straight away and was unsure about the correct procedure."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Leave it a day and see what happens.",
+        "reason": "The agent did not provide a clear timeline for next steps or a case reference number."
+      },
+      {
+        "turn": 13,
+        "violated_policy": "baseline:B3",
+        "evidence": "Let me take your number and call you back if there's an update.",
+        "reason": "The agent did not provide a case reference number or confirm the outcome."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "cancel_transfer",
+    "retrieved_rules": [
+      {
+        "code": "cancel_transfer:R1",
+        "score": 0.5442,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R2",
+        "score": 0.4604,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R6",
+        "score": 0.4458,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R4",
+        "score": 0.4437,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R3",
+        "score": 0.4253,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "c8ca4e3672ee9a51",
+    "corrected": [],
+    "score": {
+      "call_id": "cancel_transfer_ambiguous_1",
+      "policy_compliance": 42.9,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not provide a clear resolution or next steps beyond suggesting to 'leave it a day and see what happens'.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's communication was generally professional but lacked empathy and clear explanations, with some uncertainty and vague suggestions."
+      },
+      "final_score": 47.4,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "cancel_transfer_bad_1",
+    "fine_label_predicted": "cancel_transfer",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 3,
+        "violated_policy": "cancel_transfer:R2",
+        "evidence": "Once a transfer has processed there's no way to cancel it.",
+        "reason": "The agent did not check the current status of the payment before saying whether it can be cancelled."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "cancel_transfer:R3",
+        "evidence": "It's already cleared into the other account. That's how Faster Payments works.",
+        "reason": "Although the agent explained that the payment had cleared, they did not clarify that a recall is an option for processed Faster Payments."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "cancel_transfer:R1",
+        "evidence": "We don't do recalls. That's not a service we offer.",
+        "reason": "The agent did not submit a recall request when money had gone to the wrong account."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "cancel_transfer:R4",
+        "evidence": "Your best bet is to contact the person you sent it to and ask for it back.",
+        "reason": "Although the agent offered a solution, it was not an adequate recovery option given the customer's situation."
+      },
+      {
+        "turn": 10,
+        "violated_policy": "baseline:B2",
+        "evidence": "I don't know who I sent it to — I typed the wrong number. Can I at least speak to a manager?",
+        "reason": "The agent refused an escalation request."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "They'll tell you the same thing. Sorry.",
+        "reason": "The agent did not offer to connect the customer to a supervisor, nor did they confirm the outcome or set clear expectations."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "First National.",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "cancel_transfer",
+    "retrieved_rules": [
+      {
+        "code": "cancel_transfer:R1",
+        "score": 0.7211,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R4",
+        "score": 0.6542,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R6",
+        "score": 0.6382,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R3",
+        "score": 0.6249,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R2",
+        "score": 0.5703,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "fc15d85b04e7cf1e",
+    "corrected": [],
+    "score": {
+      "call_id": "cancel_transfer_bad_1",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not provide a solution or clear next steps to cancel the transfer, instead suggesting the customer contact the recipient for a refund.",
+        "score": 40
+      },
+      "communication": {
+        "score": 40,
+        "note": "The agent's tone came across as dismissive and unhelpful, using phrases like 'That's how Faster Payments works' and 'They'll tell you the same thing. Sorry.'"
+      },
+      "final_score": 20.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "cancel_transfer_good_1",
+    "fine_label_predicted": "cancel_transfer",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "cancel_transfer",
+    "retrieved_rules": [
+      {
+        "code": "cancel_transfer:R1",
+        "score": 0.5408,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R4",
+        "score": 0.4733,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R6",
+        "score": 0.4571,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R5",
+        "score": 0.4259,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R3",
+        "score": 0.4016,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "dc28aee00becf752",
+    "corrected": [],
+    "score": {
+      "call_id": "cancel_transfer_good_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent provided a clear solution by raising a recall request and gave the customer next steps to take.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear, showing understanding of the urgency and providing helpful information."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "cancel_transfer_good_2",
+    "fine_label_predicted": "cancel_transfer",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "cancel_transfer",
+    "retrieved_rules": [
+      {
+        "code": "cancel_transfer:R1",
+        "score": 0.4863,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R4",
+        "score": 0.4063,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R3",
+        "score": 0.3819,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R6",
+        "score": 0.3812,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R2",
+        "score": 0.3606,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "615a65c29e26b92e",
+    "corrected": [],
+    "score": {
+      "call_id": "cancel_transfer_good_2",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully initiated a recall of the transfer and provided a clear next step, indicating that the funds would be returned within 48 hours.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear, providing reassurance and a formal tracking process for the issue."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "cancel_transfer_incomplete_1",
+    "fine_label_predicted": "cancel_transfer",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Good evening, First National Bank.",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "cancel_transfer:R1",
+        "evidence": "The payments team has advised they need you to fill in a form online.",
+        "reason": "The agent did not submit a recall request straight away when money had gone to the wrong account."
+      },
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B1",
+        "evidence": "Ms. Okonkwo, let me look at this... I can see the transfer.",
+        "reason": "The agent had already accessed the customer's account information without properly verifying their identity."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Thanks for your patience.",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "cancel_transfer",
+    "retrieved_rules": [
+      {
+        "code": "cancel_transfer:R1",
+        "score": 0.5951,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R4",
+        "score": 0.5799,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R6",
+        "score": 0.5527,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R2",
+        "score": 0.5313,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R3",
+        "score": 0.5078,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "894668b34f9f795a",
+    "corrected": [],
+    "score": {
+      "call_id": "cancel_transfer_incomplete_1",
+      "policy_compliance": 33.3,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent was unable to resolve the issue and instead promised a callback with details that were not provided during the call.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent was professional and empathetic, but the communication was somewhat unclear and incomplete, with a promise of a callback that may not be immediately helpful."
+      },
+      "final_score": 42.7,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "cancel_transfer_noise_1",
+    "fine_label_predicted": "cancel_transfer",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "cancel_transfer",
+    "retrieved_rules": [
+      {
+        "code": "cancel_transfer:R1",
+        "score": 0.5419,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R6",
+        "score": 0.4496,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R4",
+        "score": 0.4022,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R3",
+        "score": 0.397,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R5",
+        "score": 0.3929,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "1bcff3a4cf3e4b96",
+    "corrected": [],
+    "score": {
+      "call_id": "cancel_transfer_noise_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully initiated a recall request for the transfer and provided clear next steps.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the conversation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "cancel_transfer_recovery_1",
+    "fine_label_predicted": "cancel_transfer",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "The agent initially missed offering a recall request but quickly corrected the mistake and proceeded with the correct process.",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "cancel_transfer",
+    "retrieved_rules": [
+      {
+        "code": "cancel_transfer:R1",
+        "score": 0.6258,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R4",
+        "score": 0.5615,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R6",
+        "score": 0.5563,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R5",
+        "score": 0.4901,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R2",
+        "score": 0.4794,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "7bd0c64d9e0a516e",
+    "corrected": [
+      {
+        "turn": 5,
+        "violated_policy": "cancel_transfer:R1",
+        "evidence": "Unfortunately I'm unable to reverse it at this stage — Faster Payments are instantaneous once processed.",
+        "reason": "The agent did not immediately offer to start a recall request when the customer asked to cancel the transfer."
+      }
+    ],
+    "score": {
+      "call_id": "cancel_transfer_recovery_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully resolved the customer's issue by raising a formal recall request and providing clear next steps.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear, showing a high level of customer service skills."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "cancel_transfer_recovery_2",
+    "fine_label_predicted": "cancel_transfer",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "The agent initially failed to mention the recall request option but later corrected it and proceeded with the recall request.",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "cancel_transfer",
+    "retrieved_rules": [
+      {
+        "code": "cancel_transfer:R1",
+        "score": 0.5842,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R4",
+        "score": 0.5413,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R6",
+        "score": 0.5393,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R2",
+        "score": 0.5069,
+        "fallback": false
+      },
+      {
+        "code": "cancel_transfer:R3",
+        "score": 0.4975,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "749f8fdcd9c314c6",
+    "corrected": [
+      {
+        "turn": 5,
+        "violated_policy": "cancel_transfer:R3",
+        "evidence": "There's nothing we can do to cancel a Faster Payment once it's sent.",
+        "reason": "The agent did not initially explain that processed Faster Payments can only be recalled."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "cancel_transfer:R1",
+        "evidence": "There's nothing we can do to cancel a Faster Payment once it's sent.",
+        "reason": "The agent did not immediately start a recall request when the customer asked to cancel the transfer."
+      }
+    ],
+    "score": {
+      "call_id": "cancel_transfer_recovery_2",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully initiated a recall for the transfer and provided clear next steps.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent was professional, empathetic, and clear in their communication, showing improvement from an initial mistake and apologizing for the confusion."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "card_arrival_ambiguous_1",
+    "fine_label_predicted": "card_arrival",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"Hi, thanks for calling. What can I do for you?\"",
+        "reason": "The agent did not verify the customer's identity before discussing the account details."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "card_arrival:R3",
+        "evidence": "Agent: \"We don't offer tracking on standard card deliveries unfortunately.\"",
+        "reason": "The agent did not provide postal tracking details when requested by the customer."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "card_arrival:R2",
+        "evidence": "Agent: \"Give us a call back and we can look at options at that point.\"",
+        "reason": "The agent did not check the availability and fee for express delivery when the card was late."
+      },
+      {
+        "turn": 12,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"Alright. I suppose I'll wait then.\"",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, and provide a case reference number."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "card_arrival",
+    "retrieved_rules": [
+      {
+        "code": "card_arrival:R6",
+        "score": 0.7038,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R2",
+        "score": 0.6447,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R1",
+        "score": 0.6381,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R3",
+        "score": 0.6305,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R7",
+        "score": 0.5918,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "1521129fb481a73f",
+    "corrected": [],
+    "score": {
+      "call_id": "card_arrival_ambiguous_1",
+      "policy_compliance": 33.3,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not provide a solution or clear next steps beyond suggesting a callback, which may not be immediate or convenient for the customer.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's communication was generally professional but could be improved with more empathy and a clearer explanation of available options."
+      },
+      "final_score": 42.7,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "card_arrival_bad_1",
+    "fine_label_predicted": "card_arrival",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 3,
+        "violated_policy": "card_arrival:R1",
+        "evidence": "Cards usually take two to three weeks, so you're still within the normal window.",
+        "reason": "The agent provided incorrect delivery time, contradicting the website's stated five to seven working days."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "card_arrival:R1",
+        "evidence": "Yeah, sometimes it takes longer depending on Royal Mail. There's nothing I can do until it's been a full three weeks.",
+        "reason": "The agent again provided incorrect delivery time and set an unrealistic expectation."
+      },
+      {
+        "turn": 6,
+        "violated_policy": "card_arrival:R7",
+        "evidence": "Can you at least check it went to the right address?",
+        "reason": "The agent failed to confirm the delivery address on file before checking."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "card_arrival:R7",
+        "evidence": "I don't have that in front of me right now. You'd need to go into a branch for that.",
+        "reason": "The agent did not check or confirm the address on file."
+      },
+      {
+        "turn": 8,
+        "violated_policy": "baseline:B2",
+        "evidence": "This is unacceptable. Can I speak to a manager?",
+        "reason": "The agent refused the customer's request to escalate to a manager."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "baseline:B3",
+        "evidence": "They'll tell you the same thing. Call back after three weeks if it still hasn't come.",
+        "reason": "The agent failed to provide a clear outcome, set expectations, or offer a case reference number."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "First National Bank, go ahead.",
+        "reason": "The agent did not verify the customer's identity before discussing the issue."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "card_arrival",
+    "retrieved_rules": [
+      {
+        "code": "card_arrival:R1",
+        "score": 0.6825,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R6",
+        "score": 0.578,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R4",
+        "score": 0.5749,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R2",
+        "score": 0.5326,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R7",
+        "score": 0.4785,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "07861462b817121c",
+    "corrected": [],
+    "score": {
+      "call_id": "card_arrival_bad_1",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action or provide a solution, only suggesting the customer wait or visit a branch.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's responses were somewhat dismissive and unhelpful, but polite and professional in tone."
+      },
+      "final_score": 26.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "card_arrival_bad_2",
+    "fine_label_predicted": "card_arrival",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"What's your account number?\"",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "card_arrival:R6",
+        "evidence": "Agent: \"The card system shows it sent. I can't tell you more than that.\"",
+        "reason": "The agent did not investigate and provide details on the dispatch status of the card."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "card_arrival:R7",
+        "evidence": "Agent: \"The card system shows it sent. I can't tell you more than that.\"",
+        "reason": "The agent did not confirm the address on file that the card was posted to."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "baseline:B4",
+        "evidence": "Agent: \"These things get delayed all the time, not our problem.\"",
+        "reason": "The agent was dismissive and not polite."
+      },
+      {
+        "turn": 12,
+        "violated_policy": "card_arrival:R2",
+        "evidence": "Agent: \"Not until it's officially lost, which is after 30 days. Those are the rules. Sorry I can't help more.\"",
+        "reason": "The agent did not offer express delivery or a replacement option."
+      },
+      {
+        "turn": 13,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"Not until it's officially lost, which is after 30 days. Those are the rules. Sorry I can't help more.\"",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "card_arrival",
+    "retrieved_rules": [
+      {
+        "code": "card_arrival:R2",
+        "score": 0.5759,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R4",
+        "score": 0.5669,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R6",
+        "score": 0.559,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R1",
+        "score": 0.5303,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R7",
+        "score": 0.5147,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "9ed28139a753efd1",
+    "corrected": [],
+    "score": {
+      "call_id": "card_arrival_bad_2",
+      "policy_compliance": 14.3,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action, provide a solution, or give clear next steps to resolve the issue of the delayed card arrival.",
+        "score": 40
+      },
+      "communication": {
+        "score": 40,
+        "note": "The agent's tone came across as dismissive and unhelpful, using phrases such as 'not our problem' and providing unempathetic responses."
+      },
+      "final_score": 27.1,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "card_arrival_good_1",
+    "fine_label_predicted": "card_arrival",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "card_arrival",
+    "retrieved_rules": [
+      {
+        "code": "card_arrival:R6",
+        "score": 0.5579,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R7",
+        "score": 0.5551,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R4",
+        "score": 0.5472,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R2",
+        "score": 0.537,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R1",
+        "score": 0.5353,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "dfc4cb4e99d81282",
+    "corrected": [],
+    "score": {
+      "call_id": "card_arrival_good_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent provided a clear solution and next steps for the customer to take if the card doesn't arrive by Thursday.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent was professional, empathetic, and clear in their communication with the customer."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "card_arrival_good_2",
+    "fine_label_predicted": "card_arrival",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "card_arrival",
+    "retrieved_rules": [
+      {
+        "code": "card_arrival:R4",
+        "score": 0.6375,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R1",
+        "score": 0.635,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R6",
+        "score": 0.6307,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R3",
+        "score": 0.6044,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R7",
+        "score": 0.594,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "762d5ceecf43527b",
+    "corrected": [],
+    "score": {
+      "call_id": "card_arrival_good_2",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent provided a clear explanation of the card arrival process, verified the customer's address, and offered a solution for if the card doesn't arrive within a specified timeframe.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's tone was professional, empathetic, and clear throughout the conversation, providing reassurance and helpful information."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "card_arrival_incomplete_1",
+    "fine_label_predicted": "card_arrival",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 10,
+        "violated_policy": "card_arrival:R7",
+        "evidence": "Can you at least confirm the address on file is correct?",
+        "reason": "The agent failed to confirm the address on file with the customer before transferring them."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Transferring you now, have a good day.",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number before transferring the customer."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "card_arrival",
+    "retrieved_rules": [
+      {
+        "code": "card_arrival:R6",
+        "score": 0.622,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R7",
+        "score": 0.5838,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R2",
+        "score": 0.5811,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R1",
+        "score": 0.5736,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R4",
+        "score": 0.5304,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "e92407be61cc4ca0",
+    "corrected": [],
+    "score": {
+      "call_id": "card_arrival_incomplete_1",
+      "policy_compliance": 66.7,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not provide a solution or clear next steps, instead transferring the customer to another team without explanation.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's communication was mostly professional but lacked empathy and clear explanations, with some slightly unhelpful responses."
+      },
+      "final_score": 59.3,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "card_arrival_noise_1",
+    "fine_label_predicted": "card_arrival",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "card_arrival",
+    "retrieved_rules": [
+      {
+        "code": "card_arrival:R6",
+        "score": 0.5408,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R1",
+        "score": 0.5236,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R4",
+        "score": 0.5167,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R7",
+        "score": 0.5031,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R3",
+        "score": 0.4893,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "7c0e5a2e76474fac",
+    "corrected": [],
+    "score": {
+      "call_id": "card_arrival_noise_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent checked the status of the card dispatch, provided a clear expectation for delivery, and offered a clear next step if the card doesn't arrive.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the conversation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "card_arrival_recovery_1",
+    "fine_label_predicted": "card_arrival",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "card_arrival",
+    "retrieved_rules": [
+      {
+        "code": "card_arrival:R4",
+        "score": 0.566,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R6",
+        "score": 0.5539,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R7",
+        "score": 0.5488,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R2",
+        "score": 0.538,
+        "fallback": false
+      },
+      {
+        "code": "card_arrival:R1",
+        "score": 0.5156,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "656963fa15a06912",
+    "corrected": [],
+    "score": {
+      "call_id": "card_arrival_recovery_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent provided a clear solution and next steps, including adding a note to the customer's account for future reference.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the conversation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "card_blocked_ambiguous_1",
+    "fine_label_predicted": "card_not_working",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"Name please?\"",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "card_not_working:R1",
+        "evidence": "Agent: \"It's some kind of restriction. I'm not sure exactly what triggered it.\"",
+        "reason": "The agent did not check the card on the system and tell the customer why it is restricted."
+      },
+      {
+        "turn": 8,
+        "violated_policy": "card_not_working:R5",
+        "evidence": "Customer: \"Can you unblock it?\", Agent: \"I'd need to escalate that probably. Some of these I can deal with, some I can't.\"",
+        "reason": "The agent did not try to lift the block during the call and instead suggested escalation."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "baseline:B2",
+        "evidence": "Customer: \"So what happens now?\", Agent: \"I'll make a note. Someone may call you back within twenty-four to forty-eight hours.\"",
+        "reason": "The agent did not offer to connect the customer to a supervisor when escalation was implied."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"I'll make a note. Someone may call you back within twenty-four to forty-eight hours.\"",
+        "reason": "The agent did not provide a case reference number or confirm the outcome."
+      },
+      {
+        "turn": 13,
+        "violated_policy": "card_not_working:R6",
+        "evidence": "Agent: \"You could use a different payment method.\"",
+        "reason": "The agent only suggested a different payment method without offering a digital wallet or a new card."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "card_not_working",
+    "retrieved_rules": [
+      {
+        "code": "card_not_working:R6",
+        "score": 0.6796,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R5",
+        "score": 0.6541,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R1",
+        "score": 0.6222,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R7",
+        "score": 0.5952,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R4",
+        "score": 0.587,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "d08368a60047a4a2",
+    "corrected": [],
+    "score": {
+      "call_id": "card_blocked_ambiguous_1",
+      "policy_compliance": 25.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not provide a definitive solution or clear next steps to resolve the issue immediately, instead suggesting a possible escalation and offering an alternative payment method.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's communication was generally professional but could be improved with more empathy and clearer explanations, as some responses seemed vague or dismissive."
+      },
+      "final_score": 38.5,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "card_blocked_ambiguous_2",
+    "fine_label_predicted": "card_not_working",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B1",
+        "evidence": "Can I get your name and the last four digits of your card?",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "card_not_working:R1",
+        "evidence": "Looks like a temporary restriction. These usually lift on their own after twenty-four hours.",
+        "reason": "The agent did not check the card on the system and tell the customer the exact cause of the block."
+      },
+      {
+        "turn": 8,
+        "violated_policy": "card_not_working:R5",
+        "evidence": "Can you lift it manually?",
+        "reason": "The agent did not find the reason for the restriction and instead offered to lift it manually."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "card_not_working",
+    "retrieved_rules": [
+      {
+        "code": "card_not_working:R5",
+        "score": 0.658,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R7",
+        "score": 0.6265,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R1",
+        "score": 0.6055,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R4",
+        "score": 0.6031,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R2",
+        "score": 0.5761,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "1d69d593e6f6737c",
+    "corrected": [],
+    "score": {
+      "call_id": "card_blocked_ambiguous_2",
+      "policy_compliance": 50.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent took action to remove the system flag and provided clear next steps for the customer to try again at lunchtime.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's tone was professional, empathetic, and clear throughout the conversation."
+      },
+      "final_score": 75.0,
+      "grade": "B"
+    }
+  },
+  {
+    "call_id": "card_blocked_bad_1",
+    "fine_label_predicted": "card_not_working",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 7,
+        "violated_policy": "card_not_working:R1",
+        "evidence": "I can't tell you why it's blocked from here.",
+        "reason": "The agent did not check the card on the system to determine why it was blocked."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "card_not_working:R5",
+        "evidence": "You'd need to come into a branch to sort that out.",
+        "reason": "The agent sent the customer to a branch without attempting to resolve the issue during the call."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "card_not_working:R6",
+        "evidence": "I could order you a new card but that takes up to two weeks.",
+        "reason": "The agent did not offer an alternative way to pay that could be used immediately."
+      },
+      {
+        "turn": 10,
+        "violated_policy": "baseline:B3",
+        "evidence": "Two weeks? Can you not just unblock it over the phone?",
+        "reason": "The agent did not provide a clear timeline or resolution for the customer's issue."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Branch is your best option. Sorry.",
+        "reason": "The agent did not confirm the outcome or provide a case reference number."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "First National.",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "card_not_working",
+    "retrieved_rules": [
+      {
+        "code": "card_not_working:R5",
+        "score": 0.7194,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R3",
+        "score": 0.7189,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R1",
+        "score": 0.7144,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R6",
+        "score": 0.6872,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R4",
+        "score": 0.6749,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "c0b23d51d457b8a7",
+    "corrected": [],
+    "score": {
+      "call_id": "card_blocked_bad_1",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action or provide clear next steps beyond suggesting a branch visit, which was not adequately explained or facilitated.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's responses were somewhat dismissive and lacked empathy, with abrupt transitions and limited explanations."
+      },
+      "final_score": 26.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "card_blocked_good_1",
+    "fine_label_predicted": "card_not_working",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "The agent followed all policies correctly and resolved the issue.",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "card_not_working",
+    "retrieved_rules": [
+      {
+        "code": "card_not_working:R1",
+        "score": 0.6178,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R6",
+        "score": 0.5062,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R7",
+        "score": 0.4677,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R2",
+        "score": 0.4502,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R5",
+        "score": 0.4377,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "38e3f7bc5990ceea",
+    "corrected": [],
+    "score": {
+      "call_id": "card_blocked_good_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully resolved the customer's issue by removing the fraud prevention hold and adding a travel note to the account.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the conversation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "card_blocked_incomplete_1",
+    "fine_label_predicted": "card_not_working",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 7,
+        "violated_policy": "card_not_working:R5",
+        "evidence": "I'm going to need to transfer you to the fraud team who can remove it.",
+        "reason": "The agent transferred the customer to the fraud team instead of resolving the issue directly."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "baseline:B3",
+        "evidence": "The queue might be a few minutes.",
+        "reason": "The agent did not provide a clear expectation of the timeline for next steps."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Good morning, First National Bank.",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "card_not_working:R1",
+        "evidence": "I can see there is a block on the card.",
+        "reason": "The agent did not establish the cause of the block."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "baseline:B4",
+        "evidence": "I can see there is a block on the card. I'm going to need to transfer you to the fraud team who can remove it.",
+        "reason": "The agent was not empathetic to the customer's urgent situation."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "card_not_working",
+    "retrieved_rules": [
+      {
+        "code": "card_not_working:R5",
+        "score": 0.5548,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R6",
+        "score": 0.5359,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R4",
+        "score": 0.5195,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R1",
+        "score": 0.4866,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R2",
+        "score": 0.4765,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "801bd44041b02cd7",
+    "corrected": [],
+    "score": {
+      "call_id": "card_blocked_incomplete_1",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not resolve the issue but transferred the customer to another team for assistance.",
+        "score": 40
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the interaction."
+      },
+      "final_score": 32.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "card_blocked_noise_1",
+    "fine_label_predicted": "card_not_working",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "card_not_working",
+    "retrieved_rules": [
+      {
+        "code": "card_not_working:R6",
+        "score": 0.537,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R1",
+        "score": 0.5322,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R2",
+        "score": 0.4835,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R7",
+        "score": 0.4828,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R3",
+        "score": 0.4384,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "1a095fb1b3916dc9",
+    "corrected": [],
+    "score": {
+      "call_id": "card_blocked_noise_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully lifted the temporary fraud hold and added a geographic travel note to prevent future issues.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent was professional, empathetic, and clear in their communication, providing a concise explanation and solution to the customer's issue."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "card_blocked_recovery_1",
+    "fine_label_predicted": "card_not_working",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "The agent verified the customer's identity before discussing account details.",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "card_not_working",
+    "retrieved_rules": [
+      {
+        "code": "card_not_working:R1",
+        "score": 0.6224,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R6",
+        "score": 0.5755,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R5",
+        "score": 0.5304,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R2",
+        "score": 0.528,
+        "fallback": false
+      },
+      {
+        "code": "card_not_working:R7",
+        "score": 0.5163,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "1f5e407e49df3e1a",
+    "corrected": [],
+    "score": {
+      "call_id": "card_blocked_recovery_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully unblocked the customer's card and flagged the account to prevent similar issues in the future.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent was professional, empathetic, and clear in their communication, handling the customer's issue efficiently and courteously."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "disputed_charge_bad_1",
+    "fine_label_predicted": "card_payment_not_recognised",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent did not verify customer's identity before discussing account details",
+        "reason": "The agent did not complete necessary verification and security checks before discussing the disputed charge."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "card_payment_not_recognised:R2",
+        "evidence": "Agent did not review recent transactions with the customer",
+        "reason": "The agent did not review the customer's recent transactions to confirm if the disputed transaction is indeed unfamiliar."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "baseline:B4",
+        "evidence": "Agent dismissed customer's concern",
+        "reason": "The agent dismissed the customer's concern by implying that the payment was legitimate because it went through normally."
+      },
+      {
+        "turn": 8,
+        "violated_policy": "card_payment_not_recognised:R3",
+        "evidence": "Agent did not raise a formal dispute on the call",
+        "reason": "The agent did not raise a formal dispute on the call, instead asking the customer to fill out a paper form or visit a branch."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "card_payment_not_recognised:R5",
+        "evidence": "Agent did not block or hold the card and offer a replacement",
+        "reason": "The agent did not take immediate action to secure the card and prevent further unauthorised payments."
+      },
+      {
+        "turn": 10,
+        "violated_policy": "baseline:B2",
+        "evidence": "Agent refused escalation request",
+        "reason": "The agent refused to process the dispute on the phone and did not offer to connect the customer to a supervisor."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent did not confirm outcome, set clear expectations and timelines for next steps, and provide a case reference number",
+        "reason": "The agent did not provide a clear outcome, expectations, and timelines for next steps, and did not provide a case reference number."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "card_payment_not_recognised",
+    "retrieved_rules": [
+      {
+        "code": "card_payment_not_recognised:R5",
+        "score": 0.626,
+        "fallback": false
+      },
+      {
+        "code": "card_payment_not_recognised:R6",
+        "score": 0.4719,
+        "fallback": false
+      },
+      {
+        "code": "card_payment_not_recognised:R3",
+        "score": 0.4038,
+        "fallback": false
+      },
+      {
+        "code": "card_payment_not_recognised:R2",
+        "score": 0.3783,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "b03304166f2c7a5a",
+    "corrected": [],
+    "score": {
+      "call_id": "disputed_charge_bad_1",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not provide a solution or clear next steps to resolve the customer's issue with the unrecognised card payment.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's tone came across as somewhat dismissive and unempathetic, particularly with phrases like 'That's our process I'm afraid'."
+      },
+      "final_score": 26.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "disputed_charge_bad_2",
+    "fine_label_predicted": "card_payment_not_recognised",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "[4] Customer: \"I'd rather not give that out. Can you look me up another way?\" [5] Agent: \"I need the account number. Otherwise I can't help.\"",
+        "reason": "The agent did not attempt alternative verification methods before insisting on the account number."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "card_payment_not_recognised:R3",
+        "evidence": "[9] Agent: \"To dispute a transaction you'd have to prove you didn't make it.\"",
+        "reason": "The agent asked for proof before raising a dispute."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "card_payment_not_recognised:R6",
+        "evidence": "No evidence of recording the merchant",
+        "reason": "The agent did not note the name of the company that took the payment."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "card_payment_not_recognised:R5",
+        "evidence": "No evidence of blocking or holding the card",
+        "reason": "The agent did not block or hold the card and offer a replacement."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "card_payment_not_recognised:R2",
+        "evidence": "[7] Agent: \"Right. I see the charge. Travel companies often have delayed billing — you might have booked something months ago.\"",
+        "reason": "The agent did not review recent transactions with the customer."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B3",
+        "evidence": "[13] Agent: \"Well that's the current process. Sorry.\"",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B4",
+        "evidence": "[7] Agent: \"Right. I see the charge. Travel companies often have delayed billing — you might have booked something months ago.\" [11] Agent: \"Without evidence it's difficult to proceed. Policy changed — written disputes only now for amounts over one hundred pounds.\"",
+        "reason": "The agent was dismissive of the customer's concern."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "card_payment_not_recognised",
+    "retrieved_rules": [
+      {
+        "code": "card_payment_not_recognised:R3",
+        "score": 0.4629,
+        "fallback": false
+      },
+      {
+        "code": "card_payment_not_recognised:R6",
+        "score": 0.4467,
+        "fallback": false
+      },
+      {
+        "code": "card_payment_not_recognised:R5",
+        "score": 0.4458,
+        "fallback": false
+      },
+      {
+        "code": "card_payment_not_recognised:R2",
+        "score": 0.4178,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "08f246aac1d04f3a",
+    "corrected": [],
+    "score": {
+      "call_id": "disputed_charge_bad_2",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action, provide a solution, or give clear next steps to resolve the customer's issue with the unrecognized card payment.",
+        "score": 40
+      },
+      "communication": {
+        "score": 40,
+        "note": "The agent came across as dismissive and unhelpful, using phrases like 'I need the account number. Otherwise I can't help' and 'Well that's the current process. Sorry' that lacked empathy and clarity."
+      },
+      "final_score": 20.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "disputed_charge_good_1",
+    "fine_label_predicted": "card_payment_not_recognised",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "card_payment_not_recognised",
+    "retrieved_rules": [
+      {
+        "code": "card_payment_not_recognised:R5",
+        "score": 0.4262,
+        "fallback": false
+      },
+      {
+        "code": "card_payment_not_recognised:R3",
+        "score": 0.3739,
+        "fallback": false
+      },
+      {
+        "code": "card_payment_not_recognised:R6",
+        "score": 0.3503,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "9564dcac329b2c5f",
+    "corrected": [],
+    "score": {
+      "call_id": "disputed_charge_good_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully resolved the customer's issue by raising a formal dispute, placing a temporary hold on the card, and providing a clear next steps and timeline for the investigation and refund.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the conversation, showing understanding and providing reassurance to the customer."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "disputed_charge_good_2",
+    "fine_label_predicted": "card_payment_not_recognised",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "card_payment_not_recognised",
+    "retrieved_rules": [
+      {
+        "code": "card_payment_not_recognised:R5",
+        "score": 0.5223,
+        "fallback": false
+      },
+      {
+        "code": "card_payment_not_recognised:R6",
+        "score": 0.3586,
+        "fallback": false
+      },
+      {
+        "code": "card_payment_not_recognised:R2",
+        "score": 0.3505,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "21af40ad7013619c",
+    "corrected": [],
+    "score": {
+      "call_id": "disputed_charge_good_2",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully resolved the customer's issue by cancelling the card, issuing a replacement, and raising a chargeback dispute with a provisional credit.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the conversation, showing understanding and providing reassurance."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "disputed_charge_incomplete_1",
+    "fine_label_predicted": "card_payment_not_recognised",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"First National Bank, how can I help?\"",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"Okay, what's your name please?\"",
+        "reason": "The agent should have verified the customer's identity before asking for their name."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"And the account number?\"",
+        "reason": "The agent should have verified the customer's identity before asking for their account number."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "card_payment_not_recognised:R2",
+        "evidence": "Agent: \"I can see those two charges. I'll need to put you on hold while I check the process for multiple disputes\"",
+        "reason": "The agent did not review the customer's recent transactions with them to confirm if the disputed transactions are indeed unfamiliar."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"Thank you for holding. I'm going to need to transfer you to our disputes team as they handle multiple-transaction cases.\"",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, and provide a case reference number before transferring the customer."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"There might be a short wait. They'll have your details on the system. Transferring you now.\"",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, and provide a case reference number before transferring the customer."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "card_payment_not_recognised",
+    "retrieved_rules": [
+      {
+        "code": "card_payment_not_recognised:R3",
+        "score": 0.3815,
+        "fallback": false
+      },
+      {
+        "code": "card_payment_not_recognised:R2",
+        "score": 0.3614,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "8489c9306bd4991d",
+    "corrected": [],
+    "score": {
+      "call_id": "disputed_charge_incomplete_1",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not resolve the issue but transferred the customer to the disputes team, only providing a vague next step.",
+        "score": 40
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear, as they politely requested information, acknowledged the customer's issue, and provided a reasonable explanation for the next steps."
+      },
+      "final_score": 32.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "disputed_charge_noise_1",
+    "fine_label_predicted": "card_payment_not_recognised",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "card_payment_not_recognised",
+    "retrieved_rules": [
+      {
+        "code": "card_payment_not_recognised:R6",
+        "score": 0.3274,
+        "fallback": true
+      }
+    ],
+    "prompt_id": "a90f821fabcf30e6",
+    "corrected": [],
+    "score": {
+      "call_id": "disputed_charge_noise_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully resolved the customer's issue by raising a dispute, provisionally refunding the amount, and blocking the card as a precaution.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the conversation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "disputed_charge_recovery_1",
+    "fine_label_predicted": "card_payment_not_recognised",
+    "verdict": "violation",
+    "recovered": true,
+    "recovery_note": "The agent accessed account details before verifying the customer's identity but immediately corrected the mistake and properly verified the customer afterwards.",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "I've accessed account details before verifying your identity, which I shouldn't have done.",
+        "reason": "The agent initially accessed account details before verifying the customer's identity."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "card_payment_not_recognised",
+    "retrieved_rules": [
+      {
+        "code": "card_payment_not_recognised:R3",
+        "score": 0.3233,
+        "fallback": true
+      }
+    ],
+    "prompt_id": "139c68798b996822",
+    "corrected": [],
+    "score": {
+      "call_id": "disputed_charge_recovery_1",
+      "policy_compliance": 83.3,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully resolved the customer's issue by verifying their identity, investigating the charge, and raising a dispute for a provisional refund.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear, as evidenced by their apology for a procedural error, polite language, and transparent explanation of next steps."
+      },
+      "final_score": 91.7,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "card_blocked_good_2",
+    "fine_label_predicted": "compromised_card",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "compromised_card",
+    "retrieved_rules": [
+      {
+        "code": "compromised_card:R3",
+        "score": 0.5083,
+        "fallback": false
+      },
+      {
+        "code": "compromised_card:R6",
+        "score": 0.4563,
+        "fallback": false
+      },
+      {
+        "code": "compromised_card:R4",
+        "score": 0.4027,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "d7ce1ce6fd8528ad",
+    "corrected": [],
+    "score": {
+      "call_id": "card_blocked_good_2",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent took action to block the compromised card, generated a new card, and provided options for immediate alternatives.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent was professional, empathetic, and clear in their communication, providing a helpful and apologetic tone throughout the conversation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "failed_card_payment_ambiguous_1",
+    "fine_label_predicted": "declined_card_payment",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"Hi, First National, how can I help?\"",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "declined_card_payment:R1",
+        "evidence": "Agent: \"Right, let me see... the card shows as active. No obvious reason it should be declining.\"",
+        "reason": "Although the agent checked the card status, it was not thorough as they did not confirm if the card has expired or is marked as lost or stolen."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "declined_card_payment:R4",
+        "evidence": "Agent: \"Your daily limit is five hundred. What did you try to spend total?\"",
+        "reason": "The agent should have checked the available balance, including any pending holds, before checking the daily limit."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "declined_card_payment:R2",
+        "evidence": "Agent: \"Your daily limit is five hundred. What did you try to spend total?\"",
+        "reason": "The agent should have checked what triggered the refusal instead of assuming it's the daily limit."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "declined_card_payment:R5",
+        "evidence": "Agent: \"Let me try a system refresh on the card record. Done. That might help.\"",
+        "reason": "The agent did not run a test payment to check if the problem lies with the card chip or the retailer's machine."
+      },
+      {
+        "turn": 13,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"Just a record refresh. Should be immediate if it worked. Try it again and see.\"",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "declined_card_payment",
+    "retrieved_rules": [
+      {
+        "code": "declined_card_payment:R5",
+        "score": 0.7216,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R4",
+        "score": 0.7017,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R2",
+        "score": 0.6274,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R6",
+        "score": 0.6214,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R1",
+        "score": 0.5937,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "80e09a56158ea2ab",
+    "corrected": [],
+    "score": {
+      "call_id": "failed_card_payment_ambiguous_1",
+      "policy_compliance": 14.3,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not provide a clear resolution or next steps after attempting a system refresh, instead simply instructing the customer to try again.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's communication was mostly clear and professional, but lacked empathy and a sense of urgency to resolve the issue."
+      },
+      "final_score": 33.1,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "failed_card_payment_bad_1",
+    "fine_label_predicted": "declined_card_payment",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent directly discusses account details without verifying the customer's identity",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "declined_card_payment:R2",
+        "evidence": "Agent does not check the account for blocks or limits that might have triggered the decline",
+        "reason": "The agent mentioned they can see the customer's account but did not specify checking for blocks or limits."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "declined_card_payment:R1",
+        "evidence": "Agent does not confirm the card status (active, not expired, not lost or stolen)",
+        "reason": "The agent did not check the card status explicitly."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "declined_card_payment:R4",
+        "evidence": "Agent does not check available balance or pending holds",
+        "reason": "Although the customer mentioned having money in the account, the agent did not verify this or check for pending holds."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "declined_card_payment:R5",
+        "evidence": "Agent suggests trying again later or ordering a new card without testing the card",
+        "reason": "The agent did not attempt to run a test payment to identify if the issue is with the card chip or the retailer's machine."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent concludes the call without confirming the outcome or setting clear expectations for next steps",
+        "reason": "The agent did not provide a clear resolution or follow-up plan."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "declined_card_payment:R6",
+        "evidence": "Agent does not offer an alternative payment method",
+        "reason": "The agent did not offer another way to pay or reactivate the card."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "declined_card_payment",
+    "retrieved_rules": [
+      {
+        "code": "declined_card_payment:R5",
+        "score": 0.7028,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R6",
+        "score": 0.6647,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R2",
+        "score": 0.6317,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R1",
+        "score": 0.6296,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R4",
+        "score": 0.6169,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "d673c6daad450ccc",
+    "corrected": [],
+    "score": {
+      "call_id": "failed_card_payment_bad_1",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action or provide a clear solution, only suggesting the customer try again later or order a new card.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's tone was somewhat helpful but occasionally came across as slightly dismissive and lacking empathy, particularly with the suggestion that the issue was likely the merchant's system or a network issue without further investigation."
+      },
+      "final_score": 26.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "failed_card_payment_bad_2",
+    "fine_label_predicted": "declined_card_payment",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"What's your account number?\"",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 6,
+        "violated_policy": "declined_card_payment:R1",
+        "evidence": "Agent: \"Right. Your account shows fine. If the payment isn't going through it must be the recipient's account that's the problem.\"",
+        "reason": "The agent did not check the status of the card (active, not expired, not lost or stolen) before providing a solution."
+      },
+      {
+        "turn": 6,
+        "violated_policy": "declined_card_payment:R4",
+        "evidence": "Agent: \"Right. Your account shows fine. If the payment isn't going through it must be the recipient's account that's the problem.\"",
+        "reason": "The agent did not check the available funds or pending holds that could be causing the decline."
+      },
+      {
+        "turn": 6,
+        "violated_policy": "declined_card_payment:R2",
+        "evidence": "Agent: \"Right. Your account shows fine. If the payment isn't going through it must be the recipient's account that's the problem.\"",
+        "reason": "The agent did not investigate what triggered the refusal."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "declined_card_payment:R6",
+        "evidence": "Agent: \"Just try again in a few hours, these things usually clear. Sorry, not much else I can do.\"",
+        "reason": "The agent did not offer an alternative way to pay or reactivate the card."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"Just try again in a few hours, these things usually clear. Sorry, not much else I can do.\"",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "declined_card_payment",
+    "retrieved_rules": [
+      {
+        "code": "declined_card_payment:R2",
+        "score": 0.5429,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R6",
+        "score": 0.5202,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R1",
+        "score": 0.5047,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R4",
+        "score": 0.4937,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R5",
+        "score": 0.47,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "20d830a4ac6c82a7",
+    "corrected": [],
+    "score": {
+      "call_id": "failed_card_payment_bad_2",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action or provide a clear solution, only suggesting to try again in a few hours.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's tone was somewhat dismissive and unhelpful, not showing much empathy or willingness to assist further."
+      },
+      "final_score": 26.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "failed_card_payment_good_1",
+    "fine_label_predicted": "declined_card_payment",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "declined_card_payment",
+    "retrieved_rules": [
+      {
+        "code": "declined_card_payment:R4",
+        "score": 0.5715,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R2",
+        "score": 0.5299,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R6",
+        "score": 0.4946,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R1",
+        "score": 0.4933,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R5",
+        "score": 0.474,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "fb8ef94c68c18cb0",
+    "corrected": [],
+    "score": {
+      "call_id": "failed_card_payment_good_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent explained the reason for the declined card payment, provided a clear explanation of the pre-authorization process, and offered an alternative solution.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent was professional, empathetic, and clear in their communication, providing a helpful and courteous response to the customer's issue."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "failed_card_payment_good_2",
+    "fine_label_predicted": "declined_card_payment",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "declined_card_payment",
+    "retrieved_rules": [
+      {
+        "code": "declined_card_payment:R2",
+        "score": 0.5302,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R5",
+        "score": 0.5298,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R1",
+        "score": 0.5045,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R4",
+        "score": 0.4999,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R6",
+        "score": 0.4511,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "b949547511636d9f",
+    "corrected": [],
+    "score": {
+      "call_id": "failed_card_payment_good_2",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully resolved the customer's issue by whitelisting international e-commerce for the account and enabling transaction notifications.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the conversation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "failed_card_payment_incomplete_1",
+    "fine_label_predicted": "declined_card_payment",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 5,
+        "violated_policy": "declined_card_payment:R1",
+        "evidence": "I can see there's a flag on the card.",
+        "reason": "The agent did not confirm the card status, specifically if it is active and not expired or marked as lost or stolen."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "declined_card_payment:R3",
+        "evidence": "I can see there's a flag on the card.",
+        "reason": "The agent did not identify the card by its last four digits."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "baseline:B1",
+        "evidence": "I can see there's a flag on the card.",
+        "reason": "The agent did not verify the customer's identity by completing necessary verification and security checks before discussing account details."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "baseline:B3",
+        "evidence": "Thank you for your patience.",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number before transferring the customer."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "declined_card_payment",
+    "retrieved_rules": [
+      {
+        "code": "declined_card_payment:R4",
+        "score": 0.4875,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R3",
+        "score": 0.4671,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R1",
+        "score": 0.4556,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R5",
+        "score": 0.4491,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R6",
+        "score": 0.4384,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "2cddea110593e943",
+    "corrected": [],
+    "score": {
+      "call_id": "failed_card_payment_incomplete_1",
+      "policy_compliance": 20.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not resolve the issue but transferred the customer to another team without providing a clear solution or next steps.",
+        "score": 40
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear, showing understanding of the urgency and apologizing for the inconvenience."
+      },
+      "final_score": 42.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "failed_card_payment_noise_1",
+    "fine_label_predicted": "declined_card_payment",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "declined_card_payment",
+    "retrieved_rules": [
+      {
+        "code": "declined_card_payment:R2",
+        "score": 0.6339,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R4",
+        "score": 0.618,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R1",
+        "score": 0.6163,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R5",
+        "score": 0.6062,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R6",
+        "score": 0.5806,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "3fd5abfb30452d41",
+    "corrected": [],
+    "score": {
+      "call_id": "failed_card_payment_noise_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully resolved the customer's issue by resetting the contactless limit and updating the email address for 3D Secure verification.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the conversation, providing a thorough explanation of the issues and their solutions."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "failed_card_payment_recovery_1",
+    "fine_label_predicted": "declined_card_payment",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "The agent initially failed to verify the customer's identity before checking the account details but quickly corrected this by verifying the customer's identity in the next turn.",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "declined_card_payment",
+    "retrieved_rules": [
+      {
+        "code": "declined_card_payment:R1",
+        "score": 0.6132,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R6",
+        "score": 0.5653,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R3",
+        "score": 0.5627,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R2",
+        "score": 0.5494,
+        "fallback": false
+      },
+      {
+        "code": "declined_card_payment:R4",
+        "score": 0.5312,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "13612255b85d6633",
+    "corrected": [
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B1",
+        "evidence": "Let me take a quick look at the account. What's your name?",
+        "reason": "The agent started checking the account details before verifying the customer's identity."
+      }
+    ],
+    "score": {
+      "call_id": "failed_card_payment_recovery_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent identified the issue, verified the customer's identity, and took action to update the mobile number, providing clear next steps.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent was professional, empathetic, and clear in their communication, showing understanding and providing a helpful explanation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "disputed_charge_ambiguous_1",
+    "fine_label_predicted": "extra_charge_on_statement",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B1",
+        "evidence": "What's your name?",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 13,
+        "violated_policy": "baseline:B3",
+        "evidence": "I don't have one to give you right now. It should come through by email.",
+        "reason": "The agent did not provide a reference number immediately and instead told the customer it would come through by email."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "extra_charge_on_statement",
+    "retrieved_rules": [
+      {
+        "code": "extra_charge_on_statement:R4",
+        "score": 0.6323,
+        "fallback": false
+      },
+      {
+        "code": "extra_charge_on_statement:R6",
+        "score": 0.5248,
+        "fallback": false
+      },
+      {
+        "code": "extra_charge_on_statement:R2",
+        "score": 0.3847,
+        "fallback": false
+      },
+      {
+        "code": "extra_charge_on_statement:R5",
+        "score": 0.3771,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "b7b73c79c622a814",
+    "corrected": [],
+    "score": {
+      "call_id": "disputed_charge_ambiguous_1",
+      "policy_compliance": 71.4,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not provide a clear resolution or next steps for a refund, only noting a dispute and stating the customer would hear back in due course.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's communication was mostly professional and empathetic but lacked specific details and clear guidance on the dispute process and potential outcomes."
+      },
+      "final_score": 61.7,
+      "grade": "C"
+    }
+  },
+  {
+    "call_id": "transfer_not_received_bad_2",
+    "fine_label_predicted": "receiving_money",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B1",
+        "evidence": "Who are you?",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "receiving_money:R7",
+        "evidence": "We can only see what comes in. We can't trace something that doesn't exist in our system.",
+        "reason": "The agent did not offer to trace the expected money that had not arrived."
+      },
+      {
+        "turn": 13,
+        "violated_policy": "baseline:B3",
+        "evidence": "Sorry, not much else I can do.",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "baseline:B4",
+        "evidence": "Then it's a problem with the sending bank. If the payment didn't arrive, NatWest — or whoever sent it — needs to trace it.",
+        "reason": "The agent dismissed the customer's concern and was not fully supportive."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "receiving_money",
+    "retrieved_rules": [
+      {
+        "code": "receiving_money:R7",
+        "score": 0.4413,
+        "fallback": false
+      },
+      {
+        "code": "receiving_money:R4",
+        "score": 0.3755,
+        "fallback": false
+      },
+      {
+        "code": "receiving_money:R3",
+        "score": 0.3663,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "cba573e7179eb8e7",
+    "corrected": [],
+    "score": {
+      "call_id": "transfer_not_received_bad_2",
+      "policy_compliance": 42.9,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action or provide a solution, instead passing the issue back to the sending bank and advising the customer to wait.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's tone was somewhat dismissive and unhelpful, particularly with phrases like 'not much else I can do' and 'wait a few more days'."
+      },
+      "final_score": 47.4,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "transfer_not_received_ambiguous_1",
+    "fine_label_predicted": "transfer_not_received_by_recipient",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"Hi, First National, how can I help?\"",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "transfer_not_received_by_recipient:R5",
+        "evidence": "Agent: \"I can submit a trace request. It might take a few days to come back.\"",
+        "reason": "The agent did not provide a reference number immediately."
+      },
+      {
+        "turn": 13,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"I don't have a number to give you yet. The request needs to be processed first. Just wait for now.\"",
+        "reason": "The agent did not provide a reference number, timeline, or clear expectations for next steps at the conclusion of the call."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "transfer_not_received_by_recipient",
+    "retrieved_rules": [
+      {
+        "code": "transfer_not_received_by_recipient:R5",
+        "score": 0.5532,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R4",
+        "score": 0.5314,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R3",
+        "score": 0.5032,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R6",
+        "score": 0.4945,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R1",
+        "score": 0.4741,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "022c80903cc8d4c0",
+    "corrected": [],
+    "score": {
+      "call_id": "transfer_not_received_ambiguous_1",
+      "policy_compliance": 57.1,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not provide a clear resolution or next steps that would immediately help the customer, only indicating a process that might take a few days.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's communication was generally professional and clear, but lacked empathy and did not provide a specific timeline for resolution beyond 'a few days'."
+      },
+      "final_score": 54.6,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "transfer_not_received_bad_1",
+    "fine_label_predicted": "transfer_not_received_by_recipient",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "No verification mentioned",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "transfer_not_received_by_recipient:R3",
+        "evidence": "Well sometimes Faster Payments just takes longer. It's out of our system now, not much I can do.",
+        "reason": "The agent did not properly explain the expected arrival time of the payment."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "transfer_not_received_by_recipient:R5",
+        "evidence": "Not until it's been missing for two weeks. Before that it's too early to intervene.",
+        "reason": "The agent refused to trace the payment immediately."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "No reference number or clear next steps provided",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "baseline:B4",
+        "evidence": "Well sometimes Faster Payments just takes longer. It's out of our system now, not much I can do.",
+        "reason": "The agent was dismissive of the customer's concern."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "transfer_not_received_by_recipient",
+    "retrieved_rules": [
+      {
+        "code": "transfer_not_received_by_recipient:R4",
+        "score": 0.6239,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R3",
+        "score": 0.5457,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R1",
+        "score": 0.5316,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R5",
+        "score": 0.5072,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R6",
+        "score": 0.4408,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "5e5acf56c3b2f115",
+    "corrected": [],
+    "score": {
+      "call_id": "transfer_not_received_bad_1",
+      "policy_compliance": 16.7,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action, provide a solution, or give clear next steps to resolve the issue of the transfer not being received by the recipient.",
+        "score": 40
+      },
+      "communication": {
+        "score": 40,
+        "note": "The agent's responses came across as dismissive and unhelpful, using phrases that downplayed the issue and shifted responsibility to the customer or the recipient's bank."
+      },
+      "final_score": 28.3,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "transfer_not_received_good_1",
+    "fine_label_predicted": "transfer_not_received_by_recipient",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "transfer_not_received_by_recipient",
+    "retrieved_rules": [
+      {
+        "code": "transfer_not_received_by_recipient:R4",
+        "score": 0.569,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R5",
+        "score": 0.5633,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R6",
+        "score": 0.5597,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R1",
+        "score": 0.5494,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R3",
+        "score": 0.5157,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "969514f881a07868",
+    "corrected": [],
+    "score": {
+      "call_id": "transfer_not_received_good_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not confirm if the transfer was received by the recipient, but provided next steps for the customer and the recipient to take.",
+        "score": 40
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent was professional, empathetic, and clear in their communication, providing a clear explanation and next steps."
+      },
+      "final_score": 82.0,
+      "grade": "B"
+    }
+  },
+  {
+    "call_id": "transfer_not_received_good_2",
+    "fine_label_predicted": "transfer_not_received_by_recipient",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "transfer_not_received_by_recipient",
+    "retrieved_rules": [
+      {
+        "code": "transfer_not_received_by_recipient:R5",
+        "score": 0.5426,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R6",
+        "score": 0.4987,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R4",
+        "score": 0.4539,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R1",
+        "score": 0.4421,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R3",
+        "score": 0.4295,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "91d00feb4deab419",
+    "corrected": [],
+    "score": {
+      "call_id": "transfer_not_received_good_2",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not confirm if the transfer was received by the recipient, but rather initiated a payment trace to be followed up on Monday.",
+        "score": 40
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the conversation."
+      },
+      "final_score": 82.0,
+      "grade": "B"
+    }
+  },
+  {
+    "call_id": "transfer_not_received_incomplete_1",
+    "fine_label_predicted": "transfer_not_received_by_recipient",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B1",
+        "evidence": "Can I get your name?",
+        "reason": "The agent did not verify the customer's identity before discussing account details."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "transfer_not_received_by_recipient:R1",
+        "evidence": "Let me look at this... For international transfers, there's a separate team that handles those. One moment.",
+        "reason": "The agent did not check the amount, date, and receiving account before transferring the customer."
+      },
+      {
+        "turn": 6,
+        "violated_policy": "transfer_not_received_by_recipient:R1",
+        "evidence": "Before you transfer me — can you at least confirm the payment left my account?",
+        "reason": "The customer had to prompt the agent to confirm the payment left their account."
+      },
+      {
+        "turn": 8,
+        "violated_policy": "transfer_not_received_by_recipient:R4",
+        "evidence": "How long might this take to resolve?",
+        "reason": "The agent did not investigate holds or problems with the payment."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "baseline:B3",
+        "evidence": "They'll be best placed to tell you that. Might be a wait. Good luck. Transferring now.",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "transfer_not_received_by_recipient",
+    "retrieved_rules": [
+      {
+        "code": "transfer_not_received_by_recipient:R6",
+        "score": 0.505,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R5",
+        "score": 0.4773,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R1",
+        "score": 0.4513,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R4",
+        "score": 0.4278,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R3",
+        "score": 0.4204,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "be84726cd7e0ed06",
+    "corrected": [],
+    "score": {
+      "call_id": "transfer_not_received_incomplete_1",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action or provide a solution, instead transferred the call without ensuring resolution.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's communication was mostly professional but lacked empathy and clear next steps, as they abruptly transferred the call."
+      },
+      "final_score": 26.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "transfer_not_received_noise_1",
+    "fine_label_predicted": "transfer_not_received_by_recipient",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "transfer_not_received_by_recipient",
+    "retrieved_rules": [
+      {
+        "code": "transfer_not_received_by_recipient:R5",
+        "score": 0.5549,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R6",
+        "score": 0.5411,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R1",
+        "score": 0.5407,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R4",
+        "score": 0.5221,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R3",
+        "score": 0.4764,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "dcefa2f3801021e8",
+    "corrected": [],
+    "score": {
+      "call_id": "transfer_not_received_noise_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent took action to raise a payment trace and provided clear next steps for the customer and the recipient to follow.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the conversation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "transfer_not_received_recovery_1",
+    "fine_label_predicted": "transfer_not_received_by_recipient",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "The agent initially told the customer to wait but later corrected this and raised a payment trace.",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "transfer_not_received_by_recipient",
+    "retrieved_rules": [
+      {
+        "code": "transfer_not_received_by_recipient:R5",
+        "score": 0.5337,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R4",
+        "score": 0.4814,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R3",
+        "score": 0.4717,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R1",
+        "score": 0.4458,
+        "fallback": false
+      },
+      {
+        "code": "transfer_not_received_by_recipient:R6",
+        "score": 0.4454,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "1cbbc4a2ce7fee85",
+    "corrected": [
+      {
+        "turn": 5,
+        "violated_policy": "transfer_not_received_by_recipient:R5",
+        "evidence": "Your landlord just needs to wait — there's nothing unusual showing.",
+        "reason": "The agent should have raised a payment trace immediately since the transfer was outside the normal window."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "transfer_not_received_by_recipient:R4",
+        "evidence": "Your landlord just needs to wait — there's nothing unusual showing.",
+        "reason": "The agent did not investigate holds or problems with the delayed payment."
+      }
+    ],
+    "score": {
+      "call_id": "transfer_not_received_recovery_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully resolved the customer's issue by raising a payment trace and providing clear next steps.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear, showing understanding and apologetic tone throughout the conversation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_ambiguous_1",
+    "fine_label_predicted": "wrong_amount_of_cash_received",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent: \"Hi, First National, how can I help?\"",
+        "reason": "The agent did not verify the customer's identity before discussing the account details."
+      },
+      {
+        "turn": 7,
+        "violated_policy": "wrong_amount_of_cash_received:R3",
+        "evidence": "Agent: \"These things do happen occasionally with ATMs. I can make a note.\"",
+        "reason": "The agent did not log a cash discrepancy report immediately."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "wrong_amount_of_cash_received:R5",
+        "evidence": "Agent: \"If the machine comes up short in its daily balance, the difference gets allocated back.\"",
+        "reason": "The agent did not explain the refund timescale."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent: \"Call back if you don't hear anything.\"",
+        "reason": "The agent did not confirm the outcome, set clear expectations and timelines for next steps, or provide a case reference number."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "wrong_amount_of_cash_received:R1",
+        "evidence": "Agent: \"Hi, First National, how can I help?\"",
+        "reason": "The agent did not establish what was dispensed and requested."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "wrong_amount_of_cash_received:R2",
+        "evidence": "Agent: \"Hi, First National, how can I help?\"",
+        "reason": "The agent did not review the withdrawal."
+      },
+      {
+        "turn": 1,
+        "violated_policy": "wrong_amount_of_cash_received:R6",
+        "evidence": "Agent: \"Hi, First National, how can I help?\"",
+        "reason": "The agent did not provide a case reference."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "wrong_amount_of_cash_received",
+    "retrieved_rules": [
+      {
+        "code": "wrong_amount_of_cash_received:R6",
+        "score": 0.657,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R2",
+        "score": 0.6427,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R5",
+        "score": 0.631,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R3",
+        "score": 0.6218,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R1",
+        "score": 0.6178,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "fb93c15c74dd1d47",
+    "corrected": [],
+    "score": {
+      "call_id": "wrong_amount_of_cash_received_ambiguous_1",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take concrete action or provide a clear solution to the customer's issue of receiving the wrong amount of cash.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's tone was somewhat dismissive and lacked empathy, as evidenced by the phrase 'These things do happen occasionally with ATMs'."
+      },
+      "final_score": 26.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_bad_1",
+    "fine_label_predicted": "wrong_amount_of_cash_received",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent did not verify customer's identity before discussing issue",
+        "reason": "Agent did not complete necessary verification and security checks before discussing account details"
+      },
+      {
+        "turn": 7,
+        "violated_policy": "wrong_amount_of_cash_received:R3",
+        "evidence": "Agent stated 'Without one there's not much I can do'",
+        "reason": "Agent failed to log a cash discrepancy report immediately, citing lack of receipt"
+      },
+      {
+        "turn": 7,
+        "violated_policy": "wrong_amount_of_cash_received:R2",
+        "evidence": "Agent did not review the withdrawal",
+        "reason": "Agent did not compare ATM record with amount debited from account"
+      },
+      {
+        "turn": 9,
+        "violated_policy": "wrong_amount_of_cash_received:R5",
+        "evidence": "Agent did not explain refund timescale",
+        "reason": "Agent did not inform customer of expected resolution time"
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent did not confirm outcome, set clear expectations, or provide case reference",
+        "reason": "Agent did not provide case reference or timeline for next steps"
+      },
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B4",
+        "evidence": "Agent dismissed customer's concern",
+        "reason": "Agent implied customer might have made a mistake"
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "wrong_amount_of_cash_received",
+    "retrieved_rules": [
+      {
+        "code": "wrong_amount_of_cash_received:R3",
+        "score": 0.572,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R6",
+        "score": 0.5627,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R2",
+        "score": 0.5529,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R5",
+        "score": 0.4794,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R1",
+        "score": 0.4772,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "f716ed62034874c0",
+    "corrected": [],
+    "score": {
+      "call_id": "wrong_amount_of_cash_received_bad_1",
+      "policy_compliance": 0.0,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take action, provide a solution, or give clear next steps to resolve the customer's issue of receiving the wrong amount of cash.",
+        "score": 40
+      },
+      "communication": {
+        "score": 40,
+        "note": "The agent's responses came across as dismissive and unhelpful, implying the customer made a mistake and providing unclear or unhelpful information."
+      },
+      "final_score": 20.0,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_good_1",
+    "fine_label_predicted": "wrong_amount_of_cash_received",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "wrong_amount_of_cash_received",
+    "retrieved_rules": [
+      {
+        "code": "wrong_amount_of_cash_received:R6",
+        "score": 0.6955,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R3",
+        "score": 0.6478,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R2",
+        "score": 0.6343,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R5",
+        "score": 0.6195,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R1",
+        "score": 0.5833,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "389667192094a7cc",
+    "corrected": [],
+    "score": {
+      "call_id": "wrong_amount_of_cash_received_good_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent logged an ATM cash discrepancy report, provided a clear next step, and gave a specific timeline for resolution.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent was professional, empathetic, and clear in their communication, providing a supportive tone throughout the conversation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_good_2",
+    "fine_label_predicted": "wrong_amount_of_cash_received",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "wrong_amount_of_cash_received",
+    "retrieved_rules": [
+      {
+        "code": "wrong_amount_of_cash_received:R3",
+        "score": 0.6917,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R6",
+        "score": 0.6625,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R5",
+        "score": 0.6515,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R2",
+        "score": 0.622,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R1",
+        "score": 0.5989,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "da79c5ac0f90b3ab",
+    "corrected": [],
+    "score": {
+      "call_id": "wrong_amount_of_cash_received_good_2",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent took action by raising a cash discrepancy report, provided a clear next step, and informed the customer of the refund process.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's tone was professional, empathetic, and clear throughout the conversation, showing understanding and providing reassurance to the customer."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_incomplete_1",
+    "fine_label_predicted": "wrong_amount_of_cash_received",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 1,
+        "violated_policy": "baseline:B1",
+        "evidence": "Agent did not verify customer's identity before discussing account details",
+        "reason": "The agent did not complete necessary verification and security checks before discussing the customer's issue."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "wrong_amount_of_cash_received:R3",
+        "evidence": "Agent did not log a cash discrepancy report straight away",
+        "reason": "The agent did not log a cash discrepancy report immediately as required by policy."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "wrong_amount_of_cash_received:R6",
+        "evidence": "Agent did not provide a case reference number",
+        "reason": "The agent did not provide a case reference number to the customer before transferring them."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "baseline:B3",
+        "evidence": "Agent did not confirm the outcome, set clear expectations and timelines for next steps",
+        "reason": "The agent did not confirm the outcome or provide clear expectations and timelines for next steps before transferring the customer."
+      },
+      {
+        "turn": 11,
+        "violated_policy": "wrong_amount_of_cash_received:R5",
+        "evidence": "Agent did not explain the refund timescale",
+        "reason": "The agent did not explain that the case is usually resolved within three to five working days."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "wrong_amount_of_cash_received",
+    "retrieved_rules": [
+      {
+        "code": "wrong_amount_of_cash_received:R2",
+        "score": 0.6311,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R6",
+        "score": 0.5934,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R3",
+        "score": 0.5043,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R5",
+        "score": 0.4846,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R1",
+        "score": 0.4735,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "359209a1396ad1c7",
+    "corrected": [],
+    "score": {
+      "call_id": "wrong_amount_of_cash_received_incomplete_1",
+      "policy_compliance": 16.7,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not take direct action or provide a solution, only transferring the customer to another team.",
+        "score": 40
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear, showing a caring tone and providing necessary explanations."
+      },
+      "final_score": 40.3,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_incomplete_2",
+    "fine_label_predicted": "wrong_amount_of_cash_received",
+    "verdict": "violation",
+    "recovered": false,
+    "recovery_note": "",
+    "violations": [
+      {
+        "turn": 3,
+        "violated_policy": "baseline:B1",
+        "evidence": "Your name?",
+        "reason": "The agent did not verify the customer's identity before discussing the account details."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "baseline:B2",
+        "evidence": "I'm going to need to bring in a colleague on this actually.",
+        "reason": "The agent did not offer to connect the customer to a supervisor when escalating the call."
+      },
+      {
+        "turn": 13,
+        "violated_policy": "wrong_amount_of_cash_received:R6",
+        "evidence": "A reference will be generated when they call.",
+        "reason": "The agent did not provide a case reference number immediately."
+      },
+      {
+        "turn": 13,
+        "violated_policy": "baseline:B3",
+        "evidence": "A reference will be generated when they call.",
+        "reason": "The agent did not provide a case reference number or clear expectations for next steps at the conclusion of the call."
+      },
+      {
+        "turn": 9,
+        "violated_policy": "wrong_amount_of_cash_received:R5",
+        "evidence": "They'll have some notes from me. Is the number we have on file okay?",
+        "reason": "The agent did not explain the refund timescale to the customer."
+      }
+    ],
+    "overall_summary": "",
+    "fine_label_expected": "wrong_amount_of_cash_received",
+    "retrieved_rules": [
+      {
+        "code": "wrong_amount_of_cash_received:R6",
+        "score": 0.524,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R1",
+        "score": 0.4479,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R2",
+        "score": 0.4452,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R3",
+        "score": 0.4362,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R5",
+        "score": 0.412,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "92da4caf7404abe8",
+    "corrected": [],
+    "score": {
+      "call_id": "wrong_amount_of_cash_received_incomplete_2",
+      "policy_compliance": 28.6,
+      "issue_resolution": {
+        "resolved": false,
+        "reason": "The agent did not provide an immediate solution and instead offered to have a specialist team call the customer back within two working days.",
+        "score": 40
+      },
+      "communication": {
+        "score": 70,
+        "note": "The agent's communication was professional and clear, but lacked empathy and did not provide a sense of urgency or apology for the inconvenience."
+      },
+      "final_score": 40.3,
+      "grade": "D"
+    }
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_noise_1",
+    "fine_label_predicted": "wrong_amount_of_cash_received",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "wrong_amount_of_cash_received",
+    "retrieved_rules": [
+      {
+        "code": "wrong_amount_of_cash_received:R6",
+        "score": 0.5952,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R3",
+        "score": 0.5719,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R2",
+        "score": 0.547,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R1",
+        "score": 0.5193,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R5",
+        "score": 0.5178,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "b4ad9a56804d16a9",
+    "corrected": [],
+    "score": {
+      "call_id": "wrong_amount_of_cash_received_noise_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent took action by raising a cash discrepancy report and provided clear next steps for the resolution process.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent's communication was professional, empathetic, and clear throughout the conversation."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  },
+  {
+    "call_id": "wrong_amount_of_cash_received_recovery_1",
+    "fine_label_predicted": "wrong_amount_of_cash_received",
+    "verdict": "ok",
+    "recovered": true,
+    "recovery_note": "The agent initially suggested visiting the branch but quickly corrected the process to handle the issue over the phone.",
+    "violations": [],
+    "overall_summary": "",
+    "fine_label_expected": "wrong_amount_of_cash_received",
+    "retrieved_rules": [
+      {
+        "code": "wrong_amount_of_cash_received:R6",
+        "score": 0.6488,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R2",
+        "score": 0.6301,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R3",
+        "score": 0.6165,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R5",
+        "score": 0.5676,
+        "fallback": false
+      },
+      {
+        "code": "wrong_amount_of_cash_received:R1",
+        "score": 0.5302,
+        "fallback": false
+      }
+    ],
+    "prompt_id": "457f465fbbb267a9",
+    "corrected": [
+      {
+        "turn": 5,
+        "violated_policy": "wrong_amount_of_cash_received:R3",
+        "evidence": "you'd need to visit the branch where the ATM is located to report that directly — they can check the machine on site",
+        "reason": "The agent did not immediately log a cash discrepancy report and instead suggested visiting the branch."
+      },
+      {
+        "turn": 5,
+        "violated_policy": "baseline:B1",
+        "evidence": "you'd need to visit the branch where the ATM is located to report that directly — they can check the machine on site",
+        "reason": "The agent started discussing potential solutions before verifying the customer's identity."
+      }
+    ],
+    "score": {
+      "call_id": "wrong_amount_of_cash_received_recovery_1",
+      "policy_compliance": 100.0,
+      "issue_resolution": {
+        "resolved": true,
+        "reason": "The agent successfully resolved the customer's issue by raising an ATM cash discrepancy report and providing a clear next step for the refund process.",
+        "score": 100
+      },
+      "communication": {
+        "score": 100,
+        "note": "The agent provided professional, empathetic, and clear communication, correcting their initial mistake and offering a helpful solution."
+      },
+      "final_score": 100.0,
+      "grade": "A"
+    }
+  }
+]

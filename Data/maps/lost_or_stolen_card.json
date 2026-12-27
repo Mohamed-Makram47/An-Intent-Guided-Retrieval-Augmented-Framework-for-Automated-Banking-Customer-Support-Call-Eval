@@ -1,0 +1,32 @@
+[
+  {
+    "code": "lost_or_stolen_card:R1",
+    "rule": "Immediate Card Block: Upon customer reporting their card as lost or stolen, immediately block the card to prevent unauthorized transactions.",
+    "source": "lost_or_stolen_card"
+  },
+  {
+    "code": "lost_or_stolen_card:R2",
+    "rule": "Provide Replacement Card Information: Inform the customer that a replacement card will be issued and provide an estimated timeframe for delivery.",
+    "source": "lost_or_stolen_card"
+  },
+  {
+    "code": "lost_or_stolen_card:R3",
+    "rule": "Verify Customer Identity: Verify the customer's identity through security questions or other authentication methods before proceeding with card replacement.",
+    "source": "lost_or_stolen_card"
+  },
+  {
+    "code": "lost_or_stolen_card:R4",
+    "rule": "Offer Temporary Card or Alternative Payment Methods: Offer the customer a temporary card, if available, or alternative payment methods, such as a digital wallet or expedited card delivery.",
+    "source": "lost_or_stolen_card"
+  },
+  {
+    "code": "lost_or_stolen_card:R5",
+    "rule": "Provide Fraud Protection Information: Inform the customer about the bank's fraud protection policies and procedures, including any potential liability for unauthorized transactions.",
+    "source": "lost_or_stolen_card"
+  },
+  {
+    "code": "lost_or_stolen_card:R6",
+    "rule": "Generate Incident Report: Generate an incident report or log the lost/stolen card incident in the customer's account notes, including the date and time of the report.",
+    "source": "lost_or_stolen_card"
+  }
+]
