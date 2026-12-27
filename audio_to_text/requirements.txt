@@ -1,0 +1,15 @@
+# Core Audio-to-Text, Speaker Diarization, and Evaluation Dependencies
+# Tested on Kaggle / Google Colab T4 GPU (Python 3.12 / PyTorch CUDA)
+numpy<2.0.0
+scipy<1.13.0
+pyannote.audio==3.1.1
+pyannote.metrics>=3.2.1
+speechbrain==0.5.16
+huggingface_hub==0.23.0
+openai-whisper
+pydub
+noisereduce
+soundfile
+librosa
+jiwer
+datasets

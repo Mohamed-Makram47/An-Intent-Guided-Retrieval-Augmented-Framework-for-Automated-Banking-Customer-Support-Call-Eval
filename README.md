@@ -41,9 +41,30 @@ For instructions on using the dataset, refer to the corresponding component sect
 
 ## 2. Audio-to-Text
 
-The `audio_to_text/` directory contains the audio-processing component, which produces speaker-attributed transcripts and extracts conversational timing metrics. The generated transcripts serve as inputs to the intent-classification stage of the full pipeline.
+The `audio_to_text/` directory contains the audio-processing, speaker-diarization, and deterministic behavioral-metrics component (`Whisper small` + `pyannote/speaker-diarization-3.1`). It converts raw call recordings into speaker-attributed transcripts, evaluates ASR and diarization accuracy, and extracts conversational timing metrics. The generated transcripts serve as inputs to the intent-classification stage of the full pipeline.
 
-<!-- Audio-to-text setup and execution instructions: to be supplied by the component maintainer. -->
+### Files
+
+| File / Directory | Description |
+| --- | --- |
+| `Phase1pipeline.py` | Reusable Python module (`run_phase1`) for single-call preprocessing, transcription, diarization, and silence detection |
+| `01_callhome_diarization_eval.ipynb` | Staged-call demonstration (`real_call.wav`) and dual-setting CALLHOME diarization evaluation (Setting A: 0.25 s collar, overlap scored; Setting B: 0.50 s collar, overlap excluded) with 95% confidence intervals |
+| `02_banking_wer_eval.ipynb` | 128-recording ASR evaluation (WER, CER, clean vs. noisy, agent vs. customer, intent and handling tiers, and 10,000-resample cluster-bootstrap 95% CIs) |
+| `03_behavioral_metrics_eval.ipynb` | Batch speaker-attributed transcription and deterministic behavioral floor metrics (talking ratios, interruptions, silences, turn counts) across all 128 recordings |
+| `requirements.txt` | Python package dependencies for GPU execution |
+| `output/` | Saved ASR evaluation metrics (`evaluation_results.json`), timestamped transcripts with behavioral metrics (`system_transcripts_128.json`), and clean speaker-attributed transcripts (`transcripts_only_128.json`) |
+
+### Run on Kaggle or Google Colab
+
+1. Import the target notebook (`01_callhome_diarization_eval.ipynb`, `02_banking_wer_eval.ipynb`, or `03_behavioral_metrics_eval.ipynb`) into a GPU-enabled Kaggle or Google Colab runtime (T4 GPU) with Internet access enabled.
+
+2. Accept the model terms for `pyannote/speaker-diarization-3.1` and `pyannote/segmentation-3.0` on HuggingFace, and expose your access token via the `HF_TOKEN` environment variable (or platform Secrets manager).
+
+3. For `02_banking_wer_eval.ipynb` and `03_behavioral_metrics_eval.ipynb`, attach the banking dataset (`clean/`, `noisy/`, and `transcripts/` from `Data/README.md`) and update `DATASET_DIR` / `AUDIO_DIR` to the mounted path. (`01_callhome_diarization_eval.ipynb` streams the first five CALLHOME English recordings directly from HuggingFace.)
+
+4. Run the cells in order. To verify the Table 3 cluster-bootstrap CIs or Table 6 behavioral metric averages locally without a GPU, run the summary cells directly on `audio_to_text/output/evaluation_results.json` and `audio_to_text/output/system_transcripts_128.json`.
+
+For full component details and programmatic usage, see `audio_to_text/README.md`.
 
 ## 3. Intent Classification
 

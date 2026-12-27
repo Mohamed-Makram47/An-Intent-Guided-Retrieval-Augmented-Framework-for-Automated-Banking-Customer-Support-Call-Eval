@@ -1,0 +1,2052 @@
+{
+  "results": [
+    {
+      "call_id": "balance_not_updated_ambiguous_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 4.85,
+          "cer": 3.94
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 9.62
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_bad_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 1.45,
+          "cer": 1.8
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 3.39
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_good_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.22,
+          "cer": 2.25
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 7.55
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_good_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 5.21,
+          "cer": 5.16
+        },
+        "agent": {
+          "wer": 7.14
+        },
+        "customer": {
+          "wer": 6.06
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_incomplete_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.94,
+          "cer": 1.98
+        },
+        "agent": {
+          "wer": 1.19
+        },
+        "customer": {
+          "wer": 5.77
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_noise_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 3.33,
+          "cer": 3.66
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 6.15
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_recovery_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 3.45,
+          "cer": 2.21
+        },
+        "agent": {
+          "wer": 0.79
+        },
+        "customer": {
+          "wer": 10.64
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_recovery_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.55,
+          "cer": 1.14
+        },
+        "agent": {
+          "wer": 0.94
+        },
+        "customer": {
+          "wer": 5.88
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_ambiguous_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 10.24,
+          "cer": 7.03
+        },
+        "agent": {
+          "wer": 6.17
+        },
+        "customer": {
+          "wer": 17.39
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_bad_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 1.5,
+          "cer": 1.93
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 2.99
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_good_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 3.83,
+          "cer": 2.87
+        },
+        "agent": {
+          "wer": 2.38
+        },
+        "customer": {
+          "wer": 7.02
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_good_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 6.13,
+          "cer": 4.53
+        },
+        "agent": {
+          "wer": 3.0
+        },
+        "customer": {
+          "wer": 11.11
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_incomplete_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 4.08,
+          "cer": 4.24
+        },
+        "agent": {
+          "wer": 2.94
+        },
+        "customer": {
+          "wer": 6.67
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_noise_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 9.95,
+          "cer": 7.54
+        },
+        "agent": {
+          "wer": 5.98
+        },
+        "customer": {
+          "wer": 17.31
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_recovery_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 3.76,
+          "cer": 2.18
+        },
+        "agent": {
+          "wer": 3.15
+        },
+        "customer": {
+          "wer": 5.08
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_recovery_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 6.97,
+          "cer": 4.3
+        },
+        "agent": {
+          "wer": 4.0
+        },
+        "customer": {
+          "wer": 11.84
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_ambiguous_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 1.72,
+          "cer": 0.17
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 3.64
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_bad_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 0.74,
+          "cer": 0.15
+        },
+        "agent": {
+          "wer": 1.25
+        },
+        "customer": {
+          "wer": 0.0
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_bad_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 0.71,
+          "cer": 0.44
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 1.54
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_good_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 1.45,
+          "cer": 1.2
+        },
+        "agent": {
+          "wer": 0.67
+        },
+        "customer": {
+          "wer": 3.51
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_good_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 0.49,
+          "cer": 0.95
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 1.56
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_incomplete_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 0.0
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_noise_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 5.88,
+          "cer": 3.59
+        },
+        "agent": {
+          "wer": 2.86
+        },
+        "customer": {
+          "wer": 11.36
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_recovery_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 1.61,
+          "cer": 0.72
+        },
+        "agent": {
+          "wer": 1.48
+        },
+        "customer": {
+          "wer": 1.96
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_ambiguous_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.5,
+          "cer": 3.47
+        },
+        "agent": {
+          "wer": 2.63
+        },
+        "customer": {
+          "wer": 2.27
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_ambiguous_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.88,
+          "cer": 2.93
+        },
+        "agent": {
+          "wer": 1.08
+        },
+        "customer": {
+          "wer": 6.52
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_bad_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 1.57,
+          "cer": 1.09
+        },
+        "agent": {
+          "wer": 1.47
+        },
+        "customer": {
+          "wer": 1.69
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_good_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.25,
+          "cer": 0.84
+        },
+        "agent": {
+          "wer": 0.93
+        },
+        "customer": {
+          "wer": 4.23
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_good_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 1.88,
+          "cer": 0.77
+        },
+        "agent": {
+          "wer": 1.96
+        },
+        "customer": {
+          "wer": 1.67
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_incomplete_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 0.74,
+          "cer": 0.15
+        },
+        "agent": {
+          "wer": 1.1
+        },
+        "customer": {
+          "wer": 0.0
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_noise_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 4.82,
+          "cer": 4.07
+        },
+        "agent": {
+          "wer": 0.92
+        },
+        "customer": {
+          "wer": 8.4
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_recovery_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 1.05,
+          "cer": 1.62
+        },
+        "agent": {
+          "wer": 0.72
+        },
+        "customer": {
+          "wer": 1.96
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_ambiguous_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 1.97,
+          "cer": 1.49
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 5.26
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_bad_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 3.92,
+          "cer": 2.01
+        },
+        "agent": {
+          "wer": 1.14
+        },
+        "customer": {
+          "wer": 7.69
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_bad_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 4.27,
+          "cer": 3.72
+        },
+        "agent": {
+          "wer": 2.56
+        },
+        "customer": {
+          "wer": 5.81
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_good_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 3.59,
+          "cer": 1.81
+        },
+        "agent": {
+          "wer": 3.01
+        },
+        "customer": {
+          "wer": 4.84
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_good_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 7.11,
+          "cer": 3.1
+        },
+        "agent": {
+          "wer": 6.52
+        },
+        "customer": {
+          "wer": 8.22
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_incomplete_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 5.41,
+          "cer": 3.05
+        },
+        "agent": {
+          "wer": 2.74
+        },
+        "customer": {
+          "wer": 10.53
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_noise_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 6.37,
+          "cer": 5.55
+        },
+        "agent": {
+          "wer": 5.17
+        },
+        "customer": {
+          "wer": 7.41
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_recovery_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 4.48,
+          "cer": 2.86
+        },
+        "agent": {
+          "wer": 3.97
+        },
+        "customer": {
+          "wer": 6.0
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_ambiguous_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.96,
+          "cer": 3.39
+        },
+        "agent": {
+          "wer": 2.22
+        },
+        "customer": {
+          "wer": 4.44
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_bad_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 0.73,
+          "cer": 0.14
+        },
+        "agent": {
+          "wer": 1.25
+        },
+        "customer": {
+          "wer": 0.0
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_bad_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.17,
+          "cer": 2.41
+        },
+        "agent": {
+          "wer": 7.69
+        },
+        "customer": {
+          "wer": 10.96
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_good_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 3.48,
+          "cer": 3.38
+        },
+        "agent": {
+          "wer": 4.73
+        },
+        "customer": {
+          "wer": 1.22
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_good_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.84,
+          "cer": 3.01
+        },
+        "agent": {
+          "wer": 0.68
+        },
+        "customer": {
+          "wer": 7.81
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_incomplete_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 0.0
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_noise_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 7.12,
+          "cer": 4.46
+        },
+        "agent": {
+          "wer": 3.23
+        },
+        "customer": {
+          "wer": 14.29
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_recovery_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.43,
+          "cer": 1.06
+        },
+        "agent": {
+          "wer": 1.3
+        },
+        "customer": {
+          "wer": 5.77
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_ambiguous_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 5.52,
+          "cer": 6.91
+        },
+        "agent": {
+          "wer": 2.3
+        },
+        "customer": {
+          "wer": 10.34
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_bad_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 0.81,
+          "cer": 0.16
+        },
+        "agent": {
+          "wer": 1.41
+        },
+        "customer": {
+          "wer": 0.0
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_bad_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 3.76,
+          "cer": 0.45
+        },
+        "agent": {
+          "wer": 2.67
+        },
+        "customer": {
+          "wer": 5.17
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_good_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 6.81,
+          "cer": 4.4
+        },
+        "agent": {
+          "wer": 6.38
+        },
+        "customer": {
+          "wer": 8.0
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_good_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 6.45,
+          "cer": 3.68
+        },
+        "agent": {
+          "wer": 2.27
+        },
+        "customer": {
+          "wer": 16.67
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_incomplete_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.83,
+          "cer": 0.68
+        },
+        "agent": {
+          "wer": 3.33
+        },
+        "customer": {
+          "wer": 2.17
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_noise_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 7.29,
+          "cer": 5.18
+        },
+        "agent": {
+          "wer": 3.85
+        },
+        "customer": {
+          "wer": 11.11
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_recovery_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 7.47,
+          "cer": 5.55
+        },
+        "agent": {
+          "wer": 8.33
+        },
+        "customer": {
+          "wer": 5.56
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_ambiguous_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 5.88,
+          "cer": 4.95
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 13.21
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_bad_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 3.79,
+          "cer": 3.98
+        },
+        "agent": {
+          "wer": 1.72
+        },
+        "customer": {
+          "wer": 5.41
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_good_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 8.04,
+          "cer": 5.13
+        },
+        "agent": {
+          "wer": 6.02
+        },
+        "customer": {
+          "wer": 12.12
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_good_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 4.85,
+          "cer": 2.99
+        },
+        "agent": {
+          "wer": 3.08
+        },
+        "customer": {
+          "wer": 7.89
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_incomplete_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.52,
+          "cer": 1.79
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 6.12
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_incomplete_2",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 1.2,
+          "cer": 1.34
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 2.9
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_noise_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 8.44,
+          "cer": 6.73
+        },
+        "agent": {
+          "wer": 5.88
+        },
+        "customer": {
+          "wer": 10.57
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_recovery_1",
+      "condition": "CLEAN",
+      "metrics": {
+        "full": {
+          "wer": 2.73,
+          "cer": 1.51
+        },
+        "agent": {
+          "wer": 2.33
+        },
+        "customer": {
+          "wer": 3.7
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_ambiguous_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 4.85,
+          "cer": 3.94
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 9.62
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_bad_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 1.45,
+          "cer": 1.8
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 3.39
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_good_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 2.22,
+          "cer": 2.25
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 7.55
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_good_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 4.69,
+          "cer": 5.35
+        },
+        "agent": {
+          "wer": 5.56
+        },
+        "customer": {
+          "wer": 3.03
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_incomplete_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 2.94,
+          "cer": 1.98
+        },
+        "agent": {
+          "wer": 1.19
+        },
+        "customer": {
+          "wer": 5.77
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_noise_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.33,
+          "cer": 3.66
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 6.15
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_recovery_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 6.9,
+          "cer": 5.04
+        },
+        "agent": {
+          "wer": 0.79
+        },
+        "customer": {
+          "wer": 23.4
+        }
+      }
+    },
+    {
+      "call_id": "balance_not_updated_recovery_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 2.55,
+          "cer": 1.14
+        },
+        "agent": {
+          "wer": 0.94
+        },
+        "customer": {
+          "wer": 5.88
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_ambiguous_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 6.3,
+          "cer": 4.22
+        },
+        "agent": {
+          "wer": 2.47
+        },
+        "customer": {
+          "wer": 13.04
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_bad_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 1.5,
+          "cer": 1.93
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 2.99
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_good_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.83,
+          "cer": 2.87
+        },
+        "agent": {
+          "wer": 2.38
+        },
+        "customer": {
+          "wer": 7.02
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_good_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 6.13,
+          "cer": 4.53
+        },
+        "agent": {
+          "wer": 3.0
+        },
+        "customer": {
+          "wer": 11.11
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_incomplete_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 2.72,
+          "cer": 2.96
+        },
+        "agent": {
+          "wer": 0.98
+        },
+        "customer": {
+          "wer": 6.67
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_noise_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 10.86,
+          "cer": 8.2
+        },
+        "agent": {
+          "wer": 8.55
+        },
+        "customer": {
+          "wer": 16.35
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_recovery_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.76,
+          "cer": 2.18
+        },
+        "agent": {
+          "wer": 3.15
+        },
+        "customer": {
+          "wer": 5.08
+        }
+      }
+    },
+    {
+      "call_id": "cancel_transfer_recovery_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 19.4,
+          "cer": 17.31
+        },
+        "agent": {
+          "wer": 6.4
+        },
+        "customer": {
+          "wer": 42.11
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_ambiguous_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 7.76,
+          "cer": 5.8
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 16.36
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_bad_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.7,
+          "cer": 2.48
+        },
+        "agent": {
+          "wer": 7.5
+        },
+        "customer": {
+          "wer": 1.82
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_bad_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 4.26,
+          "cer": 3.78
+        },
+        "agent": {
+          "wer": 6.58
+        },
+        "customer": {
+          "wer": 1.54
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_good_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 2.9,
+          "cer": 3.05
+        },
+        "agent": {
+          "wer": 0.67
+        },
+        "customer": {
+          "wer": 8.77
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_good_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 0.49,
+          "cer": 0.95
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 1.56
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_incomplete_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 0.0
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_noise_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 2.94,
+          "cer": 2.49
+        },
+        "agent": {
+          "wer": 0.71
+        },
+        "customer": {
+          "wer": 5.3
+        }
+      }
+    },
+    {
+      "call_id": "card_arrival_recovery_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 1.61,
+          "cer": 0.72
+        },
+        "agent": {
+          "wer": 1.48
+        },
+        "customer": {
+          "wer": 1.96
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_ambiguous_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 2.5,
+          "cer": 3.47
+        },
+        "agent": {
+          "wer": 2.63
+        },
+        "customer": {
+          "wer": 2.27
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_ambiguous_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 1.44,
+          "cer": 1.61
+        },
+        "agent": {
+          "wer": 1.08
+        },
+        "customer": {
+          "wer": 2.17
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_bad_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 1.57,
+          "cer": 1.09
+        },
+        "agent": {
+          "wer": 1.47
+        },
+        "customer": {
+          "wer": 1.69
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_good_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.37,
+          "cer": 1.36
+        },
+        "agent": {
+          "wer": 1.87
+        },
+        "customer": {
+          "wer": 5.63
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_good_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 1.88,
+          "cer": 1.46
+        },
+        "agent": {
+          "wer": 1.96
+        },
+        "customer": {
+          "wer": 1.67
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_incomplete_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 0.74,
+          "cer": 0.15
+        },
+        "agent": {
+          "wer": 1.1
+        },
+        "customer": {
+          "wer": 0.0
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_noise_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 7.02,
+          "cer": 6.9
+        },
+        "agent": {
+          "wer": 0.92
+        },
+        "customer": {
+          "wer": 12.61
+        }
+      }
+    },
+    {
+      "call_id": "card_blocked_recovery_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 2.63,
+          "cer": 1.81
+        },
+        "agent": {
+          "wer": 2.88
+        },
+        "customer": {
+          "wer": 1.96
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_ambiguous_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.29,
+          "cer": 2.6
+        },
+        "agent": {
+          "wer": 2.11
+        },
+        "customer": {
+          "wer": 5.26
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_bad_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.92,
+          "cer": 2.01
+        },
+        "agent": {
+          "wer": 1.14
+        },
+        "customer": {
+          "wer": 7.69
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_bad_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 4.27,
+          "cer": 3.72
+        },
+        "agent": {
+          "wer": 2.56
+        },
+        "customer": {
+          "wer": 5.81
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_good_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.59,
+          "cer": 2.44
+        },
+        "agent": {
+          "wer": 2.26
+        },
+        "customer": {
+          "wer": 6.45
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_good_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 5.69,
+          "cer": 2.68
+        },
+        "agent": {
+          "wer": 4.35
+        },
+        "customer": {
+          "wer": 8.22
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_incomplete_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 5.41,
+          "cer": 3.05
+        },
+        "agent": {
+          "wer": 2.74
+        },
+        "customer": {
+          "wer": 10.53
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_noise_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 6.77,
+          "cer": 5.78
+        },
+        "agent": {
+          "wer": 5.17
+        },
+        "customer": {
+          "wer": 8.15
+        }
+      }
+    },
+    {
+      "call_id": "disputed_charge_recovery_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 5.47,
+          "cer": 3.91
+        },
+        "agent": {
+          "wer": 3.31
+        },
+        "customer": {
+          "wer": 12.0
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_ambiguous_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 2.96,
+          "cer": 3.39
+        },
+        "agent": {
+          "wer": 2.22
+        },
+        "customer": {
+          "wer": 4.44
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_bad_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 0.73,
+          "cer": 0.14
+        },
+        "agent": {
+          "wer": 1.25
+        },
+        "customer": {
+          "wer": 0.0
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_bad_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 2.9,
+          "cer": 2.98
+        },
+        "agent": {
+          "wer": 9.23
+        },
+        "customer": {
+          "wer": 10.96
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_good_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 4.35,
+          "cer": 4.03
+        },
+        "agent": {
+          "wer": 6.08
+        },
+        "customer": {
+          "wer": 1.22
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_good_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.79,
+          "cer": 3.18
+        },
+        "agent": {
+          "wer": 1.36
+        },
+        "customer": {
+          "wer": 9.38
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_incomplete_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 0.0
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_noise_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 8.24,
+          "cer": 4.8
+        },
+        "agent": {
+          "wer": 3.87
+        },
+        "customer": {
+          "wer": 16.96
+        }
+      }
+    },
+    {
+      "call_id": "failed_card_payment_recovery_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.88,
+          "cer": 2.56
+        },
+        "agent": {
+          "wer": 1.3
+        },
+        "customer": {
+          "wer": 11.54
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_ambiguous_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 8.28,
+          "cer": 9.91
+        },
+        "agent": {
+          "wer": 6.9
+        },
+        "customer": {
+          "wer": 10.34
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_bad_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 0.81,
+          "cer": 0.78
+        },
+        "agent": {
+          "wer": 1.41
+        },
+        "customer": {
+          "wer": 0.0
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_bad_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.76,
+          "cer": 0.45
+        },
+        "agent": {
+          "wer": 2.67
+        },
+        "customer": {
+          "wer": 5.17
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_good_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 5.76,
+          "cer": 4.22
+        },
+        "agent": {
+          "wer": 4.96
+        },
+        "customer": {
+          "wer": 8.0
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_good_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 9.68,
+          "cer": 7.26
+        },
+        "agent": {
+          "wer": 2.27
+        },
+        "customer": {
+          "wer": 25.93
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_incomplete_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 4.72,
+          "cer": 1.02
+        },
+        "agent": {
+          "wer": 6.67
+        },
+        "customer": {
+          "wer": 2.17
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_noise_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 6.07,
+          "cer": 5.02
+        },
+        "agent": {
+          "wer": 3.85
+        },
+        "customer": {
+          "wer": 8.55
+        }
+      }
+    },
+    {
+      "call_id": "transfer_not_received_recovery_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 8.62,
+          "cer": 5.75
+        },
+        "agent": {
+          "wer": 10.0
+        },
+        "customer": {
+          "wer": 5.56
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_ambiguous_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 5.88,
+          "cer": 5.28
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 13.21
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_bad_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.79,
+          "cer": 3.98
+        },
+        "agent": {
+          "wer": 5.17
+        },
+        "customer": {
+          "wer": 8.11
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_good_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 8.04,
+          "cer": 5.13
+        },
+        "agent": {
+          "wer": 6.02
+        },
+        "customer": {
+          "wer": 12.12
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_good_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 3.88,
+          "cer": 2.9
+        },
+        "agent": {
+          "wer": 3.08
+        },
+        "customer": {
+          "wer": 5.26
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_incomplete_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 2.52,
+          "cer": 1.79
+        },
+        "agent": {
+          "wer": 0.0
+        },
+        "customer": {
+          "wer": 6.12
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_incomplete_2",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 1.8,
+          "cer": 1.46
+        },
+        "agent": {
+          "wer": 2.04
+        },
+        "customer": {
+          "wer": 8.7
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_noise_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 6.67,
+          "cer": 5.37
+        },
+        "agent": {
+          "wer": 8.82
+        },
+        "customer": {
+          "wer": 4.88
+        }
+      }
+    },
+    {
+      "call_id": "wrong_amount_of_cash_received_recovery_1",
+      "condition": "NOISY",
+      "metrics": {
+        "full": {
+          "wer": 2.73,
+          "cer": 1.51
+        },
+        "agent": {
+          "wer": 2.33
+        },
+        "customer": {
+          "wer": 3.7
+        }
+      }
+    }
+  ]
+}
