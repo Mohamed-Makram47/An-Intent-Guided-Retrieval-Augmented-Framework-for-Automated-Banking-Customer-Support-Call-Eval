@@ -1,7 +1,7 @@
 """
 EJUST Call Evaluation Dashboard - Local Server
-Run from phase4_5_rag_coaching/ directory:
-    python server.py
+Run from rag_and_coaching/ directory:
+    python dashboard/server.py
 Then open: http://localhost:8000
 """
 
@@ -15,7 +15,7 @@ PORT = 8000
 BASE_DIR = Path(__file__).parent
 
 # Paths relative to this script
-DATA_DIR        = BASE_DIR.parent / "data" / "v1"
+DATA_DIR        = BASE_DIR.parent.parent / "Data"
 TRANSCRIPTS_DIR = DATA_DIR / "original_calls_64"
 COACHING_DIR    = DATA_DIR / "coaching"
 RESULTS_FILE    = DATA_DIR / "experiments" / "call_class_gt_results.json"

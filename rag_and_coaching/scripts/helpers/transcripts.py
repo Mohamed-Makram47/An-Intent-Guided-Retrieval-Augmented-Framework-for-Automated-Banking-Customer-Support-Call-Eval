@@ -1,12 +1,12 @@
 """
-scripts/helpers/transcripts.py — loads pre-generated transcripts from data/v1/original_calls_64/*.json.
+scripts/helpers/transcripts.py — loads pre-generated transcripts from ../Data/original_calls_64/*.json.
 """
 import json
 import re
 from collections import Counter
 from pathlib import Path
 
-_TRANSCRIPT_DIR = Path(__file__).resolve().parents[2] / "data" / "v1" / "original_calls_64"
+_TRANSCRIPT_DIR = Path(__file__).resolve().parents[3] / "Data" / "original_calls_64"
 
 
 def _load() -> list[dict]:
@@ -44,11 +44,11 @@ TRANSCRIPTS: list[dict] = _load()
 
 
 def load_calls() -> list[dict]:
-    """Return the 64 calls loaded from data/v1/original_calls_64/."""
+    """Return the 64 calls loaded from ../Data/original_calls_64/."""
     return TRANSCRIPTS
 
 
-_TRANSCRIBED_FILE = (Path(__file__).resolve().parents[2] / "data" / "v1" / "speech_to_text_calls_128"
+_TRANSCRIBED_FILE = (Path(__file__).resolve().parents[3] / "Data" / "speech_to_text_calls_128"
                      / "transcribed_calls_128_with_predicted_intents.json")
 
 

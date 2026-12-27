@@ -4,7 +4,7 @@ Splits a call into parts when the customer changes the topic.
 Example: a customer reports a stolen card, then asks about a card fee. Each part can then get
 its own intent, policy search and evaluation.
 
-Used only for the recorded call in data/real_call/ , with min_words=8 and threshold=0.50.
+Used only for the recorded call in ../Data/real_call/ , with min_words=8 and threshold=0.50.
 main.py does not use this file, because each of the 128 calls has one topic.
 """
 import numpy as np

@@ -20,12 +20,12 @@ TOP_K: int = 5
 EMBEDDING_MODEL: str = "all-MiniLM-L6-v2"
 
 # Paths (calls_64 / original manuals)
-MANUALS_DIR: str = "data/v1/manuals/"
-INDEXES_DIR: str = "data/v1/indexes/"
-MAPS_DIR: str = "data/v1/maps/"
-GLOBAL_INDEX_PATH: str = "data/v1/indexes/global/global.faiss"
-GLOBAL_MAP_PATH: str = "data/v1/indexes/global/global.json"
+MANUALS_DIR: str = "../Data/manuals/"
+INDEXES_DIR: str = "../Data/indexes/"
+MAPS_DIR: str = "../Data/maps/"
+GLOBAL_INDEX_PATH: str = "../Data/indexes/global/global.faiss"
+GLOBAL_MAP_PATH: str = "../Data/indexes/global/global.json"
 
 # Pipeline input and output (main.py)
-CALLS_FILE: str = "data/v1/speech_to_text_calls_128/transcribed_calls_128_with_predicted_intents.json"
-RESULTS_DIR: str = "data/v1/results/"
+CALLS_FILE: str = "../Data/speech_to_text_calls_128/transcribed_calls_128_with_predicted_intents.json"
+RESULTS_DIR: str = "../Data/results/"

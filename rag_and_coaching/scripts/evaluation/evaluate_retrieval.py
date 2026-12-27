@@ -23,7 +23,7 @@ from scripts.helpers.transcripts import load_calls
 def load_labelled_calls():
     """Yield (call_id, intent, turns, needed rules, broken rules) for calls_64."""
     turns = {c["call_id"]: [u["text"] for u in c["utterances"]] for c in load_calls()}
-    folder = Path("data/v1/ground_truth")
+    folder = Path("../audio_to_text/ground_truth")
     for path in sorted(folder.glob("*.json")):
         plan = {} if path.name.startswith("_") else json.loads(path.read_text(encoding="utf-8"))
         if plan.get("call_id") in turns:
@@ -88,7 +88,7 @@ def main():
     print(f"{'Random order, right intent':<28}{random_order['macro_recall_at_5']*100:<26.1f}"
           f"{random_order['broken_rules_recall_at_5']*100:.1f}")
 
-    results_dir = Path("data/v1/results")
+    results_dir = Path("../Data/results")
     results_dir.mkdir(parents=True, exist_ok=True)
     out = results_dir / "retrieval_calls_64.json"
     out.write_text(json.dumps({

@@ -23,7 +23,7 @@ VERSIONS = {
 }
 
 
-PLANS_DIR = Path("data/v1/ground_truth")
+PLANS_DIR = Path("../audio_to_text/ground_truth")
 
 
 def intent_rules(codes) -> set[str]:
