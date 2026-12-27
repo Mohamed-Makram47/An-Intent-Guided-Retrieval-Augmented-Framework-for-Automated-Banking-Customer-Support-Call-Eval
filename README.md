@@ -62,7 +62,7 @@ The `audio_to_text/` directory contains the audio-processing, speaker-diarizatio
 
 3. For `02_banking_wer_eval.ipynb` and `03_behavioral_metrics_eval.ipynb`, attach the banking dataset (`clean/`, `noisy/`, and `transcripts/` from `Data/README.md`) and update `DATASET_DIR` / `AUDIO_DIR` to the mounted path. (`01_callhome_diarization_eval.ipynb` streams the first five CALLHOME English recordings directly from HuggingFace.)
 
-4. Run the cells in order. To verify the Table 3 cluster-bootstrap CIs or Table 6 behavioral metric averages locally without a GPU, run the summary cells directly on `audio_to_text/output/evaluation_results.json` and `audio_to_text/output/system_transcripts_128.json`.
+4. Run the cells in order. To compute the ASR cluster-bootstrap CIs or behavioral metric summaries locally without a GPU, run the summary cells directly on `audio_to_text/output/evaluation_results.json` and `audio_to_text/output/system_transcripts_128.json`.
 
 For full component details and programmatic usage, see `audio_to_text/README.md`.
 
