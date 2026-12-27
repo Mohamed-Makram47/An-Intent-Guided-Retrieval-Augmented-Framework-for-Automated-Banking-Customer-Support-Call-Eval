@@ -28,7 +28,7 @@ The individual components are evaluated separately using reference inputs where 
 
 ## 1. Data
 
-The audio recordings and reference transcripts are available on [Google Drive](https://drive.google.com/drive/folders/1i510qKYusTKAcB1tm9kpz7BO_C1jjVQD).
+The audio recordings and reference transcripts are available on [Figshare](https://figshare.com/s/60ecf5108250a7f7ead4).
 
 | File / Directory | Description |
 | --- | --- |
@@ -135,7 +135,7 @@ In the full pipeline, the retrieval component receives the speaker-attributed tr
 
 For each call, `main.py` retrieves policy rules for the predicted intents, has Llama 4 Scout judge the call, scores it (0.5 compliance + 0.3 resolution + 0.2 communication), and writes coaching feedback.
 
-1. To run the retrieval comparison or check the judge, download the reference transcripts from [Google Drive](https://drive.google.com/drive/folders/1i510qKYusTKAcB1tm9kpz7BO_C1jjVQD) into `Data/original_calls_64/`. `main.py` does not need them.
+1. To run the retrieval comparison or check the judge, download the reference transcripts from [Figshare](https://figshare.com/s/60ecf5108250a7f7ead4) into `Data/original_calls_64/`. `main.py` does not need them.
 2. Create a `.env` file in the repository root with `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` ([Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/)).
 3. Install and run (Python 3.11):
 

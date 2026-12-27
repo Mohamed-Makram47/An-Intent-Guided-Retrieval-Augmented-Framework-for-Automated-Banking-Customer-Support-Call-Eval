@@ -1,6 +1,6 @@
 # Project data
 
-Most project data is included in this folder. These are on [Google Drive](https://drive.google.com/drive/folders/1i510qKYusTKAcB1tm9kpz7BO_C1jjVQD):
+Most project data is included in this folder. These are on [Figshare](https://figshare.com/s/60ecf5108250a7f7ead4):
 
 - Audio recordings
 - Reference transcripts: place the JSON files in `original_calls_64/`
