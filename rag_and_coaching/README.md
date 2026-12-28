@@ -33,7 +33,7 @@ It is a copy of the intent-classification output, `intent_classification/output/
 
 | Folder | Description |
 | --- | --- |
-| `manuals/` | The policy rules as text, one file for each of the 77 intents. `baseline/` holds the general rules that apply to every call. `neutral.txt` is empty. |
+| `manuals/` | The policy rules as text, one file for each of the 77 intents. `baseline/` holds the general rules that apply to every call. |
 | `indexes/` | One FAISS search index per intent, built from the manuals. `global/` holds a single index of all rules, used only for comparison. |
 | `maps/` | The rule code and text behind each index entry, one JSON file per intent |
 
@@ -76,42 +76,13 @@ python main.py --top3             # all 128 calls
 
 Results are saved in `output/pipeline/`. To evaluate your own calls, use `--input`; the file format is described at the top of `main.py`.
 
-## Reproduce the Paper's Tables
+## Reproduce the Tables
 
-Run the commands from `rag_and_coaching/`. They make no API calls.
-
-### Table 2: the 64 calls
-
-Each file in `ground_truth/` is one call, with its handling category in `category`.
-
-| Banking intent | Incomplete | Bad | Good | Ambiguous | Recovery | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Card Arrival | 1 | 2 | 3 | 1 | 1 | 8 |
-| Card Blocked | 1 | 1 | 3 | 2 | 1 | 8 |
-| Failed Card Payment | 1 | 2 | 3 | 1 | 1 | 8 |
-| Balance Not Updated | 1 | 1 | 3 | 1 | 2 | 8 |
-| Wrong Cash Received | 2 | 1 | 3 | 1 | 1 | 8 |
-| Disputed Charge | 1 | 2 | 3 | 1 | 1 | 8 |
-| Transfer Not Received | 1 | 2 | 3 | 1 | 1 | 8 |
-| Cancel Transfer | 1 | 1 | 3 | 1 | 2 | 8 |
-| **Total** | **9** | **12** | **24** | **9** | **10** | **64** |
-
-### Table 9: policy search
-
-First download `transcripts/` from Figshare into `Data/transcripts/` (see `Data/README.md`).
+Run from `rag_and_coaching/`. No API calls are made.
 
 ```bash
-python scripts/evaluation/evaluate_retrieval.py
+python scripts/evaluation/evaluate_retrieval.py   # policy search
+python scripts/evaluation/violation_table.py      # violation detection
 ```
 
-### Table 10: violation detection
-
-No download is needed. The table is calculated from the saved judge results.
-
-```bash
-python scripts/evaluation/violation_table.py
-```
-
-## Topic-Segmentation Pilot
-
-`pipeline/split_call_by_topic.py` is the topic-splitting code used in the topic-segmentation pilot. `main.py` does not use it, and the pilot has no run script in this repository.
+The first script needs `transcripts/` from Figshare in `Data/transcripts/` (see `Data/README.md`).

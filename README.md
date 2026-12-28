@@ -34,7 +34,7 @@ The audio recordings and reference transcripts are available on [Figshare](https
 | --- | --- |
 | `audio/clean/` | 64 clean audio recordings |
 | `audio/noisy/` | 64 noise-injected versions of the same calls |
-| `audio/real_call.wav` | Staged conversation used in the topic-segmentation pilot |
+| `audio/real_call.wav` | Staged conversation used in the audio-to-text demonstration |
 | `transcripts/` | 64 reference transcripts with scenario metadata |
 
 The `Data/` directory holds only the dataset. The inputs and outputs of each stage are in that stage's own directory. See `Data/README.md` for what to download and when.
@@ -127,7 +127,7 @@ The repository includes the following output directories:
 
 ## 4. RAG and Coaching
 
-The `rag_and_coaching/` directory contains the intent-scoped policy retrieval, compliance assessment, scoring, topic segmentation, and coaching components.
+The `rag_and_coaching/` directory contains the intent-scoped policy retrieval, compliance assessment, scoring, and coaching components.
 
 In the full pipeline, the retrieval component receives the speaker-attributed transcripts and the three highest-ranked intent candidates from the preceding stage. Relevant policy rules are retrieved to support LLM-assisted compliance evaluation, call-quality scoring, and structured coaching feedback.
 
