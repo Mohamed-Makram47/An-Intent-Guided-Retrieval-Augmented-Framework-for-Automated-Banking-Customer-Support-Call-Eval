@@ -55,6 +55,7 @@ One JSON file for each of the 64 scripted calls: its true intent, the rules that
 | `retrieval_calls_64.json` | Table 9: comparison of the policy-search methods |
 | `judge_calls_64_true.json` | The judge's full results on the 64 reference transcripts, using the true intent |
 | `judge_calls_64_true_violation_table.csv` | Table 10, calculated from the judge's results |
+| `judge_128_transcribed_calls_top3_intents.json` | The judge's full results on the 128 speech-to-text calls, using the three predicted intents. The scores in `full_pipeline_evaluation/` come from these results. |
 | `pipeline/` | Created by `main.py` when you run it |
 
 ## Run
