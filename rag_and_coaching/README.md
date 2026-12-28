@@ -55,13 +55,12 @@ One JSON file for each of the 64 scripted calls: its true intent, the rules that
 | File | Description |
 | --- | --- |
 | `judge_calls_64_true*` | Judge results on the 64 reference transcripts, using the true intent |
-| `judge_128_transcribed_calls_first_intent*` | Judge results on the 128 speech-to-text calls, using the first predicted intent |
-| `judge_128_transcribed_calls_top3_intents*` | The same calls, using the three predicted intents |
+| `judge_128_transcribed_calls_top3_intents*` | Judge results on the 128 speech-to-text calls, using the three predicted intents |
 | `scores_128_calls_top3_intents*` | Scores and the judge's reasons for the 128 calls, as tables |
 | `retrieval_calls_64.json` | Comparison of the policy-search methods |
 | `pipeline/` | Created by `main.py` when you run it |
 
-In the judge results, `.json` is the full result, `_violation_table.csv` compares it with the ground truth, `_scores_per_call.csv` has one row per call, and `_first1.json` is a single-call test run.
+In the judge results, `.json` is the full result, `_violation_table.csv` compares it with the ground truth, and `_scores_per_call.csv` has one row per call.
 
 ## Run
 
