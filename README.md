@@ -2,7 +2,7 @@
 
 This repository accompanies a research study on automated quality assessment of banking customer-support calls. The proposed framework combines audio transcription, speaker diarization, banking intent classification, intent-scoped policy retrieval, and LLM-assisted evaluation to identify policy violations, generate call-quality scores, and provide structured coaching feedback.
 
-The study uses a controlled evaluation corpus of 64 scripted banking conversations, each with a clean and a noise-injected recording (128 audio recordings in total). The policy manuals were developed for research purposes and are not official policies of a financial institution.
+The study uses a controlled evaluation corpus of 64 scripted banking conversations, each with a clean and a noise-injected recording (128 audio recordings in total).
 
 ## Repository Structure
 
