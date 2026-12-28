@@ -8,7 +8,7 @@ The study uses a controlled evaluation corpus of 64 scripted banking conversatio
 
 ```text
 .
-├── Data/                       # Audio recordings and reference transcripts
+├── Data/                       # Dataset: call recordings and transcripts
 ├── audio_to_text/              # Audio processing and speaker diarization
 ├── intent_classification/      # Model training and intent inference
 ├── rag_and_coaching/           # Policy retrieval, evaluation, and coaching
@@ -33,11 +33,11 @@ The audio recordings and reference transcripts are available on [Google Drive](h
 | File / Directory | Description |
 | --- | --- |
 | `audio/clean/` | 64 clean audio recordings |
-| `audio/noise/` | 64 noise-injected versions of the same calls |
+| `audio/noisy/` | 64 noise-injected versions of the same calls |
+| `audio/real_call.wav` | Staged conversation used in the topic-segmentation pilot |
 | `transcripts/` | 64 reference transcripts with scenario metadata |
-| `real_call.wav` | Staged conversation used in the topic-segmentation pilot |
 
-For instructions on using the dataset, refer to the corresponding component sections below.
+The `Data/` directory holds only the dataset. The inputs and outputs of each stage are in that stage's own directory. See `Data/README.md` for what to download and when.
 
 ## 2. Audio-to-Text
 
@@ -131,13 +131,23 @@ The `rag_and_coaching/` directory contains the intent-scoped policy retrieval, c
 
 In the full pipeline, the retrieval component receives the speaker-attributed transcripts and the three highest-ranked intent candidates from the preceding stage. Relevant policy rules are retrieved to support LLM-assisted compliance evaluation, call-quality scoring, and structured coaching feedback.
 
+### Files
+
+| File / Directory | Description |
+| --- | --- |
+| `main.py` | Runs the pipeline: policy search, judge, scoring, and coaching |
+| `input/` | The 128 transcribed calls with their three predicted intents, copied from the intent-classification output |
+| `knowledge_base/` | Policy manuals, with the search indexes and rule maps built from them |
+| `ground_truth/` | The rules that apply to each call and the mistakes written into its script |
+| `output/` | Saved judge results, scores, and retrieval comparison |
+| `pipeline/`, `scripts/` | Pipeline code, and the index-building and evaluation scripts |
+
 ### Run the Main Pipeline
 
-For each call, `main.py` retrieves policy rules for the predicted intents, has Llama 4 Scout judge the call, scores it (0.5 compliance + 0.3 resolution + 0.2 communication), and writes coaching feedback.
+No dataset download is needed.
 
-1. To run the retrieval comparison or check the judge, download the reference transcripts from [Google Drive](https://drive.google.com/drive/folders/1i510qKYusTKAcB1tm9kpz7BO_C1jjVQD) into `Data/original_calls_64/`. `main.py` does not need them.
-2. Create a `.env` file in the repository root with `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` ([Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/)).
-3. Install and run (Python 3.11):
+1. Create a `.env` file in the repository root with `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` ([Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/)).
+2. Install and run (Python 3.11):
 
 ```bash
 python -m pip install sentence-transformers faiss-cpu numpy httpx python-dotenv
@@ -147,15 +157,9 @@ python main.py --top3 --limit 1   # try one call
 python main.py --top3             # all calls
 ```
 
-Results are saved in `Data/results/pipeline/`. Run `python main.py --help` for other options, such as `--input` for your own calls file.
+Results are saved in `rag_and_coaching/output/pipeline/`.
 
-### Check the Judge
-
-After running all 128 calls, compare the violations found with the mistakes written into the scripts (precision, recall, and F1; no API calls):
-
-```bash
-python scripts/evaluation/violation_table.py --results ../Data/results/pipeline/transcribed_calls_128_with_predicted_intents/top3_intents/results.json
-```
+For the contents of each folder and the evaluation scripts, see `rag_and_coaching/README.md`.
 
 ## 5. Full-Pipeline Evaluation
 

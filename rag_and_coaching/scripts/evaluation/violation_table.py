@@ -4,7 +4,7 @@ Did the judge find the mistakes that were planted in the calls?
 It compares the saved judge results with the planted mistakes and prints precision, recall and F1.
 A mistake that the agent corrected during the call is not counted. No API calls.
 
-    python scripts/evaluation/violation_table.py --results ../Data/results/<file>.json
+    python scripts/evaluation/violation_table.py --results output/<file>.json
 
 It reads the saved judge results, and the results.json that main.py writes for the 128 calls.
 """
@@ -20,7 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from scripts.helpers.result_utils import out_of_five
 
-PLANS_DIR  = Path("../audio_to_text/ground_truth")
+PLANS_DIR  = Path("ground_truth")
 CATEGORIES = ["good", "bad", "incomplete", "ambiguous", "recovery"]
 HEADER     = ["Category", "Calls (N)", "Expected (%)", "Detected (%)", "Mean detected", "Mean compliance (%)"]
 SCORE_HEADER = ["Category", "Calls (N)", "Compliance (50%)", "Resolution (30%)", "Communication (20%)",
@@ -172,7 +172,7 @@ def detection_table(rows: list[dict], intervals: bool = True) -> list[list]:
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--results", type=Path, default=Path("../Data/results/judge_calls_64_true.json"))
+    parser.add_argument("--results", type=Path, default=Path("output/judge_calls_64_true.json"))
     args = parser.parse_args()
 
     results = link_to_originals(json.loads(args.results.read_text(encoding="utf-8")))

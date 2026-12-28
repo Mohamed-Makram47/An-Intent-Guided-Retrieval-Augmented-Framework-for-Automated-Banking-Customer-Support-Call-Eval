@@ -4,7 +4,7 @@
     "embedding_model": "all-MiniLM-L6-v2",
     "top_k": 5,
     "threshold": 0.35,
-    "manuals": "data/v1/manuals/",
+    "manuals": "knowledge_base/manuals/",
     "n_calls": 64,
     "intent": "true intent (oracle)"
   },

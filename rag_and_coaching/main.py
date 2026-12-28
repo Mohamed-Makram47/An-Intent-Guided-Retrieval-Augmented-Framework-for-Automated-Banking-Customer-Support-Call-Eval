@@ -7,7 +7,7 @@ main.py — Phase 4 and 5: policy search -> judge -> score -> coaching.
   3. Score    : 0.5 compliance + 0.3 resolution + 0.2 communication
   4. Coaching : strengths, improvements and better phrasing
 
-Run from phase4_5_rag_coaching/ (3 API requests per call):
+Run from rag_and_coaching/ (3 API requests per call):
     python main.py --dry-run         search only, shows the first prompt, no API calls
     python main.py --limit 1         only the first call
     python main.py                   all calls, first predicted intent

@@ -1,12 +1,14 @@
 """
-scripts/helpers/transcripts.py — loads pre-generated transcripts from ../Data/original_calls_64/*.json.
+scripts/helpers/transcripts.py — loads the 64 reference transcripts from ../Data/transcripts/*.json.
+They are not in the repository: download them from Google Drive (see Data/README.md).
 """
 import json
 import re
 from collections import Counter
 from pathlib import Path
 
-_TRANSCRIPT_DIR = Path(__file__).resolve().parents[3] / "Data" / "original_calls_64"
+_TRANSCRIPT_DIR = Path(__file__).resolve().parents[3] / "Data" / "transcripts"
+_GROUND_TRUTH_DIR = Path(__file__).resolve().parents[2] / "ground_truth"
 
 
 def _load() -> list[dict]:
@@ -24,7 +26,9 @@ def _load() -> list[dict]:
         try:
             t = json.loads(f.read_text(encoding="utf-8"))
             # backwards-compatible aliases for existing pipeline code
-            t["fine_label"] = t["intent"]
+            # the exact intent is in ground_truth/; some transcripts only have a broader label
+            truth = json.loads((_GROUND_TRUTH_DIR / f"{t['call_id']}.json").read_text(encoding="utf-8"))
+            t["fine_label"] = truth["intent"]
             t["utterances"] = t["transcript"]
             loaded.append(t)
         except Exception as exc:
@@ -44,11 +48,11 @@ TRANSCRIPTS: list[dict] = _load()
 
 
 def load_calls() -> list[dict]:
-    """Return the 64 calls loaded from ../Data/original_calls_64/."""
+    """Return the 64 calls loaded from ../Data/transcripts/."""
     return TRANSCRIPTS
 
 
-_TRANSCRIBED_FILE = (Path(__file__).resolve().parents[3] / "Data" / "speech_to_text_calls_128"
+_TRANSCRIBED_FILE = (Path(__file__).resolve().parents[2] / "input"
                      / "transcribed_calls_128_with_predicted_intents.json")
 
 

@@ -25,7 +25,7 @@ from pipeline.scoring import compute_score
 from pipeline.split_call_by_topic import print_segments, segment_transcript
 
 CALL_PATH    = Path("../Data/real_call/real_call_analysis.json")
-RESULTS_PATH = Path("../Data/real_call/real_call_results.json")
+RESULTS_PATH = Path("output/real_call_results.json")
 
 
 def main():
