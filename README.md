@@ -136,6 +136,7 @@ In the full pipeline, the retrieval component receives the speaker-attributed tr
 | File / Directory | Description |
 | --- | --- |
 | `main.py` | Runs the pipeline: policy search, judge, scoring, and coaching |
+| `requirements.txt` | Python packages, with the tested versions |
 | `input/` | The 128 transcribed calls with their three predicted intents, copied from the intent-classification output |
 | `knowledge_base/` | Policy manuals, with the search indexes and rule maps built from them |
 | `ground_truth/` | The rules that apply to each call and the mistakes written into its script |
@@ -150,7 +151,7 @@ No dataset download is needed.
 2. Install and run (Python 3.11):
 
 ```bash
-python -m pip install sentence-transformers faiss-cpu numpy httpx python-dotenv
+python -m pip install -r rag_and_coaching/requirements.txt
 python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('all-MiniLM-L6-v2')"
 cd rag_and_coaching
 python main.py --top3 --limit 1   # try one call

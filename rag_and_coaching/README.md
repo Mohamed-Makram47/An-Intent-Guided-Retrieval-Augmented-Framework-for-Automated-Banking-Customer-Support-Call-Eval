@@ -15,6 +15,7 @@ Everything the pipeline needs is in this folder.
 | --- | --- |
 | `main.py` | Runs the pipeline |
 | `config.py` | Paths, model names, and search settings |
+| `requirements.txt` | Python packages, with the tested versions |
 | `input/` | The calls to evaluate |
 | `knowledge_base/` | The policy rules and their search indexes |
 | `ground_truth/` | The correct answers, used only to check the results |
@@ -70,7 +71,7 @@ Use Python 3.11.
 2. From the repository root, install and run:
 
 ```bash
-python -m pip install sentence-transformers faiss-cpu numpy httpx python-dotenv
+python -m pip install -r rag_and_coaching/requirements.txt
 python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('all-MiniLM-L6-v2')"
 cd rag_and_coaching
 python main.py --top3 --dry-run   # policy search only, no API calls
