@@ -92,4 +92,4 @@ python scripts/evaluation/evaluate_retrieval.py
 python scripts/evaluation/violation_table.py --results output/pipeline/transcribed_calls_128_with_predicted_intents/top3_intents/results.json
 ```
 
-`scripts/evaluation/evaluate_real_call.py` splits the longer staged call into topics and predicts the intent of each part. It needs two things that are not included in the repository: the call transcript, `Data/real_call/real_call_analysis.json`, and the trained intent classifier in `rag_and_coaching/model/`.
+`pipeline/split_call_by_topic.py` is the topic-splitting code used in the topic-segmentation pilot. `main.py` does not use it, and the pilot has no run script in this repository.

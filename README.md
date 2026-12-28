@@ -131,17 +131,7 @@ The `rag_and_coaching/` directory contains the intent-scoped policy retrieval, c
 
 In the full pipeline, the retrieval component receives the speaker-attributed transcripts and the three highest-ranked intent candidates from the preceding stage. Relevant policy rules are retrieved to support LLM-assisted compliance evaluation, call-quality scoring, and structured coaching feedback.
 
-### Files
-
-| File / Directory | Description |
-| --- | --- |
-| `main.py` | Runs the pipeline: policy search, judge, scoring, and coaching |
-| `requirements.txt` | Python packages, with the tested versions |
-| `input/` | The 128 transcribed calls with their three predicted intents, copied from the intent-classification output |
-| `knowledge_base/` | Policy manuals, with the search indexes and rule maps built from them |
-| `ground_truth/` | The rules that apply to each call and the mistakes written into its script |
-| `output/` | Saved judge results, scores, and retrieval comparison |
-| `pipeline/`, `scripts/` | Pipeline code, and the index-building and evaluation scripts |
+The folders, input format, saved results, and evaluation scripts are described in [`rag_and_coaching/README.md`](rag_and_coaching/README.md).
 
 ### Run the Main Pipeline
 
@@ -159,8 +149,6 @@ python main.py --top3             # all calls
 ```
 
 Results are saved in `rag_and_coaching/output/pipeline/`.
-
-For the contents of each folder and the evaluation scripts, see `rag_and_coaching/README.md`.
 
 ## 5. Full-Pipeline Evaluation
 
