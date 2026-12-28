@@ -86,3 +86,7 @@ python scripts/evaluation/violation_table.py      # violation detection
 ```
 
 The first script needs `transcripts/` from Figshare in `Data/transcripts/` (see `Data/README.md`).
+
+## Topic-Segmentation Pilot
+
+`pipeline/split_call_by_topic.py` splits a call where the customer changes the topic. It was used only in the pilot, and `main.py` does not use it.
