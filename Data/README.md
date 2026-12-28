@@ -11,6 +11,7 @@ The audio and the reference transcripts are on [Figshare](https://figshare.com/s
 | `audio/real_call.wav` | Figshare | One longer staged call that covers several topics |
 | `audio/generate_call_audio.ipynb` | Figshare | Notebook that generated the recordings |
 | `transcripts/` | Figshare | The 64 scripts the recordings were made from, one JSON file per call |
+| `real_call/` | This folder | Transcript of `real_call.wav`, as JSON and as text. Used in the topic-segmentation pilot |
 
 ## Do I need to download anything?
 
