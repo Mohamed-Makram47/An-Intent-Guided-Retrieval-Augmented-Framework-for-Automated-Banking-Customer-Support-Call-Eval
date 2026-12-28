@@ -1,5 +1,5 @@
 """
-Build one search index with the rules of all manuals. It is used only for the comparison in Table 8.
+Build one search index with the rules of all manuals. It is used only for the comparison in Table 9.
 
 Run it again after any change to the manuals.
 

@@ -52,13 +52,10 @@ One JSON file for each of the 64 scripted calls: its true intent, the rules that
 
 | File | Description |
 | --- | --- |
-| `judge_calls_64_true*` | Judge results on the 64 reference transcripts, using the true intent |
-| `judge_128_transcribed_calls_top3_intents*` | Judge results on the 128 speech-to-text calls, using the three predicted intents |
-| `scores_128_calls_top3_intents*` | Scores and the judge's reasons for the 128 calls, as tables |
-| `retrieval_calls_64.json` | Comparison of the policy-search methods |
+| `retrieval_calls_64.json` | Table 9: comparison of the policy-search methods |
+| `judge_calls_64_true.json` | The judge's full results on the 64 reference transcripts, using the true intent |
+| `judge_calls_64_true_violation_table.csv` | Table 10, calculated from the judge's results |
 | `pipeline/` | Created by `main.py` when you run it |
-
-In the judge results, `.json` is the full result, `_violation_table.csv` compares it with the ground truth, and `_scores_per_call.csv` has one row per call.
 
 ## Run
 
@@ -78,16 +75,42 @@ python main.py --top3             # all 128 calls
 
 Results are saved in `output/pipeline/`. To evaluate your own calls, use `--input`; the file format is described at the top of `main.py`.
 
-## Evaluate
+## Reproduce the Paper's Tables
 
-These scripts make no API calls. First download `transcripts/` from Figshare into `Data/transcripts/` (see `Data/README.md`).
+Run the commands from `rag_and_coaching/`. They make no API calls.
+
+### Table 2: the 64 calls
+
+Each file in `ground_truth/` is one call, with its handling category in `category`.
+
+| Banking intent | Incomplete | Bad | Good | Ambiguous | Recovery | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Card Arrival | 1 | 2 | 3 | 1 | 1 | 8 |
+| Card Blocked | 1 | 1 | 3 | 2 | 1 | 8 |
+| Failed Card Payment | 1 | 2 | 3 | 1 | 1 | 8 |
+| Balance Not Updated | 1 | 1 | 3 | 1 | 2 | 8 |
+| Wrong Cash Received | 2 | 1 | 3 | 1 | 1 | 8 |
+| Disputed Charge | 1 | 2 | 3 | 1 | 1 | 8 |
+| Transfer Not Received | 1 | 2 | 3 | 1 | 1 | 8 |
+| Cancel Transfer | 1 | 1 | 3 | 1 | 2 | 8 |
+| **Total** | **9** | **12** | **24** | **9** | **10** | **64** |
+
+### Table 9: policy search
+
+First download `transcripts/` from Figshare into `Data/transcripts/` (see `Data/README.md`).
 
 ```bash
-# Compare the policy-search methods
 python scripts/evaluation/evaluate_retrieval.py
-
-# Compare the violations found with the ground truth (after running all 128 calls)
-python scripts/evaluation/violation_table.py --results output/pipeline/transcribed_calls_128_with_predicted_intents/top3_intents/results.json
 ```
+
+### Table 10: violation detection
+
+No download is needed. The table is calculated from the saved judge results.
+
+```bash
+python scripts/evaluation/violation_table.py
+```
+
+## Topic-Segmentation Pilot
 
 `pipeline/split_call_by_topic.py` is the topic-splitting code used in the topic-segmentation pilot. `main.py` does not use it, and the pilot has no run script in this repository.
