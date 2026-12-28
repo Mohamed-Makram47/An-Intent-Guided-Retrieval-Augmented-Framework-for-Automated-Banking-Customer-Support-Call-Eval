@@ -37,8 +37,6 @@ It is a copy of the intent-classification output, `intent_classification/output/
 | `indexes/` | One FAISS search index per intent, built from the manuals. `global/` holds a single index of all rules, used only for comparison. |
 | `maps/` | The rule code and text behind each index entry, one JSON file per intent |
 
-The manuals were written for this research. They are not official policies of a financial institution.
-
 After changing a manual, rebuild the indexes and maps:
 
 ```bash
