@@ -28,7 +28,7 @@ The individual components are evaluated separately using reference inputs where 
 
 ## 1. Data
 
-The audio recordings and reference transcripts are available on [Google Drive](https://drive.google.com/drive/folders/1i510qKYusTKAcB1tm9kpz7BO_C1jjVQD).
+The audio recordings and reference transcripts are available on [Figshare](https://figshare.com/s/60ecf5108250a7f7ead4).
 
 | File / Directory | Description |
 | --- | --- |

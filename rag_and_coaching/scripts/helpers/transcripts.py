@@ -1,6 +1,6 @@
 """
 scripts/helpers/transcripts.py — loads the 64 reference transcripts from ../Data/transcripts/*.json.
-They are not in the repository: download them from Google Drive (see Data/README.md).
+They are not in the repository: download them from Figshare (see Data/README.md).
 """
 import json
 import re

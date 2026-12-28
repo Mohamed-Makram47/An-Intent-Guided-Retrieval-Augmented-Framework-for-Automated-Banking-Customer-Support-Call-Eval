@@ -82,7 +82,7 @@ Results are saved in `output/pipeline/`. To evaluate your own calls, use `--inpu
 
 ## Evaluate
 
-These scripts make no API calls. First download `transcripts/` from Google Drive into `Data/transcripts/` (see `Data/README.md`).
+These scripts make no API calls. First download `transcripts/` from Figshare into `Data/transcripts/` (see `Data/README.md`).
 
 ```bash
 # Compare the policy-search methods
