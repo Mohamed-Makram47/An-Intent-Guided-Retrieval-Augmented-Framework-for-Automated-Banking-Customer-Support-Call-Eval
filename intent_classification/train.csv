@@ -10149,7 +10149,6 @@ Can someone under 18 open an account with you?,age_limit,46.0,9.0
 Are there junior or youth accounts available?,age_limit,45.0,7.0
 Can my 15 year old daughter get her own card?,age_limit,45.0,10.0
 I want to close my account permanently.,terminate_account,39.0,7.0
-How do I delete my account?,terminate_account,27.0,6.0
 "Please close my account, I no longer need it.",terminate_account,45.0,9.0
 I'd like to stop using this service and close everything.,terminate_account,57.0,10.0
 How do I go about terminating my account?,terminate_account,41.0,8.0
@@ -10477,7 +10476,6 @@ That helps a lot.,neutral,17.0,4.0
 I'll do that now.,neutral,17.0,4.0
 Gotcha.,neutral,7.0,1.0
 K thanks.,neutral,9.0,2.0
-The ATM ate my card.,card_swallowed,20.0,5.0
 ATM swallowed my card and didn't return it.,card_swallowed,43.0,8.0
 My card got stuck inside the machine.,card_swallowed,37.0,7.0
 The cash machine took my card and won't give it back.,card_swallowed,53.0,11.0
@@ -10858,7 +10856,6 @@ That is noted.,neutral,,
 Okay I got that.,neutral,,
 I follow you.,neutral,,
 "Yes, continue.",neutral,,
-That is fine.,neutral,,
 Very well.,neutral,,
 I will keep that in mind.,neutral,,
 Mmm okay.,neutral,,
@@ -10876,7 +10873,6 @@ I had no idea.,neutral,,
 That explains it.,neutral,,
 "Oh right, of course.",neutral,,
 I was not aware of that.,neutral,,
-"Sorry, could you repeat that?",neutral,,
 Can you say that again please?,neutral,,
 I did not catch that.,neutral,,
 Could you speak a bit slower please?,neutral,,
@@ -10916,7 +10912,6 @@ That is all from me.,neutral,,
 I think we are done.,neutral,,
 "Nothing more, thanks.",neutral,,
 That will be all.,neutral,,
-"Thanks, goodbye.",neutral,,
 Okay bye.,neutral,,
 "Thank you, have a good day.",neutral,,
 "Cheers, bye.",neutral,,
@@ -10947,12 +10942,9 @@ Is this an automated service?,neutral,,
 Do you speak any other languages?,neutral,,
 How long have you worked here?,neutral,,
 That is not what I called about.,neutral,,
-I think I called the wrong number.,neutral,,
 "Sorry, I dialled by mistake.",neutral,,
 I was just browsing.,neutral,,
-I am not sure why I am calling.,neutral,,
 I just wanted to say hello.,neutral,,
 "Nothing specific, just checking in.",neutral,,
 I was curious.,neutral,,
-Just wondering.,neutral,,
 "Never mind, I figured it out.",neutral,,
