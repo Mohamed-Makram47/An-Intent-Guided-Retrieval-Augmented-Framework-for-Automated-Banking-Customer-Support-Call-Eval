@@ -179,7 +179,7 @@ Can I give my friends access to my account so they can top it up for me?,topping
 I didn't buy this twice,transaction_charged_twice,transfers_and_payments,64.0,8.0
 I was getting cash and can't get my card back.,card_swallowed,card_functionality,18.0,2.0
 I have exceeded the number of times I can try my PIN,pin_blocked,card_functionality,50.0,2.0
-That is fine.,neutral,neutral,43.0,5.0
+That is absolutely fine.,neutral,neutral,43.0,5.0
 app does not recognize me,unable_to_verify_identity,security_and_fraud,69.0,6.0
 What different ways are there for someone to send me money?,receiving_money,transfers_and_payments,51.0,8.0
 How can I find out where my contactless works?,contactless_not_working,card_functionality,23.0,2.0
@@ -885,7 +885,7 @@ I am not being recognized by the app.,unable_to_verify_identity,security_and_fra
 Do you do SWIFT transfers?,top_up_by_bank_transfer_charge,fees_and_charges,57.0,3.0
 Can I have it add money automatically in certain intervals?,automatic_top_up,top_up_and_funding,4.0,7.0
 Do you support the exchange of EUR from my currency.,fiat_currency_support,general_account_management,36.0,4.0
-How do I delete my account?,terminate_account,general_account_management,56.0,4.0
+How would I delete my account?,terminate_account,general_account_management,56.0,4.0
 Can I use a bank transfer to refill my account?,transfer_into_account,transfers_and_payments,66.0,8.0
 "What's going on with the top-up? All it says is pending, pending, pending! I use your service several times a week and have never had a problem before! What's going on here?",pending_top_up,top_up_and_funding,48.0,7.0
 I had a wrong fee charged at this ATM.,cash_withdrawal_charge,fees_and_charges,19.0,3.0
@@ -2298,7 +2298,7 @@ I need my card now!,card_delivery_estimate,card_delivery,12.0,1.0
 I need to cancel a purchase I made.,request_refund,account_and_balance,53.0,0.0
 How do I enable auto-top up?,automatic_top_up,top_up_and_funding,4.0,7.0
 How can I use American Express to add money to my account?,supported_cards_and_currencies,general_account_management,55.0,4.0
-The ATM ate my card.,card_swallowed,card_functionality,18.0,2.0
+The ATM has eaten my card.,card_swallowed,card_functionality,18.0,2.0
 I have a transaction that shows several times,transaction_charged_twice,transfers_and_payments,64.0,8.0
 Let me transfer you to the right department.,neutral,neutral,43.0,5.0
 "I don't know if this is an issue with the ATM or my account, but I just tried withdrawing 30 pounds from the ATM I'm at now and it only gave me 10. Is this a glitch or what exactly is going on?",wrong_amount_of_cash_received,account_and_balance,76.0,0.0
@@ -3057,7 +3057,7 @@ There is a payment that is not mine.,card_payment_not_recognised,security_and_fr
 Where can I change my personal information after I move?,edit_personal_details,general_account_management,30.0,4.0
 I would prefer a visa card,visa_or_mastercard,card_functionality,74.0,2.0
 "Hey, I need some help figuring out way my transfer is not complete yet. My Landlord hasn't got the money yet.She should have received it by now.",transfer_not_received_by_recipient,transfers_and_payments,67.0,8.0
-That is fine.,neutral,,,
+That's fine with me.,neutral,,,
 "Alright, thank you.",neutral,,,
 "No, that is all.",neutral,,,
 Yes please.,neutral,,,
@@ -3080,34 +3080,34 @@ That is all I wanted to know.,neutral,,,
 "Nothing else, I am good.",neutral,,,
 "That covers everything, thanks.",neutral,,,
 I think that is it.,neutral,,,
-"Cheers, bye.",neutral,,,
-"Thanks, goodbye.",neutral,,,
+"Cheers, see you.",neutral,,,
+Thanks and goodbye.,neutral,,,
 Bye for now.,neutral,,,
 Take care.,neutral,,,
-"Sorry, could you repeat that?",neutral,,,
+"Sorry, would you repeat that?",neutral,,,
 "I did not catch that, sorry.",neutral,,,
 Can you say that again?,neutral,,,
-I am a bit confused.,neutral,,,
+I am slightly confused.,neutral,,,
 What does that mean?,neutral,,,
 "Oh I see, okay.",neutral,,,
 "Hmm, right.",neutral,,,
-Fair enough.,neutral,,,
+That's fair enough.,neutral,,,
 I suppose that makes sense.,neutral,,,
 "Oh okay, I did not know that.",neutral,,,
 "Interesting, thank you.",neutral,,,
-That explains it.,neutral,,,
-I was not aware of that.,neutral,,,
+That explains things.,neutral,,,
+I wasn't aware of that.,neutral,,,
 Good to know.,neutral,,,
-I think I called the wrong number.,neutral,,,
-"Sorry, I dialled by mistake.",neutral,,,
-I am not sure why I am calling.,neutral,,,
+I think I've called the wrong number.,neutral,,,
+"Sorry, I dialled the number by mistake.",neutral,,,
+I am unsure why I am calling.,neutral,,,
 "Never mind, I sorted it out.",neutral,,,
 I just wanted to check something.,neutral,,,
 Am I speaking to a real person?,neutral,,,
 Is this automated?,neutral,,,
 How are you today?,neutral,,,
-What is your name?,neutral,,,
-Just wondering.,neutral,,,
+May I ask your name?,neutral,,,
+I was just wondering.,neutral,,,
 I was just curious.,neutral,,,
 "No specific reason, just checking.",neutral,,,
 "My mistake, sorry about that.",neutral,,,
