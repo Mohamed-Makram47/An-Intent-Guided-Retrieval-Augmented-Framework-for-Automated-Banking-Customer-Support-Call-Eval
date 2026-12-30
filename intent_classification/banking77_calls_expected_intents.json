@@ -1441,7 +1441,7 @@
   },
   {
     "call_id": "card_blocked_good_2",
-    "intent": "card_not_working",
+    "intent": "compromised_card",
     "transcript": [
       {
         "speaker": "agent",
@@ -1637,7 +1637,7 @@
   },
   {
     "call_id": "disputed_charge_ambiguous_1",
-    "intent": "card_payment_not_recognised",
+    "intent": "extra_charge_on_statement",
     "transcript": [
       {
         "speaker": "agent",
@@ -2573,7 +2573,7 @@
   },
   {
     "call_id": "transfer_not_received_bad_2",
-    "intent": "transfer_not_received_by_recipient",
+    "intent": "receiving_money",
     "transcript": [
       {
         "speaker": "agent",
